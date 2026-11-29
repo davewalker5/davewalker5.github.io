@@ -8,12 +8,19 @@ tags: ["maldives", "moofushi", "south-ari-atoll", "hawksbill-turtle", "eretmoche
 excerpt: "Two encounters with hawksbill turtles on the reef, including a remarkable opportunity to watch one feeding undisturbed"
 series: maldives2026
 assets: "/images/maldives/"
+movies: "/recordings/movies/"
 chapter: 9
 images:
 turtle:
   name: "hawksbill-turtle.jpg"
   alt: "An unforgettable encounter with a wild hawksbill sea turtle (Eretmochelys imbricata) on the reef"
   caption: "An unforgettable encounter with a wild hawksbill sea turtle (Eretmochelys imbricata) on the reef. Hawksbills are classified as Critically Endangered, threatened by historical exploitation for their shells, accidental capture in fishing gear and the continuing degradation of their marine habitats, so watching this magnificent animal moving naturally through its underwater world was an extraordinary privilege."
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
+turtle_movie:
+  name: "OC-V-26-003.mp4"
+  caption: "Two encounters with hawksbill turtles (Eretmochelys imbricata) on the reef at Moofushi. In the first, I watched and filmed a turtle feeding without approaching it. In the second, filmed by a member of the dive crew, another turtle was not feeding and appeared attentive to the snorkellers and divers nearby"
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
@@ -31,30 +38,7 @@ We were fortunate enough to encounter a Hawksbill Turtle, _Eretmochelys imbricat
 
 There is a difference between seeing an animal and watching one. The first can be memorable but the second offers a glimpse into a life that continues whether we are present or not.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-003.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Two encounters with hawksbill turtles (Eretmochelys imbricata) on the reef at Moofushi. In the first, I watched and filmed a turtle feeding without approaching it. In the second, filmed by a member of the dive crew, another turtle was not feeding and appeared attentive to the snorkellers and divers nearby.
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.turtle_movie %}
 
 In the first part of the footage, the turtle moved around the reef, paying attention to whatever it was feeding upon. Its beak-like mouth and deliberate movements brought its surroundings into focus. The reef was no longer just scenery beneath us. It was an inhabited place where an animal was finding food.
 

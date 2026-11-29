@@ -6,8 +6,9 @@ date: 2026-10-12
 categories: ["travel", "maldives", "field-notes"]
 tags: ["maldives", "moofushi", "south-ari-atoll", "twin-otter", "dhc-6", "seaplanes", "trans-maldivian-airways", "aviation", "island-transport", "indian-ocean", "observation", "travel-journal"]
 excerpt: "The distinctive Twin Otter seaplanes are more than a way of reaching the islands of the Maldives. From their spectacular flights over the atolls to their familiar presence above Moofushi, they are an unforgettable part of the experience"
-series: maldives2026
 assets: "/images/maldives/"
+movies: "/movies/maldives/"
+series: maldives2026
 chapter: 2
 seaplane:
   name: "seaplane.jpg"
@@ -20,6 +21,12 @@ maldives_from_the_air:
   name: "maldives-from-the-air.jpg"
   alt: "A view from the Twin Otter during our transfer to Moofushi. The brilliant turquoise of the shallow lagoon contrasts with the deep blue of the surrounding Indian Ocean, revealing how each tiny island is part of a much larger reef system"
   caption: "A view from the Twin Otter during our transfer to Moofushi. The brilliant turquoise of the shallow lagoon contrasts with the deep blue of the surrounding Indian Ocean, revealing how each tiny island is part of a much larger reef system"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
+seaplane_takeoff:
+  name: "moofushi-seaplane-takeoff-001.mp4"
+  caption: "A Twin Otter accelerates across the water before lifting clear of the lagoon, watched from the beach at Moofushi. A familiar sight and sound, and an unmistakable part of island life in the Maldives"
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
@@ -73,30 +80,7 @@ And unlike the experience of travelling aboard a large commercial airliner, the 
 
 ## Watching the Twin Otters
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/movies/maldives/moofushi-seaplane-takeoff-001.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        A Twin Otter accelerates across the water before lifting clear of the lagoon, watched from the beach at Moofushi. A familiar sight and sound, and an unmistakable part of island life in the Maldives
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.seaplane_takeoff %}
 
 One of the pleasures of staying at Moofushi is the opportunity to watch these aircraft in operation. Their distinctive engine noise often announces their presence before the aircraft itself comes into view. Looking up, the familiar high-wing silhouette, with its two engines and long floats, is immediately recognisable.
 

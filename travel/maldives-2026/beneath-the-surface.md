@@ -4,6 +4,14 @@ title: "Beneath the Surface"
 breadcrumb: "Beneath the Surface"
 description: "A seven-minute natural history film exploring the coral reefs and marine wildlife of South Ari Atoll, Maldives, featuring reef fish, turtles, manta rays and tawny nurse sharks."
 series: "Maldives 2026"
+movies: "/movies/maldives/"
+beneath_the_surface:
+  name: "beneath-the-surface.mp4"
+  caption: "Beneath the Surface — A short film exploring the coral reefs and marine wildlife of South Ari Atoll, Maldives, featuring colourful reef fish, turtles, manta rays and tawny nurse sharks"
+  duration: "7 minutes 5 seconds"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 # Beneath the Surface
@@ -18,30 +26,7 @@ The film follows five short sections, beginning with our arrival at Moofushi and
 
 The aim was not to produce a comprehensive survey of the reef, but to share something of the experience of observing its wildlife.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/movies/maldives/beneath-the-surface.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Beneath the Surface — A short film exploring the coral reefs and marine wildlife of South Ari Atoll, Maldives, featuring colourful reef fish, turtles, manta rays and tawny nurse sharks. Running time: 7 minutes 5 seconds.
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.beneath_the_surface %}
 
 ## Credits
 

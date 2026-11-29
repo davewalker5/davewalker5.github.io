@@ -8,6 +8,7 @@ tags: ["maldives", "moofushi", "south-ari-atoll", "blacktip-reef-shark", "shark-
 excerpt: "From tiny Baby Blacktips to graceful nocturnal patrols and intriguing encounters in the lagoon, getting to know the blacktip reef sharks of Moofushi"
 series: maldives2026
 assets: "/images/maldives/"
+movies: "/recordings/movies/"
 chapter: 11
 blacktip_in_the_shallows:
   name: "blacktip-in-the-shallows.jpg"
@@ -32,6 +33,12 @@ blacktip_social:
   - name: "blacktip-social-003.jpg"
     alt: "Blacktip reef sharks interacting in shallow water, including pursuit and close physical contact"
     caption: "The interactions included pursuit and apparent biting, although the significance of the behaviour remains uncertain"
+    credit: "David Walker, Field Notes Journal"
+    license: "CC BY 4.0"
+    license_link: "https://creativecommons.org/licenses/by/4.0"
+blacktip_in_the_shallows_movie:
+    name: "OC-V-26-004.mp4"
+    caption: "A blacktip reef shark (Carcharhinus melanopterus) patrolling the shallows in the early evening"
     credit: "David Walker, Field Notes Journal"
     license: "CC BY 4.0"
     license_link: "https://creativecommons.org/licenses/by/4.0"
@@ -71,31 +78,7 @@ Watching one swim is a rather different experience.
 
 The body moves with a smooth, economical rhythm, the tail sweeping from side to side while the pectoral fins hold the animal beautifully balanced. There is no obvious sense of effort, no frantic movement. The shark seems to glide through the water with a quiet assurance, changing direction through subtle adjustments of its body and fins.
 
-
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-004.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        A blacktip reef shark (Carcharhinus melanopterus) patrolling the shallows in the early evening
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-        </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.blacktip_in_the_shallows_movie %}
 
 One evening, we watched and filmed a blacktip patrolling the shallows in the darkness. The illuminated water revealed the shark moving steadily through the lagoon, its pale underside occasionally catching the light as it changed direction.
 
