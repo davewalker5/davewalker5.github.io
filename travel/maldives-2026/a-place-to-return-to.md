@@ -4,6 +4,14 @@ title: "Moofushi - A Place to Return To"
 breadcrumb: "Moofushi - A Place to Return To"
 description: "A photographic film celebrating Constance Moofushi in the Maldives, drawing on visits eleven years apart to explore the island's landscapes, wildlife, changing skies and the pleasures of returning to a familiar place"
 series: "Maldives 2026"
+movies: "/movies/maldives/"
+a_place_to_return_to:
+  name: "a-place-to-return-to.mp4"
+  caption: "A Place to Return To — A photographic journey through Constance Moofushi, Maldives, celebrating the island's landscapes, wildlife, everyday life and changing skies through photographs taken eleven years apart"
+  duration: "6 minutes 58 seconds"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 # A Place to Return To
@@ -20,29 +28,7 @@ The film begins with the seaplane journey across the Maldivian atolls and our ar
 
 Changing light, dramatic tropical skies and the extraordinary colours of the Indian Ocean provide a backdrop throughout and, hopefully, the images convey something of what makes Moofushi such a special place for us, and why, having discovered it all those years ago, we keep wanting to return.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/movies/maldives/a-place-to-return-to.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        A Place to Return To — A photographic journey through Constance Moofushi, Maldives, celebrating the island's landscapes, wildlife, everyday life and changing skies through photographs taken eleven years apart. Running time: 6 minutes 58 seconds
-      </span>
-      <span class="credit">
-        David Walker, Field Notes Journal
-        (
-          <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-            CC BY 4.0
-          </a>
-        )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.a_place_to_return_to %}
 
 ## Credits
 

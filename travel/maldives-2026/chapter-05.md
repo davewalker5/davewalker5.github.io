@@ -8,6 +8,7 @@ tags: ["maldives", "moofushi", "south-ari-atoll", "snorkelling", "reef", "reef-f
 excerpt: "Repeated explorations of the Moofushi reef reveal an ever-changing underwater community, one observation at a time"
 series: maldives2026
 assets: "/images/maldives/"
+movies: "/recordings/movies/"
 chapter: 5
 images:
   - name: "moofushi-reef-001.jpg"
@@ -53,6 +54,24 @@ fish_composition_chart:
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
+moorish_idol:
+  name: "OC-V-26-019.mp4"
+  caption: "Moorish idols (Zanclus cornutus) weaving between coral heads on Moofushi's house reef. Their distinctive shape and trailing dorsal filaments are particularly elegant in motion"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
+titan_triggerfish:
+  name: "OC-V-26-020.mp4"
+  caption: "A titan triggerfish (Balistoides viridescens) moving over a sandy stretch of reef among other fish, using its dorsal and anal fins to manoeuvre with surprising precision"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
+powderblue_surgeonfish:
+  name: "OC-V-26-032.mp4"
+  caption: "A powderblue surgeonfish (Acanthurus leucosternon) swimming over Moofushi's shallow reef, its brilliant blue and yellow colouring standing out against the pale coral and rubble"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 We returned to the reef just off the beaches repeatedly during our stay at Moofushi. That repetition was important. A single snorkel reveals plenty, but successive visits begin to expose patterns, differences and unfamiliar faces.
@@ -95,30 +114,7 @@ It's a fascinating example of how an apparently ordinary activity — a fish fee
 
 ## The Unmistakable Moorish Idol
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-019.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Moorish idols (Zanclus cornutus) weaving between coral heads on Moofushi's house reef. Their distinctive shape and trailing dorsal filaments are particularly elegant in motion
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.moorish_idol %}
 
 Few reef fish are more distinctive than the Moorish idol, *Zanclus cornutus*. Its sharply contrasting bands of black, white and yellow, elongated snout and extraordinary trailing dorsal filament make it a remarkable sight. There's a certain elegance to its shape that distinguishes it immediately from the more conventional outlines of many other reef fish. We were fortunate enough to encounter several together, moving among the coral formations.
 
@@ -128,30 +124,7 @@ Watching them is a reminder that a coral reef is not just a place where fish hap
 
 ## The Formidable Triggerfish
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-020.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-       A titan triggerfish (Balistoides viridescens) moving over a sandy stretch of reef among other fish, using its dorsal and anal fins to manoeuvre with surprising precision
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.titan_triggerfish %}
 
 Another memorable inhabitant was the titan triggerfish, *Balistoides viridescens*. This is a rather different proposition from the Moorish idol - large, robust and powerfully built, it has a distinctly purposeful appearance!
 
@@ -181,30 +154,7 @@ Those smaller stories matter as the health and resilience of a coral reef depend
 
 ## Revisiting the Experience
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-032.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-       A powderblue surgeonfish (Acanthurus leucosternon) swimming over Moofushi's shallow reef, its brilliant blue and yellow colouring standing out against the pale coral and rubble
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.powderblue_surgeonfish %}
 
 Photography adds another layer to the experience, as well as a few frustrations - movement, light and suspended particles complicate matters, colours change with depth and illumination, and footage that looks vivid to the eye can appear rather different when reviewed on a computer.
 

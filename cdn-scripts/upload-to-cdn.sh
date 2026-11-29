@@ -4,7 +4,7 @@ set -euo pipefail
 usage() {
     scriptname=$(basename -- "$0")
     echo "Usage:"
-    echo "  $scriptname --source SOURCE_FOLDER --bucket BUCKET --target TARGET_FOLDER [--force]"
+    echo "  $scriptname --source SOURCE_FOLDER --bucket BUCKET --target TARGET_FOLDER [--force] [--dry-run] [--rclone-remote REMOTE]"
     exit 1
 }
 
@@ -13,6 +13,11 @@ BUCKET=""
 TARGET_FOLDER=""
 FORCE_UPLOAD=false
 DRY_RUN=false
+RCLONE_REMOTE="${RCLONE_REMOTE:-r2}"
+
+# Conservative cutoff: Files up to 300 Mb are uploaded using wrangler. Above that
+# they're uploaded using rclone
+WRANGLER_MAX_BYTES=300000000
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -26,6 +31,10 @@ while [[ $# -gt 0 ]]; do
             ;;
         --target)
             TARGET_FOLDER="${2:-}"
+            shift 2
+            ;;
+        --rclone-remote)
+            RCLONE_REMOTE="${2:?Missing rclone remote name}"
             shift 2
             ;;
         --force)
@@ -50,6 +59,7 @@ if [[ -z "$SOURCE_FOLDER" || -z "$BUCKET" || -z "$TARGET_FOLDER" ]]; then
     usage
 fi
 
+RCLONE_REMOTE="${RCLONE_REMOTE%:}"
 SOURCE_FOLDER="${SOURCE_FOLDER%/}"
 TARGET_FOLDER="${TARGET_FOLDER%/}"
 TARGET_FOLDER="${TARGET_FOLDER#/}"
@@ -205,6 +215,34 @@ upload_object() {
     done
 }
 
+# rclone handles multipart uploads and its own retries. Do not delete an
+# existing remote object on failure, or let rclone skip a manifest-selected file.
+upload_large_object() {
+    local object_path="$1"
+    local source_file="$2"
+    local content_type="$3"
+    local filename="$4"
+    local ext="$5"
+    local -a args
+
+    if ! command -v rclone >/dev/null 2>&1; then
+        echo "Large file requires rclone. Install with: brew install rclone" >&2
+        return 1
+    fi
+
+    args=(copyto "$source_file" "$RCLONE_REMOTE:$object_path"
+        --ignore-times --s3-upload-cutoff 64Mi --progress
+        --metadata-set "content-type=$content_type")
+
+    if needs_attachment_disposition "$ext"; then
+        args+=(--metadata-set "content-disposition=attachment; filename=\"$filename\"")
+    else
+        args+=(--metadata-set "content-disposition=inline")
+    fi
+
+    rclone "${args[@]}"
+}
+
 # Snapshot the source tree before uploads begin. Checkpointing replaces the
 # manifest inside SOURCE_FOLDER, and mutating a directory while find is walking
 # it can cause entries to be skipped on some platforms.
@@ -262,15 +300,27 @@ while IFS= read -r -d '' FILE; do
             )
         fi
 
-        echo "Uploading: $RELATIVE_PATH [$CONTENT_TYPE]"
+        # macOS BSD stat and GNU stat use different syntax.
+        if ! FILE_SIZE=$(stat -f '%z' "$FILE" 2>/dev/null) || [[ ! "$FILE_SIZE" =~ ^[0-9]+$ ]]; then
+            FILE_SIZE=$(stat -c '%s' "$FILE")
+        fi
+        UPLOAD_TOOL=wrangler
+        if (( FILE_SIZE > WRANGLER_MAX_BYTES )); then
+            UPLOAD_TOOL=rclone
+        fi
+        echo "Uploading: $RELATIVE_PATH [$CONTENT_TYPE] via $UPLOAD_TOOL ($FILE_SIZE bytes)"
         if needs_attachment_disposition "$EXT"; then
             echo "  Content-Disposition: attachment; filename=\"$FILENAME\""
         fi
 
         if [[ "$DRY_RUN" == false ]]; then
-            upload_object "$BUCKET/$OBJECT_KEY"
+            if [[ "$UPLOAD_TOOL" == rclone ]]; then
+                upload_large_object "$BUCKET/$OBJECT_KEY" "$FILE" "$CONTENT_TYPE" "$FILENAME" "$EXT"
+            else
+                upload_object "$BUCKET/$OBJECT_KEY"
+            fi
         else
-            echo "Would upload: $OBJECT_KEY"
+            echo "Would upload via $UPLOAD_TOOL: $OBJECT_KEY"
         fi
     fi
 
@@ -285,7 +335,9 @@ while IFS= read -r -d '' FILE; do
 done < "$FILE_LIST"
 
 # Remove the wrangler cache folder
-rm -fr .wrangler
+if [[ "$DRY_RUN" == false ]]; then
+    rm -fr .wrangler
+fi
 
 if [[ "$DRY_RUN" == false ]]; then
     # Replace the checkpointed manifest with the complete current file list.

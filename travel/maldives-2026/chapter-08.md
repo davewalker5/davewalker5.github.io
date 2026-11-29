@@ -8,6 +8,7 @@ tags: ["maldives", "moofushi", "south-ari-atoll", "reef-manta-ray", "mobula-alfr
 excerpt: "Snorkelling among reef manta rays in the plankton-rich waters of South Ari Atoll reveals the extraordinary grace of their underwater flight. An unforgettable encounter at Moofushi becomes an opportunity to explore how these remarkable animals swim, feed and navigate their ocean world"
 series: maldives2026
 assets: "/images/maldives/"
+movies: "/recordings/movies/"
 chapter: 8
 images:
 flying_through_the_water:
@@ -29,6 +30,12 @@ flying_through_the_water:
     credit: "David Walker, Field Notes Journal"
     license: "CC BY 4.0"
     license_link: "https://creativecommons.org/licenses/by/4.0"
+reef_manta_ray:
+  name: "OC-V-26-006.mp4"
+  caption: "Flying through water — a reef manta ray moves gracefully through the plankton-rich waters off Moofushi, its  pectoral fins rising and falling in a fluid, seemingly effortless rhythm"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 The water was cloudy with plankton, hardly the ideal conditions for underwater photography. But to the manta rays it was exactly the attraction. On 15<sup>th</sup> October we had one of those snorkelling encounters that remains vivid long after getting out of the water: Reef mantas moving gracefully through the murk, feeding as they went.
@@ -78,30 +85,7 @@ There is a temptation during a wildlife encounter to concentrate on obtaining th
 
 The video captures something of that experience. The manta's movement is continuous and fluid, and its shape changes dramatically as the fins rise and fall. Even through the plankton-clouded water, the grace of the animal is unmistakable.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-006.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Flying through water — a reef manta ray moves gracefully through the plankton-rich waters off Moofushi, its  pectoral fins rising and falling in a fluid, seemingly effortless rhythm
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-        </span>
-      <figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.reef_manta_ray %}
 
 Afterwards I spent time reviewing and improving the GoPro clips. Some were simply too murky to rescue meaningfully. A few captured enough of the encounter to keep. I rather like that imbalance - the experience was far greater than the images I brought back.
 

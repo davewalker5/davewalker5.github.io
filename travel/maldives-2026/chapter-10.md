@@ -53,6 +53,18 @@ sunset:
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
+nurse_sharks_underwater:
+  name: "/recordings/movies/OC-V-26-016.mp4"
+  caption: "Swimming amongst nurse sharks and graceful rays, with shoals of colourful fish darting between them. The video gives a real sense of what it was actually like to be there — the constant movement, the sheer number of animals, and the remarkable experience of sharing their underwater world"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
+nurse_sharks_drone:
+  name: "/movies/maldives/nurse-sharks-drone-001.mp4"
+  caption: "While we were in the water, surrounded by these magnificent animals, the Blue Tribe team were capturing the scene from above. It's only from up here that you really appreciate the scale of the gathering — sharks and rays moving through that impossibly turquoise water, accompanied by countless smaller fish"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 On 19<sup>th</sup> October we once again joined an organised excursion that swapped our familiar stretches of the reef around Moofushi for a different sort of marine encounter: Snorkelling with nurse sharks and rays.
@@ -63,30 +75,7 @@ It's one thing to glimpse a shark passing below a walkway or along the edge of a
 
 The encounter was organised through Blue Tribe. Once in the water, the sharks' movements quickly became the centre of attention: large bodies passing with a calm, assured economy that is difficult to appreciate from photographs alone.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-016.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Swimming amongst nurse sharks and graceful rays, with shoals of colourful fish darting between them. The video gives a real sense of what it was actually like to be there — the constant movement, the sheer number of animals, and the remarkable experience of sharing their underwater world
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets="" img=page.nurse_sharks_underwater %}
 
 The animals were identified to us as tawny nurse sharks, *Nebrius ferrugineus*, and alongside them were large rays, identified from our observations and imagery as pink whiprays, *Pateobatis fai*.
 
@@ -104,24 +93,7 @@ I was fortunate enough to take some GoPro footage, although being in the middle 
 
 Blue Tribe also provided drone footage of the excursion, photographed by Tiger. We purchased the footage and received permission to share it.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/movies/maldives/nurse-sharks-drone-001.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        While we were in the water, surrounded by these magnificent animals, the Blue Tribe team were capturing the scene from above. It's only from up here that you really appreciate the scale of the gathering — sharks and rays moving through that impossibly turquoise water, accompanied by countless smaller fish.
-      </span>
-      <span class="credit">
-          Drone footage courtesy of Blue Tribe Moofushi, shared with permission
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets="" img=page.nurse_sharks_drone %}
 
 The aerial perspective is a revelation. The relationship between the swimmers, the sharks, the rays and the surrounding water becomes much clearer. Moments that felt close and immediate in the sea can be seen as part of a much larger scene.
 

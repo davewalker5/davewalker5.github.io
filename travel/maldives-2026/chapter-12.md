@@ -8,8 +8,15 @@ tags: ["maldives", "moofushi", "south-ari-atoll", "spinner-dolphins", "stenella-
 excerpt: "A dolphin-watching trip brings a pod of spinner dolphins, a youngster and an unexpectedly emotional moment on the Indian Ocean"
 series: maldives2026
 assets: "/images/maldives/"
+movies: "/recordings/movies/"
 chapter: 12
 images:
+spinner_dolphins:
+    name: "OC-V-26-005.mp4"
+    caption: "Spinner dolphins surfacing and travelling together in the waters around South Ari Atoll. The footage captures the rhythm of an encounter that still photographs can only hint at"
+    credit: "David Walker, Field Notes Journal"
+    license: "CC BY 4.0"
+    license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 Some wildlife encounters are unforgettable because they're spectacular. Others stay with you because of how they make you feel. Our dolphin-watching excursion from Moofushi on 13<sup>th</sup> October managed to be both.
@@ -72,30 +79,7 @@ Watching the dolphins surface and move through the water gives a better impressi
 
 And, of course, the recording preserves a little of the experience for a time when the holiday itself has become a more distant memory.
 
-<div class="blog-image-grid blog-image-grid--1-col no-print">
-  <figure>
-    <div id="video-wrap" class="report-image-wrap">
-      <video id="recording-video" class="responsive" controls preload="metadata">
-        <source id="recording-source" src="{{ site.assets_url }}/recordings/movies/OC-V-26-005.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <figcaption>
-      <span class="caption">
-        Spinner dolphins surfacing and travelling together in the waters around South Ari Atoll. The footage captures the rhythm of an encounter that still photographs can only hint at
-      </span>
-      <span class="credit">
-          David Walker, Field Notes Journal
-            (
-            
-              <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener" target="_blank">
-                CC BY 4.0
-              </a>
-            )
-      </span>
-    </figcaption>
-  </figure>
-</div>
+{% include fullwidth-movie.html assets=page.movies img=page.spinner_dolphins %}
 
 ## The Privilege of Seeing Them
 
