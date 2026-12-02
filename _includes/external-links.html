@@ -1,0 +1,33 @@
+{% assign external_links = site.data.reference_links | where: "category", "Links" | sort: "title" %}
+<table class="data-table">
+  <thead>
+    <tr>
+      <th scope="col">Area</th>
+      <th>Title</th>
+      <th scope="col">Description</th>
+      <th scope="col">URL</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for link in external_links %}
+    <tr>
+      <td>{{ link.area | escape }}</td>
+      <td>
+        {{ link.title | escape }}
+      </td>
+      <td>
+        {% if link.description %}
+          {{ link.description | escape }}
+        {% else %}
+          <span>-</span>
+        {% endif %}
+      </td>
+      <td><a href="{{ link.url | escape }}">{{ link.url | escape }}</a></td>
+    </tr>
+    {% else %}
+    <tr>
+      <td colspan="3" class="muted">No external links yet.</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

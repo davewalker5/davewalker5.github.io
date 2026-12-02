@@ -1,13 +1,19 @@
 ---
 layout: default
 title: Reference Data
-description: Reference datasets used by the Field Notes project, including aircraft airport data, wildlife species data, and supporting SQLite databases.
+description: Reference datasets used by Field Notes, including aircraft airport data, wildlife species data, and supporting SQLite databases.
 breadcrumb: Reference Data
 permalink: /reference/
 body_class: reference
 ---
 
 # Reference
+
+## Links
+
+A collection of interesting and useful external resources relating to the subjects explored in Field Notes.
+
+{% include external-links.html %}
 
 ## eBooks
 
@@ -35,7 +41,7 @@ These datasets support the wildlife, aircraft, and weather reports published els
 
 {% assign categories = site.data.reference_links | map: "category" | uniq | sort %}
 {% for category in categories %}
-  {% if category != "Booklets" and category != "eBooks" and category != "Simulation Files" %}
+  {% if category != "Booklets" and category != "eBooks" and category != "Simulation Files" and category != "Links" %}
 <h3>{{ category }}</h3>
 {% include reference-table.html category=category %}
   {% endif %}

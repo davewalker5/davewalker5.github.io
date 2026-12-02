@@ -13,14 +13,6 @@
   title: Wildlife Location Details
   url: /reference/wildlife-locations/
   category: Reference Tables
-- area: Wildlife
-  title: UK Bat Emergence Times and Call Frequency Reference
-  url: /reference/bats/
-  category: Reference Tables
-- area: Wildlife
-  title: UK Bat Emergence Times Calculator
-  url: /reference/bats/emergence/
-  category: Reference Tables
 
 # --------------------------------------------------------------------------------
 # Additional Reports
@@ -46,11 +38,6 @@
 - area: Wildlife
   title: A Year In the Life of Abingdon
   url: /downloads/booklets/year-in-life-abingdon.pdf
-  category: Booklets
-
-- area: Wildlife
-  title: UK Bat Emergence Times and Call Frequency Reference
-  url: /downloads/booklets/uk-bats-reference.pdf
   category: Booklets
 
 - area: Wildlife
@@ -187,3 +174,12 @@
   url: /downloads/databases/naturerecorder.db.gz
   reference: FN-NR-DATA
   category: Databases
+
+# --------------------------------------------------------------------------------
+# External Links
+# --------------------------------------------------------------------------------
+- area: Wildlife
+  title: "Bat O'Clock"
+  description: "Bat emergence times reference"
+  url: https://www.batoclock.eu/
+  category: Links
