@@ -37,7 +37,7 @@ The tools used to collect, organise, and present these records are available as 
 
 ## Reference Data
 
-These datasets support the wildlife, aircraft, and weather reports published elsewhere on the site. Some can be explored online, while others are available as downloadable SQLite databases used to generate the analyses.
+These datasets support the wildlife, and aircraft reports published elsewhere on the site. Some can be explored online, while others are available as downloadable SQLite databases used to generate the analyses.
 
 {% assign categories = site.data.reference_links | map: "category" | uniq | sort %}
 {% for category in categories %}

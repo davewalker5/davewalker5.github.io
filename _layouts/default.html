@@ -160,7 +160,7 @@
     "@type": "WebSite",
     "name": "{{ site.title | default: 'Field Notes Journal' }}",
     "url": "{{ site.url | default: 'https://www.fieldnotesjournal.uk' }}",
-    "description": "{{ site.description | default: 'Personal observational reports and datasets covering wildlife, aircraft, microscopy, weather, and reference data.' | jsonify | remove_first: '"' | remove: '"' }}"
+    "description": "{{ site.description | default: 'Personal observational reports and datasets covering wildlife, aircraft, microscopy, and reference data.' | jsonify | remove_first: '"' | remove: '"' }}"
   }
   </script>
 
@@ -198,12 +198,6 @@
         "position": 5,
         "name": "Aircraft Sighting Reports",
         "item": "https://fieldnotesjournal.uk/aircraft/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 6,
-        "name": "Weather Reports",
-        "item": "https://fieldnotesjournal.uk/weather/"
       },
       {
         "@type": "ListItem",

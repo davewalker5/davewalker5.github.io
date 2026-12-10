@@ -47,9 +47,6 @@ MICROSCOPY_BUILD_REQUIRED=$?
 "$SCRIPT_DIR/check-build-required.sh" recordings
 RECORDINGS_BUILD_REQUIRED=$?
 
-"$SCRIPT_DIR/check-build-required.sh" weather
-WEATHER_BUILD_REQUIRED=$?
-
 "$SCRIPT_DIR/check-build-required.sh" wildlife
 WILDLIFE_BUILD_REQUIRED=$?
 
@@ -68,7 +65,6 @@ echo "Dry run            : $DRY_RUN"
 echo "No CDN upload      : $NO_UPLOAD"
 echo "Aircraft rebuild   : $AIRCRAFT_BUILD_REQUIRED"
 echo "Wildlife rebuild   : $WILDLIFE_BUILD_REQUIRED"
-echo "Weather rebuild    : $WEATHER_BUILD_REQUIRED"
 echo "Microscopy rebuild : $MICROSCOPY_BUILD_REQUIRED"
 echo "Recordings rebuild : $RECORDINGS_BUILD_REQUIRED"
 
@@ -78,7 +74,7 @@ if [[ "$STATUS_ONLY" == "true" ]]; then
 fi
 
 # If a build isn't required, exit
-if [[ $AIRCRAFT_BUILD_REQUIRED -eq 0 && $WILDLIFE_BUILD_REQUIRED -eq 0 && $WEATHER_BUILD_REQUIRED -eq 0  && $MICROSCOPY_BUILD_REQUIRED -eq 0 && $RECORDINGS_BUILD_REQUIRED -eq 0 ]]; then
+if [[ $AIRCRAFT_BUILD_REQUIRED -eq 0 && $WILDLIFE_BUILD_REQUIRED -eq 0 && $MICROSCOPY_BUILD_REQUIRED -eq 0 && $RECORDINGS_BUILD_REQUIRED -eq 0 ]]; then
     echo "Rebuild is not required"
     exit 0
 fi
@@ -121,7 +117,7 @@ if [[ $RECORDINGS_BUILD_REQUIRED -eq 1 ]]; then
 fi
 
 # Run the Jupyter notebooks to update the reports
-"$SCRIPT_DIR/run-notebooks.sh" $AIRCRAFT_BUILD_REQUIRED $WILDLIFE_BUILD_REQUIRED $WEATHER_BUILD_REQUIRED
+"$SCRIPT_DIR/run-notebooks.sh" $AIRCRAFT_BUILD_REQUIRED $WILDLIFE_BUILD_REQUIRED
 
 # Perform the transfer to the CDN - this will also generate the CDN manifest
 if [[ "$NO_UPLOAD" != "true" ]]; then
@@ -131,7 +127,6 @@ if [[ "$NO_UPLOAD" != "true" ]]; then
     declare -a DATA_FILE_TYPES=(
         "aircraft-manufacturers"
         "aircraft-reports"
-        "weather-reports"
         "wildlife-reports"
     )
 
