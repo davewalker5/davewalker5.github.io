@@ -148,67 +148,6 @@ def extract_aircraft_reports(cdn_folder: Path, entries: Iterable[ManifestEntry])
     return sorted(rows, key=lambda r: r["base"].lower())
 
 
-def extract_weather_reports(cdn_folder: Path, entries: Iterable[ManifestEntry]) -> list[Record]:
-    """
-    Extract weather report definitions. The path pattern for these entries is
-    expected to be:
-
-    weather/reports/<category>/<base>.png
-    weather/reports/<category>/<base>.xlsx
-
-    The output is deliberately one flat data file with a category field, so the
-    weather landing page can derive its category list and category pages can
-    filter reports from the same canonical source.
-
-    :param cdn_folder: Path to the CDN root folder
-    :param entries:
-    :return: Dictionary of category, category title, base name, report title, PNG path and XLSX path
-    """
-    del cdn_folder  # The manifest is the authority for which files exist.
-
-    seen: dict[tuple[str, str], set[str]] = {}
-
-    for rel_path, _checksum in entries:
-        parts = rel_path.split("/")
-
-        if len(parts) != 4:
-            continue
-
-        if parts[:2] != ["weather", "reports"]:
-            continue
-
-
-        category = parts[2]
-        filename = parts[3]
-
-        if "." not in filename:
-            continue
-
-        base, ext = filename.rsplit(".", 1)
-        ext = ext.lower()
-
-        if ext not in {"png", "xlsx"}:
-            continue
-
-        seen.setdefault((category, base), set()).add(ext)
-
-    rows: list[Record] = []
-
-    for (category, base), extensions in seen.items():
-        rows.append(
-            {
-                "category": category,
-                "base": base,
-                "title": title_from_base(base),
-                "png_path": f"/weather/reports/{category}/{base}.png",
-                "xlsx_path": f"/weather/reports/{category}/{base}.xlsx" if "xlsx" in extensions else ""
-            }
-        )
-
-    return sorted(rows, key=lambda r: (r["category"].lower(), r["base"].lower()))
-
-
-
 def title_from_slug(value: str) -> str:
     """
     Convert a path slug or filename base into a display label.
@@ -409,14 +348,12 @@ def write_yaml(records: list[Record], path: Path, dry_run: bool) -> None:
 EXTRACTORS: dict[str, Extractor] = {
     "aircraft-manufacturers": extract_aircraft_manufacturers,
     "aircraft-reports": extract_aircraft_reports,
-    "weather-reports": extract_weather_reports,
     "wildlife-reports": extract_wildlife_reports,
 }
 
 DATA_FILES: dict[str, str] = {
     "aircraft-manufacturers": "aircraft_manufacturer_reports.yml",
     "aircraft-reports": "aircraft_reports.yml",
-    "weather-reports": "weather_reports.yml",
     "wildlife-reports": "wildlife_reports.yml",
 }
 

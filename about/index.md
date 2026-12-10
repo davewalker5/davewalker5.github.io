@@ -8,7 +8,7 @@ description: The ideas, methods and philosophy behind Field Notes Journal — a 
 
 Field Notes Journal is a long-term practice of paying close attention: principally to the natural world, but also to music, places, objects and other things that invite a closer look.
 
-It began with a simple habit: making notes about things I observed. Wildlife sightings, weather, microscope slides, museum visits, landscapes, fossils, journeys and everyday encounters gradually accumulated into notebooks, photographs and records. Natural history remains at the heart of the site, but the same habit of attention now extends to other enduring interests.
+It began with a simple habit: making notes about things I observed. Wildlife sightings, microscope slides, museum visits, landscapes, fossils, journeys and everyday encounters gradually accumulated into notebooks, photographs and records. Natural history remains at the heart of the site, but the same habit of attention now extends to other enduring interests.
 
 Individual observations are valuable. Their greatest value, however, often lies in the questions they inspire.
 
@@ -27,7 +27,7 @@ Every project begins with curiosity:
 - Sometimes that curiosity is prompted by a bird seen during a morning walk
 - Sometimes by an unfamiliar plant beneath the microscope
 - Sometimes by a fossil in a museum cabinet or a paragraph in a book that raises an unexpected question
-- Sometimes by travelling through an unfamiliar landscape and noticing how place, wildlife, weather and human movement fit together
+- Sometimes by travelling through an unfamiliar landscape and noticing how place, wildlife and human movement fit together
 - Sometimes by hearing a familiar song with different ears, examining a record, or noticing a pattern in my music collection
 
 What happens next is rarely predictable. Observation raises questions and questions lead to reading that, in turn, suggests new observations.

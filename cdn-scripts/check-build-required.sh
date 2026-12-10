@@ -11,7 +11,6 @@ SITES=(
     "aircraft"
     "microscopy"
     "recordings"
-    "weather"
     "wildlife"
 )
 
@@ -19,7 +18,6 @@ ASSET=(
     "$CDN_ROOT/downloads/databases/flightrecorder.db.gz"
     "$PROJECT_ROOT/_data/leitz_plates.csv"
     "$PROJECT_ROOT/_data/recording_index.csv"
-    "$CDN_ROOT/downloads/databases/weather.db.gz"
     "$CDN_ROOT/downloads/databases/naturerecorder.db.gz"
 )
 
@@ -27,7 +25,6 @@ LIVE_DBS=(
     "$FLIGHT_RECORDER_DB"
     "$MICROSCOPY_PLATE_LIBRARY/plate_library.db"
     "$WILDLIFE_RECORDINGS_LIBRARY/Index.xlsx"
-    "$WEATHER_DB"
     "$NATURE_RECORDER_DB"
 )
 

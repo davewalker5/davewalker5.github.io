@@ -51,11 +51,6 @@
   category: tools
   description: Used to maintain a catalogue of photomicrographic plates and investigations
   link: https://github.com/davewalker5/PlateLibrary
-- title: Raspberry Pi Weather Station
-  category: tools
-  description: A small environmental monitoring system that records local weather
-    conditions
-  link: https://github.com/davewalker5/RPi-WeatherStation
 - title: RC2014
   category: tools
   description: Programs exploring what can be done with an RC2014 Mini II retrocomputer

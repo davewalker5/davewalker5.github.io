@@ -17,10 +17,6 @@
 # --------------------------------------------------------------------------------
 # Additional Reports
 # --------------------------------------------------------------------------------
-- area: Weather
-  title: Weather reports
-  url: /weather/
-  category: Additional Reports
 
 # --------------------------------------------------------------------------------
 # PDF Booklets
@@ -161,12 +157,6 @@
   title: Plate library database
   url: /downloads/databases/plate_library.db.gz
   reference: FN-MICRO-DATA
-  category: Databases
-
-- area: Weather
-  title: RPi-Weather Station SQLite database
-  url: /downloads/databases/weather.db.gz
-  reference: FN-WE-DATA
   category: Databases
 
 - area: Wildlife

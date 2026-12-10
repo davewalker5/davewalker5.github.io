@@ -50,7 +50,6 @@ echo "Regenerated local CDN manifest: $CDN_MANIFEST"
 declare -a DATA_FILE_TYPES=(
     "aircraft-manufacturers"
     "aircraft-reports"
-    "weather-reports"
     "wildlife-reports"
 )
 

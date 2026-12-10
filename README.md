@@ -47,7 +47,7 @@ The site includes a growing body of computational ecology work based around ODE-
 These models are used to explore and classify patterns such as:
 
 - Seasonal emergence and decline
-- Eesident detectability variation
+- Resident detectability variation
 - Winter visitor behaviour
 - Migration timing
 - Phenological overlap
@@ -95,10 +95,6 @@ Observational microscopy using a restored 1912 Leitz microscope, documenting spe
 
 The microscopy work combines historical optical instruments with modern digital publication workflows.
 
-### Weather Station Monitoring
-
-Environmental monitoring using a Raspberry Pi–based weather station recording local atmospheric conditions and long-term environmental trends.
-
 ## Data, Reports, and Visualisations
 
 Reports across the site include:
@@ -125,7 +121,6 @@ The tools used to collect, organise, and analyse these records are available as 
 | [Plate Library](https://github.com/davewalker5/PlateLibrary)                       | Catalogue of photomicrographic plates and investigations                |
 | [Flight Recorder](https://github.com/davewalker5/FlightRecorder)                   | Capture and analysis of aircraft observations                           |
 | [ADS-B BaseStation Reader](https://github.com/davewalker5/ADS-B-BaseStationReader) | ADS-B tracking tool for live aircraft monitoring                        |
-| [Raspberry Pi Weather Station](https://github.com/davewalker5/RPi-WeatherStation)  | Environmental monitoring system for local weather data                  |
 
 ## About the Project
 

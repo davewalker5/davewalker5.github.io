@@ -5,7 +5,6 @@ section "Running Jupyter Notebooks"
 # Capture the site rebuild flags
 RUN_AIRCRAFT_NOTEBOOKS=$1
 RUN_WILDLIFE_NOTEBOOKS=$2
-RUN_WEATHER_NOTEBOOKS=$3
 
 # Suppress warnings about the output file extension
 export PYTHONWARNINGS="ignore"
@@ -41,10 +40,6 @@ while IFS= read -r file; do
     fi
 
     if [[ $RUN_WILDLIFE_NOTEBOOKS -eq 1 && "$sitename" == "wildlife" ]]; then
-        RUN_NOTEBOOK=1
-    fi
-
-    if [[ $RUN_WEATHER_NOTEBOOKS -eq 1 && "$sitename" == "weather" ]]; then
         RUN_NOTEBOOK=1
     fi
 
