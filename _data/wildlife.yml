@@ -85,6 +85,12 @@
   description: "Turning recreational Maldives wildlife footage into structured, traceable natural history observations."
   link: /wildlife/from-encounter-to-evidence/
 
+- title: "Exploring Collective Behaviour"
+  category: "projects"
+  type: "Computational"
+  description: "Exploring how individual interactions give rise to shoaling, schooling and milling through computational simulation, quantitative analysis and systematic experimentation"
+  link: /wildlife/collective-behaviour/
+
 # --------------------------------------------------------------------------------
 # Reports
 # --------------------------------------------------------------------------------
