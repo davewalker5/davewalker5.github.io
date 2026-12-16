@@ -162,7 +162,7 @@ The simulation provides a simplified experimental framework for exploring aspect
 
 ## Investigating the Behaviours Yourself
 
-The [interactive Octopus Explorer](/wildlife/octopus/explorer/) allows you to experiment with these behaviours directly in your browser.
+The [interactive Octopus Explorer](/modelling/octopus/explorer/) allows you to experiment with these behaviours directly in your browser.
 
 You can assign movement targets, adjust individual arm parameters, reposition environmental objects, and examine how the controller responds to different conditions.
 

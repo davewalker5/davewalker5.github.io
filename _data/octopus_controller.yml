@@ -2,28 +2,28 @@ series_name: "Octopus Controller"
 chapters:
   - title: "Central Controller"
     description: "How a central controller coordinates eight independent arms without prescribing every movement"
-    url: /wildlife/octopus/central-controller.html
+    url: /modelling/octopus/central-controller.html
 
   - title: "Reach Controller and Arm Movement"
     description: "How neighbouring segments coordinate flexible reaching, sensing, avoidance and grasping"
-    url: /wildlife/octopus/reach-controller.html
+    url: /modelling/octopus/reach-controller.html
 
   - title: "Hazards"
     description: "How local hazard detection and recoil differ from obstacle avoidance"
-    url: /wildlife/octopus/hazards.html
+    url: /modelling/octopus/hazards.html
 
   - title: "Conflict Resolution"
     description: "How a distributed controller resolves competing goals and local responses"
-    url: /wildlife/octopus/conflict-resolution.html
+    url: /modelling/octopus/conflict-resolution.html
 
   - title: "Demonstrations"
     description: "Exploring the individual behaviours of an octopus-inspired controller"
-    url: /wildlife/octopus/demonstrations.html
+    url: /modelling/octopus/demonstrations.html
 
   - title: "Behaviour Showcase"
     description: "Demonstrating independent arm control, local sensing, obstacle avoidance and grasping"
-    url: /wildlife/octopus/showcase.html
+    url: /modelling/octopus/showcase.html
 
   - title: "A Tribute to Charles"
     description: "An affectionate tribute to an octopus more interested in dismantling an experiment than cooperating with it"
-    url: /wildlife/octopus/tribute.html
+    url: /modelling/octopus/tribute.html

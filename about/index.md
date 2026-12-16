@@ -38,24 +38,19 @@ Each project answers some questions while raising others.
 
 Learning is therefore not a straight path but a continuing cycle of observation, enquiry and reflection.
 
-## Observation and Computational Natural History
+## Observation, Analysis and Computational Modelling
 
-Observation remains the foundation of Field Notes Journal, but observation is not always sufficient to explain what has been observed.
+Observation remains the foundation of Field Notes Journal, but the questions it inspires can lead in different directions.
 
-Some investigations therefore develop into computational models that explore how natural systems behave under different assumptions. These models are not intended to replace observation but to complement it. They provide a way of testing ideas, exploring mechanisms and asking questions that would otherwise remain difficult to investigate.
+Some investigations use computational methods to analyse accumulated observations, revealing patterns and relationships that might otherwise remain hidden. Seasonal ecology is one example of how long-term recording can develop into a deeper understanding of the natural world.
 
-Projects have explored subjects including shell morphology, stromatolite growth, molecular evolution, phylogenetic reconstruction and ecological pattern.
+Other investigations begin with questions about the mechanisms underlying biological form, growth, evolution and behaviour. Inspired by observations, wider reading and curiosity about natural systems, computational models provide a means of exploring these questions through experimentation. Some of the projects in this category have explored shell morphology, stromatolite growth, molecular evolution, chromatophore behaviour, octopus control systems and the emergence of collective behaviour.
 
-The objective is always the same:
-
-- Not simply to build software
-- Not simply to produce simulations
-
-But to understand the natural systems that inspired them more clearly.
+These models are not intended to replace observation, but to complement it, providing a way of testing ideas, exploring mechanisms and investigating how complex structures, patterns and behaviours can emerge from relatively simple processes and interactions.
 
 ## A Way of Looking at Nature
 
-Field Notes Journal is built on a simple belief.
+Field Notes Journal is built on a simple belief:
 
 > _Every organism has something to teach us if we take the time to observe carefully_
 

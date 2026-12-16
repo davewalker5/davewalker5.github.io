@@ -1,0 +1,13 @@
+series_name: "Exploring Collective Behaviour"
+chapters:
+- title: Emergent Collective Behaviour
+  url: /modelling/collective-behaviour/emergent-behaviour.html
+  description: How local interactions can give rise to collective organisation
+
+- title: The Model
+  url: /modelling/collective-behaviour/the-model.html
+  description: How repulsion, orientation and attraction determine the preferred direction of an individual fish
+
+- title: Responding to a Threat
+  url: /modelling/collective-behaviour/responding-to-threat.html
+  description: How local detection, escape responses and social information can produce collective responses to predators

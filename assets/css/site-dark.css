@@ -1976,3 +1976,25 @@ code {
   border-radius: 4px;
   padding: 0.1rem 0.3rem;
 }
+
+/* =========================================================
+   25. Notes
+   ========================================================= */
+
+blockquote.note {
+    border-left: 4px solid #0969da;
+    padding: 0.5rem 1rem;
+    margin: 1.5rem 0;
+    background-color: transparent;
+    font-style: normal;
+    color: inherit;
+}
+
+blockquote.note > p:first-child {
+    color: #0969da;
+    margin-top: 0;
+}
+
+blockquote.note > p:last-child {
+    margin-bottom: 0;
+}

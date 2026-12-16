@@ -31,24 +31,6 @@
   description: "Explorations of bat echolocation through spectrogram analysis, pulse timing, and behavioural structure"
   link: /wildlife/batcalls/
 
-- title: "Computational Shell Morphology"
-  category: "projects"
-  type: "Computational"
-  description: "Explorations of shell growth and coiling geometry using logarithmic spirals and procedural natural history models"
-  link: /wildlife/shells/
-
-- title: "Stromatolite Growth Modelling"
-  category: "projects"
-  type: "Computational"
-  description: "Explorations of stromatolite growth through computational ecology, environmental forcing, and emergent structure"
-  link: /wildlife/stromatolites/
-
-- title: "Computational Molecular Evolution"
-  category: "projects"
-  type: "Computational"
-  description: "Explorations of molecular evolution through computational modelling, phylogenetic reconstruction, and fossil calibration"
-  link: /wildlife/molecularclock/
-
 - title: "Pocket Ecology"
   category: "projects"
   type: "Tooling"
@@ -66,18 +48,6 @@
   type: "Reading"
   description: "A reading project based on Peter Godfrey-Smith’s Other Minds, investigating questions about intelligence, sentience and consciousness"
   link: /wildlife/other-minds/
-
-- title: "Chromatophore Simulation"
-  category: "projects"
-  type: "Computational"
-  description: "Explorations of cephalopod-inspired chromatophore behaviour, dynamic skin patterning, and emergent visual displays"
-  link: /wildlife/chromatophores/
-
-- title: "Octopus Controller"
-  category: "projects"
-  type: "Computational"
-  description: "Exploring how an octopus-inspired simulation uses distributed arm control to turn simple movement rules into coordinated behaviour"
-  link: /wildlife/octopus/
 
 - title: "From Encounter to Evidence"
   category: "projects"

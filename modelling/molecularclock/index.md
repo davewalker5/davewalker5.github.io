@@ -3,7 +3,7 @@ layout: default
 title: Computational Molecular Evolution
 description: Explorations of molecular evolution, phylogenetic tree reconstruction and fossil calibration through computational models and interactive simulations
 breadcrumb: Computational Molecular Evolution
-permalink: /wildlife/molecularclock/
+permalink: /modelling/molecularclock/
 assets: "/images/molecularclock/"
 reconstructed:
    name: "nj-hky85-reconstructed-comparison.png"
@@ -48,7 +48,7 @@ Readers can simulate sequence evolution under different molecular clock models, 
 Rather than simply presenting finished results, the explorer encourages experimentation with the assumptions behind each method and illustrates how changes to evolutionary models influence the trees that are ultimately reconstructed.
 
 <p class="feature-invite-action">
-<a href="/wildlife/molecularclock/explorer/">Launch the Molecular Clock Explorer</a>
+<a href="/modelling/molecularclock/explorer/">Launch the Molecular Clock Explorer</a>
 </p>
 
 ## Contents

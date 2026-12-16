@@ -134,6 +134,15 @@
     needing a per-page include. If you later want to optimise performance, this
     can be made conditional via front matter.
   {%- endcomment -%}
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      }
+    };
+  </script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
   {%- comment -%}

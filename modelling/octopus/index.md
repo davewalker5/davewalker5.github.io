@@ -3,7 +3,7 @@ layout: default
 title: Octopus Controller
 breadcrumb: Octopus Controller
 description: Exploring how an octopus-inspired simulation uses distributed arm control, local sensing, hazard response and grasping to turn simple movement rules into coordinated behaviour
-permalink: /wildlife/octopus/
+permalink: /modelling/octopus/
 ---
 
 # Octopus Controller
@@ -66,7 +66,7 @@ Reading about distributed control is one thing; watching the individual arms res
 The interactive Octopus Explorer lets you select scenarios, inspect individual arms, move targets and environmental objects, and adjust movement parameters. You can also pause the simulation or advance it one step at a time to examine movements and contact events that might otherwise pass too quickly to see.
 
 <p class="feature-invite-action">
-  <a href="/wildlife/octopus/explorer/">Launch the Octopus Explorer</a>
+  <a href="/modelling/octopus/explorer/">Launch the Octopus Explorer</a>
 </p>
 
 A few experiments worth trying:
