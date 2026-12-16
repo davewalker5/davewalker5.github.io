@@ -133,6 +133,11 @@ The findings of an experiment may challenge existing assumptions, expose limitat
 
 ## Contents
 
+> **ⓘ Note — Under Construction**
+>
+> This section is being published progressively. The initial chapters cover the scientific background, the computational model and predator avoidance, with further chapters on behavioural analysis, experimental methodology and interpretation currently in preparation.
+{: .note}
+
 The following pages document an ongoing investigation, progressing from the biological principles of collective behaviour through the computational model, the analysis of simulated behaviour and the design, findings and interpretation of successive experiments.
 
 <table class="data-table">
