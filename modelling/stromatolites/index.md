@@ -3,7 +3,7 @@ layout: default
 title: Stromatolite Growth Modelling
 description: An exploration of how microbial growth, sedimentation and environmental change combine to produce the layered structures of stromatolites through computational modelling.
 breadcrumb: Stromatolite Growth Modelling
-permalink: /wildlife/stromatolites/
+permalink: /modelling/stromatolites/
 assets: "/images/modelling/stromatolites/"
 banner_image:
    name: "3d-circular-domed-final-surface-render.png"
@@ -200,15 +200,15 @@ Rather than viewing only the final stromatolite surface and accompanying growth 
 Three explorers are available, corresponding to the progressively more sophisticated three-dimensional models developed throughout the project:
 
 <p class="feature-invite-action">
-<a href="/wildlife/stromatolites/3d-rectangular-interactive.html">Launch the 3D Rectangular Model Explorer</a>
+<a href="/modelling/stromatolites/3d-rectangular-interactive.html">Launch the 3D Rectangular Model Explorer</a>
 </p>
 
 <p class="feature-invite-action">
-<a href="/wildlife/stromatolites/3d-circular-interactive.html">Launch the 3D Circular Masked Model Explorer</a>
+<a href="/modelling/stromatolites/3d-circular-interactive.html">Launch the 3D Circular Masked Model Explorer</a>
 </p>
 
 <p class="feature-invite-action">
-<a href="/wildlife/stromatolites/3d-domed-interactive.html">Launch the 3D Circular Domed Model Explorer</a>
+<a href="/modelling/stromatolites/3d-domed-interactive.html">Launch the 3D Circular Domed Model Explorer</a>
 </p>
 
 The explorer introduces no new biology. Its purpose is simply to provide another way of understanding how increasingly realistic stromatolite morphology emerges from the same underlying biological framework.

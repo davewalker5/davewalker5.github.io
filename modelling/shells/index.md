@@ -3,7 +3,7 @@ layout: default
 title: Computational Shell Morphology
 description: Explorations of shell growth, coiling geometry, and biological morphospace using logarithmic spirals, swept apertures, and procedural natural history models
 breadcrumb: Computational Shell Morphology
-permalink: /wildlife/shells/
+permalink: /modelling/shells/
 assets: "/images/modelling/shells/"
 contact_sheet:
    name: "contact-sheet.png"
@@ -48,7 +48,7 @@ The shell models described throughout this project can also be explored interact
 Rather than viewing a fixed set of examples, the explorer allows you to browse the morphological families, compare shell forms and investigate how changes in growth parameters influence shell geometry.
 
 <p class="feature-invite-action">
-<a href="/wildlife/shells/explorer.html">Launch the Morphology Explorer</a>
+<a href="/modelling/shells/explorer.html">Launch the Morphology Explorer</a>
 </p>
 
 ## Contents
@@ -86,6 +86,6 @@ This work was inspired by the mathematics of logarithmic shell growth and by the
 
 The models, visualisations and implementations presented here were developed specifically for this project.
 
-For the historical and theoretical background, please see the section on [Background and Historical Context]({% link wildlife/shells/background.md %})
+For the historical and theoretical background, please see the section on [Background and Historical Context]({% link modelling/shells/background.md %})
 
 {% include logspiral-invitation.html %}

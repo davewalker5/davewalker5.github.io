@@ -1,0 +1,38 @@
+# --------------------------------------------------------------------------------
+# Projects
+# --------------------------------------------------------------------------------
+- title: "Computational Shell Morphology"
+  category: "projects"
+  type: "Computational"
+  description: "Explorations of shell growth and coiling geometry using logarithmic spirals and procedural natural history models"
+  link: /modelling/shells/
+
+- title: "Stromatolite Growth Modelling"
+  category: "projects"
+  type: "Computational"
+  description: "Explorations of stromatolite growth through computational ecology, environmental forcing, and emergent structure"
+  link: /modelling/stromatolites/
+
+- title: "Computational Molecular Evolution"
+  category: "projects"
+  type: "Computational"
+  description: "Explorations of molecular evolution through computational modelling, phylogenetic reconstruction, and fossil calibration"
+  link: /modelling/molecularclock/
+
+- title: "Chromatophore Simulation"
+  category: "projects"
+  type: "Computational"
+  description: "Explorations of cephalopod-inspired chromatophore behaviour, dynamic skin patterning, and emergent visual displays"
+  link: /modelling/chromatophores/
+
+- title: "Octopus Controller"
+  category: "projects"
+  type: "Computational"
+  description: "Exploring how an octopus-inspired simulation uses distributed arm control to turn simple movement rules into coordinated behaviour"
+  link: /modelling/octopus/
+
+- title: "Exploring Collective Behaviour"
+  category: "projects"
+  type: "Computational"
+  description: "Exploring how individual interactions give rise to shoaling, schooling and milling through computational simulation, quantitative analysis and systematic experimentation"
+  link: /modelling/collective-behaviour/

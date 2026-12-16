@@ -3,7 +3,7 @@ layout: default
 title: Collective Behaviour
 breadcrumb: Collective Behaviour
 description: Exploring how collective animal behaviour emerges from individual interactions through computational simulation, behavioural analysis, comparative experiments and the interpretation of quantitative evidence
-permalink: /wildlife/collective-behaviour/
+permalink: /modelling/collective-behaviour/
 assets: "/images/modelling/shoaling/"
 movies: "/movies/modelling/shoaling/"
 shoal_sim:

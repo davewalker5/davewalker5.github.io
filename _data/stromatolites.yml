@@ -5,55 +5,55 @@ chapters:
   # --------------------------------------------------------------------------------
   - title: "The Core Growth Model"
     description: "The biological equations that underpin simulated stromatolite development"
-    url: /wildlife/stromatolites/core-model.html
+    url: /modelling/stromatolites/core-model.html
 
   - title: "Seasonal Environmental Forcing"
     description: "How annual cycles of light and temperature influence microbial growth"
-    url: /wildlife/stromatolites/seasonal-forcing.html
+    url: /modelling/stromatolites/seasonal-forcing.html
 
   - title: "Sediment Burial Events"
     description: "How episodic sediment deposition creates new laminae through burial and recolonisation"
-    url: /wildlife/stromatolites/sediment-burial.html
+    url: /modelling/stromatolites/sediment-burial.html
 
   - title: "Light Attentuation"
     description: "Modelling how water depth controls the light reaching the microbial surface"
-    url: /wildlife/stromatolites/light-attenuation.html
+    url: /modelling/stromatolites/light-attenuation.html
 
   # --------------------------------------------------------------------------------
   # Model Interpretations
   # --------------------------------------------------------------------------------
   - title: "1-D Reference Model"
     description: "Interpreting the outputs of the 1-D reference implementation of stromatolite growth"
-    url: /wildlife/stromatolites/1d-reference-model.html
+    url: /modelling/stromatolites/1d-reference-model.html
 
   - title: "2-D Cross-Sectional Model"
     description: "Extending the model from a 1-D column to a spatially distributed 2-D cross-section"
-    url: /wildlife/stromatolites/2d-cross-sectional-model.html
+    url: /modelling/stromatolites/2d-cross-sectional-model.html
 
   - title: "Interpreting the 2-D Model"
     description: "Interpreting the outputs of the 2-D cross-sectional model of stromatolite growth"
-    url: /wildlife/stromatolites/2d-model-interpretation.html
+    url: /modelling/stromatolites/2d-model-interpretation.html
 
   - title: "3-D Rectangular Model"
     description: "Extending the model from a 2-D cross-section to a 3-D stromatolite surface"
-    url: /wildlife/stromatolites/3d-rectangular-model.html
+    url: /modelling/stromatolites/3d-rectangular-model.html
 
   - title: "Interpreting the 3-D Rectangular Model"
     description: "Interpreting the outputs of the 3-D rectangular model of stromatolite growth"
-    url: /wildlife/stromatolites/3d-rectangular-interpretation.html
+    url: /modelling/stromatolites/3d-rectangular-interpretation.html
 
   - title: "3-D Circular Masked Model"
     description: "Extending the model from a rectangular 3-D surface to a circular stromatolite colony"
-    url: /wildlife/stromatolites/3d-circular-model.html
+    url: /modelling/stromatolites/3d-circular-model.html
 
   - title: "Interpreting the 3-D Circular Masked Model"
     description: "Interpreting the outputs of the 3-D circular masked model of stromatolite growth"
-    url: /wildlife/stromatolites/3d-circular-interpretation.html
+    url: /modelling/stromatolites/3d-circular-interpretation.html
 
   - title: "3-D Circular Domed Model"
     description: "Extending the model from a 3-D circular to a 3-D circular domed stromatolite colony"
-    url: /wildlife/stromatolites/3d-domed-model.html
+    url: /modelling/stromatolites/3d-domed-model.html
 
   - title: "Interpreting the 3-D Circular Domed Model"
     description: "Interpreting the outputs of the 3-D circular domed model of stromatolite growth"
-    url: /wildlife/stromatolites/3d-domed-interpretation.html
+    url: /modelling/stromatolites/3d-domed-interpretation.html

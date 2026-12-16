@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Wildlife Recording and Computational Natural History
-description: Wildlife recording, computational natural history, ecological modelling, and seasonal interpretation grounded in long-term field observations
-breadcrumb: Wildlife Reports
+title: Wildlife Recording and Ecological Enquiry
+description: Wildlife recording, species accounts, ecological analysis and seasonal interpretation based on long-term observations of the natural world
+breadcrumb: Wildlife
 ---
 
-# Wildlife Recording and Computational Natural History
+# Wildlife Recording and Ecological Enquiry
 
-Everything in this section begins with paying attention to the natural world: recording what was seen, where, when, and under what conditions. Long-term field observations remain the foundation of the work.
+Everything in this section begins with paying attention to the natural world: Recording what was seen, where, when, and under what conditions.
 
-From those observations, the questions gradually become larger. Seasonal patterns emerge, ecological relationships become clearer, and simple records develop into opportunities for interpretation, modelling and experiment. Alongside field notes and species accounts you'll find computational studies of shell growth, stromatolite development, molecular evolution, bat acoustics, and other attempts to understand natural systems by building models of them.
+From those observations, seasonal patterns emerge, ecological relationships become apparent, and individual records accumulate into a body of evidence through which changes in the natural world can be explored.
 
-The aim is not simply to collect observations, but to use them as the starting point for exploring how nature works—combining careful field recording with computational natural history, while keeping both firmly grounded in observation.
+Alongside field notes, species accounts and structured reports, this section explores computational approaches to analysing and interpreting wildlife records, from modelling seasonal patterns to investigating animal acoustics. It also considers the methods and tools through which encounters with wildlife can become meaningful natural history records.
 
 ---
 
@@ -21,11 +21,11 @@ The aim is not simply to collect observations, but to use them as the starting p
 
 ## Reports
 
-{% include landing-section.html title_column_name="Title" items=site.data.wildlife category="reports" sort=true %}
+{% include landing-section.html title_column_name="Title" items=site.data.wildlife category="reports" sort=true show_type=true %}
 
 ## Recordings
 
-{% include landing-section.html title_column_name="Title" items=site.data.wildlife category="recordings" sort=true %}
+{% include landing-section.html title_column_name="Title" items=site.data.wildlife category="recordings" sort=true show_type=true %}
 
 ---
 

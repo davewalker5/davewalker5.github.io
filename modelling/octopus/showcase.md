@@ -75,7 +75,7 @@ The more detailed _Central Controller_ and _Reach Controller and Arm Movement_ p
 
 ## Exploring the Scene Yourself
 
-The [interactive Octopus Explorer](/wildlife/octopus/explorer/) allows you to investigate these behaviours directly in your browser, without installing any software.
+The [interactive Octopus Explorer](/modelling/octopus/explorer/) allows you to investigate these behaviours directly in your browser, without installing any software.
 
 You can select the Behaviour Showcase from the available scenarios, start and pause the simulation, advance it one step at a time, and inspect the activity of individual arms. You can also change movement parameters, assign new targets, and reposition food or obstacles to investigate how the arms respond to different conditions.
 

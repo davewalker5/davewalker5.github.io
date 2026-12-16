@@ -299,7 +299,7 @@ The body remains fixed, segments cannot stretch, and the controller does not cal
 
 Those limitations matter. They distinguish the behaviour produced by the model from the far richer behaviour of an actual octopus, and they provide useful questions for future experiments.
 
-The _Demonstrations_ section shows the movement, sensing, obstacle and grasping behaviours in action. **Hazards and Local Avoidance** develops the aversive-response behaviour, while the [Octopus Explorer](/wildlife/octopus/explorer/) provides the interactive environment for experimentation.
+The _Demonstrations_ section shows the movement, sensing, obstacle and grasping behaviours in action. **Hazards and Local Avoidance** develops the aversive-response behaviour, while the [Octopus Explorer](/modelling/octopus/explorer/) provides the interactive environment for experimentation.
 
 For the full mathematical derivations — including neighbour requests, swept-movement bounds and the geometry of carrying — see the technical documentation in the [Octopus Controller GitHub repository](https://github.com/davewalker5/OctopusController).
 

@@ -86,3 +86,7 @@
   category: tools
   description: Interactive transliteration from English to Egyptian hieroglyphs
   link: https://github.com/davewalker5/Hieroglyphics
+- title: ShoalSim
+  category: tools
+  description: Interactive simulation of emergent collective behaviour in fish shoals and schools
+  link: https://github.com/davewalker5/ShoalSim

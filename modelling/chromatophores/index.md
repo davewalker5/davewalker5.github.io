@@ -3,7 +3,7 @@ layout: default
 title: Chromatophore Simulator
 description: Exploring how changing pigment organs, their movement and the light reflected beneath them combine into a living-looking cephalopod-inspired skin
 breadcrumb: Chromatophore Simulator
-permalink: /wildlife/chromatophores/
+permalink: /modelling/chromatophores/
 ---
 
 # Chromatophore Simulator
@@ -63,7 +63,7 @@ Rather than viewing a fixed collection of examples, the explorer allows you to s
 A good place to begin is **Changing Mottle** in Skin View. Reduce one or two pigment groups, watch how the colours change, then use **Hold** and experiment with the light and viewing directions. The organs will remain still, but their appearance need not.
 
 <p class="feature-invite-action">
-<a href="/wildlife/chromatophores/explorer/">Launch the Chromatophore Explorer</a>
+<a href="/modelling/chromatophores/explorer/">Launch the Chromatophore Explorer</a>
 </p>
 
 ## Contents

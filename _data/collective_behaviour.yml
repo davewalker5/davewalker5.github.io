@@ -1,2 +1,50 @@
 series_name: "Exploring Collective Behaviour"
 chapters:
+- title: Emergent Collective Behaviour
+  url: /modelling/collective-behaviour/emergent-behaviour.html
+  description: How local interactions can give rise to collective organisation
+
+- title: The Rules of Interaction
+  url: /modelling/collective-behaviour/rules-of-interaction/
+  description: How repulsion, orientation and attraction determine the preferred directio of an individual fish
+
+- title: Movement, Perception and Environment
+  url: /modelling/collective-behaviour/movement-perception-environment/
+  description: How perception, random variation, movement constraints and the simulated environment influence individual interactions
+
+- title: Responding to a Threat
+  url: /modelling/collective-behaviour/responding-to-threat/
+  description: How local detection, escape responses and social information can produce collective responses to predators
+
+- title: Capturing Collective Behaviour
+  url: /modelling/collective-behaviour/capturing-behaviour/
+  description: Why recorded observations, sampling resolution and reproducibility matter when investigating simulated behaviour
+
+- title: Measuring Collective Organisation
+  url: /modelling/collective-behaviour/measuring-organisation/
+  description: Quantifying alignment, rotation, local spacing, spatial spread and movement
+
+- title: What Constitutes a Group?
+  url: /modelling/collective-behaviour/constitutes-a-group/
+  description: Identifying spatial groups and following their membership through successive observations
+
+- title: The Behaviour of Groups
+  url: /modelling/collective-behaviour/behaviour-of-groups/
+  description: Distinguishing local organisation from population-wide behaviour and examining group motion and relationships
+
+- title: Behaviour Through Time
+  url: /modelling/collective-behaviour/behaviour-through-time/
+  description: Detecting changes in group structure and distinguishing brief fluctuations from sustained collective order
+
+- title: Designing Computational Experiments
+  url: /modelling/collective-behaviour/designing-experiments/
+  description: Establishing a baseline, controlling conditions and obtaining comparable observations from repeated simulations
+
+- title: Analysing Experimental Evidence
+  url: /modelling/collective-behaviour/analysing-evidence/
+  description: Comparing aggregation, emergence, stability and variability across repeated runs
+
+- title: Interpreting Collective Behaviour
+  url: /modelling/collective-behaviour/interpreting-behaviour/
+  description: Drawing provisional conclusions from comparative evidence and identifying the next questions to investigate
+

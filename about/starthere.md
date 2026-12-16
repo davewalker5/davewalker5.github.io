@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Start Here
-description: A guide to Field Notes Journal — natural history, travel, music and investigations shaped by observation and curiosity
+description: A guide to Field Notes Journal — natural history, computational modelling, travel, music and investigations shaped by observation and curiosity
 permalink: /start-here/
 images:
   - name: "/images/site/SI-II-046.png"
@@ -56,11 +56,11 @@ Field Notes is therefore less a collection of finished work than a continually e
 
 ### Wildlife and Seasonal Ecology
 
-Long-term wildlife recording forms the foundation of much of the site.
+Long-term wildlife recording forms the foundation of much of the site, with the [Wildlife section](/wildlife/) bringing together species records, field observations, seasonal reports, ecological analyses, datasets and visualisations that explore the natural world through sustained observation.
 
-Here you’ll find species records, seasonal reports, ecological analyses, similarity studies, datasets, and visualisations that explore how repeated observations reveal changing ecological patterns over time.
+Computational methods help reveal patterns and relationships within the records, while investigations into wildlife recording techniques explore how encounters with nature can become meaningful evidence.
 
-Rather than focusing on individual sightings, the emphasis is on continuity, accumulation, and the emergence of structure from long-term observation.
+The emphasis is on careful observation, continuity, accumulation and the understanding that develops through returning to the natural world over time.
 
 ### Microscopy
 
@@ -68,20 +68,18 @@ Microscopy extends observation into another scale of the natural world.
 
 Using a restored 1912 Leitz microscope alongside modern imaging techniques, these investigations explore plant anatomy, pollen, spores, aquatic life, prepared slides, and historical microscopy methods through notebook-style studies.
 
-### Computational Natural History
+### Computational Modelling
 
-Some questions cannot be answered through observation alone.
-
-This section explores natural systems through computational models that investigate how simple biological or physical processes can generate the forms and patterns observed in nature.
-
-Current projects include:
+The [Computational Modelling section](/modelling/) explores how biological forms, patterns and behaviours can emerge from underlying processes, rules and interactions. Inspired by natural history, wider reading and curiosity about biological mechanisms, current investigations include:
 
 - Computational shell morphology
 - Stromatolite growth modelling
-- Ecological modelling
-- Experimental visualisation and simulation
+- Computational molecular evolution
+- Chromatophore simulation
+- Octopus control systems
+- The emergence of collective behaviour
 
-Each project combines software, documentation, interpretation, and visualisation to explore understanding rather than simply produce attractive results.
+These projects use computational models as experimental environments in which ideas can be tested, assumptions explored and the consequences of different mechanisms investigated.
 
 ### Field Journals and Travel
 
@@ -112,8 +110,8 @@ These projects investigate how lightweight computational tools can support obser
 If you would like to explore the site gradually, these projects provide a good introduction.
 
 - [Seasonal Ecology](/wildlife/modelling/), where years of wildlife records reveal annual ecological patterns
-- [Computational Shell Morphology](/wildlife/shells/), exploring how simple growth rules generate remarkably diverse biological forms
-- [Stromatolite Growth Modelling](/wildlife/stromatolites/), following the development of computational models inspired by one of Earth’s earliest ecosystems
+- [Computational Shell Morphology](/modelling/shells/), exploring how simple growth rules generate remarkably diverse biological forms
+- [Stromatolite Growth Modelling](/modelling/stromatolites/), following the development of computational models inspired by one of Earth’s earliest ecosystems
 - [Microscopy](/microscopy/), revealing familiar organisms at an unfamiliar scale
 - [Travel and Aviation](/travel/), bringing together travel journals, manually recorded aircraft sightings, and live observation of the airspace above home
 - [Music](/music/), exploring listening and collecting, including a [Catalogue Style Analysis](/music/style/) built from descriptions in my Music Catalogue
