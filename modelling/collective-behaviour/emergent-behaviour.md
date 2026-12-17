@@ -42,9 +42,9 @@ Noting that a _cohesive_ group is not necessarily an _aligned_ group and that se
 
 ## References
 
-- Aoki, I. (1982). [A simulation study on the schooling mechanism in fish](https://doi.org/10.2331/suisan.48.1081)
-- Reynolds, C. W. (1987). [Flocks, herds and schools: A distributed behavioral model](https://doi.org/10.1145/37401.37406)
-- Couzin et al. (2002). [Collective memory and spatial sorting in animal groups](https://doi.org/10.1006/jtbi.2002.3065)
+1. Aoki, I. (1982). [A simulation study on the schooling mechanism in fish](https://doi.org/10.2331/suisan.48.1081)
+2. Reynolds, C. W. (1987). [Flocks, herds and schools: A distributed behavioral model](https://doi.org/10.1145/37401.37406)
+3. Couzin et al. (2002). [Collective memory and spatial sorting in animal groups](https://doi.org/10.1006/jtbi.2002.3065)
 
 <footer class="notebook-entry-footer">
   {% include journal-nav.html %}

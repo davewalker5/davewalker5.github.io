@@ -11,3 +11,7 @@ chapters:
 - title: Responding to a Threat
   url: /modelling/collective-behaviour/responding-to-threat.html
   description: How local detection, escape responses and social information can produce collective responses to predators
+
+- title: Measuring Collective Organisation
+  url: /modelling/collective-behaviour/measuring-organisation.html
+  description: Quantifying alignment, rotation, local spacing, spatial spread and movement
