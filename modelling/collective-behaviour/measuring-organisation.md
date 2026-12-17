@@ -22,18 +22,9 @@ radius_of_gyration:
   license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
-# Measuring Collective Behaviour
+# Measuring Collective Organisation
 
-Six behavioural metrics are calculated, describing the movement, spatial organisation and collective behaviour of simulated fish at a given time step. Comparing successive samples helps examine the emergence, persistence and breakdown of collective organisation and transitions between behavioural states.
-
-The metrics are used in two contexts:
-
-| Context                     | Description                                                                                                       |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Live behavioural monitoring | Providing an indication of the current behavioural characteristics of the population as the simulation progresses |
-| Recorded run analysis       | Retrospective examination of how behavioural characteristics change over the course of a recorded simulation      |
-
-The behavioural metrics are:
+Six behavioural metrics are calculated, describing the movement, spatial organisation and collective behaviour of simulated fish at a given time step. Comparing successive samples helps examine the emergence, persistence and breakdown of collective organisation and transitions between behavioural states:
 
 | Metric                          | Units          | Purpose                                                 |
 | ------------------------------- | -------------- | ------------------------------------------------------- |
@@ -58,11 +49,11 @@ Couzin et al. used polarisation and angular momentum about the group centre to d
 
 Tunstrøm et al. tracked golden shiners in a tank and used polarisation and rotational order to examine transitions between collective states. Their rotational order calculation scales the vector from the centre to each fish to unit length so fish with the same tangential alignment contribute equally wherever a tangent can be defined. They calculated both measures for each step and smoothed the resulting time series with a one-second moving average. <sup>[2]</sup>
 
-The current model uses simulated headings to measure polarisation and follows Tunstrøm et al.'s unit-vector formulation for rotational order. The Analysis window reports scores at individual recorded samples while the Summary tab averages the available whole-population scores across the recording and the Groups tab applies the measures to each spatially connected group at the selected sample. <sup>[2]</sup>
+The current model uses simulated headings to measure polarisation and follows Tunstrøm et al.'s unit-vector formulation for rotational order.
 
 Lopez et al. reviewed how observations of fish movement inform schooling models, including models that use fixed or variable swimming speeds. Xue et al. tracked rummy-nose tetras under different light levels and compared experimental measurements with model simulations. Their measurements included swimming speed and nearest-neighbour distance. In this study, mean nearest-neighbour distances are used to describe local spacing at each sample. Its mean speed reflects the configured, constant swimming speed shared by all fish. <sup>[3]</sup> <sup>[4]</sup>
 
-The application uses radius of gyration to describe how far the fish are spread around their centre. The standard definition weights each squared distance by mass, giving heavier objects more influence. _ShoalSim_ gives every fish equal weight, then takes the square root of the average squared distance. <sup>[5]</sup>
+The current model uses radius of gyration to describe how far the fish are spread around their centre. The standard definition weights each squared distance by mass, giving heavier objects more influence. _ShoalSim_ gives every fish equal weight, then takes the square root of the average squared distance. <sup>[5]</sup>
 
 _Close encounters_ is a _ShoalSim_ metric. At each sample it counts distinct pairs of fish whose separation is below a configurable threshold. A pair that stays close across several samples can contribute to the count at each one.
 
@@ -72,7 +63,7 @@ It should also be noted that group membership arises from the choice of analytic
 
 _Polarisation_ measures directional agreement at a single sample. It is the magnitude of the mean unit heading vector across the population or group, with values in the range 0.0 to 1.0.
 
-The _Summary_ tab in the [[Analysis Window|Analysis-Window]] averages the whole-population polarisation scores across all recorded samples. Each score is calculated before averaging across samples, so a school that stays aligned while changing direction can still have a high mean polarisation.
+The model averages the whole-population polarisation scores across all recorded samples. Each score is calculated before averaging across samples, so a school that stays aligned while changing direction can still have a high mean polarisation.
 
 
 | Value        | Interpretation                          |
@@ -125,7 +116,7 @@ High rotational order combined with low polarisation is _consistent_ with millin
 
 Rotational order is unavailable if the centre is ambiguous or if every fish is at or numerically indistinguishable from the centre. For coincident fish, rotational order is unavailable and the radius of gyration is zero.
 
-The _Summary_ tab in the [[Analysis Window|Analysis-Window]] averages the whole-population rotational order scores across all recorded samples where rotational order is available. Within a sample, _ShoalSim_ averages the signed contributions before taking the absolute value, so two fish contributing +1 and −1 give a sample score of 0. If two separate samples have signed averages of +1 and −1, each sample score is 1 and their Summary mean is 1.
+_ShoalSim_ averages the whole-population rotational order scores across all recorded samples where rotational order is available. Within a sample, _ShoalSim_ averages the signed contributions before taking the absolute value, so two fish contributing +1 and −1 give a sample score of 0. If two separate samples have signed averages of +1 and −1, each sample score is 1 and their Summary mean is 1.
 
 ## Mean Nearest-Neighbour Distance and Close Encounters
 
