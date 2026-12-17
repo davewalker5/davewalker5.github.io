@@ -15,3 +15,7 @@ chapters:
 - title: Measuring Collective Organisation
   url: /modelling/collective-behaviour/measuring-organisation.html
   description: Quantifying alignment, rotation, local spacing, spatial spread and movement
+
+- title: The ShoalSim Workflow
+  url: /modelling/collective-behaviour/workflow.html
+  description: Using progressive data reduction to turn simulation recordings into an evidence-based interpretation
