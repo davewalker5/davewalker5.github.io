@@ -16,6 +16,10 @@ chapters:
   url: /modelling/collective-behaviour/measuring-organisation.html
   description: Quantifying alignment, rotation, local spacing, spatial spread and movement
 
+- title: Identifying and Tracking Groups
+  url: /modelling/collective-behaviour/group-identity.html
+  description: Identifying spatial groups and tracking their evolution through the simulation
+
 - title: The ShoalSim Workflow
   url: /modelling/collective-behaviour/workflow.html
   description: Using progressive data reduction to turn simulation recordings into an evidence-based interpretation

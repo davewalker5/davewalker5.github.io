@@ -91,10 +91,10 @@ $$
 Predator avoidance adds a weighted unit vector to the schooling preference:
 
 $$
-F = \mathbf{F}_{\text{school}} + w_{\text{d}} × P
+F = \mathbf{F}_{\text{school}} + w_{\text{d}} × \hat{\mathbf{P}}
 $$
 
-Here _P_ is the unit vector for the escape direction and $w_d$ is the distance-dependent weight:
+Here $\hat{\mathbf{P}}$ is the unit vector for the escape direction and $w_d$ is the distance-dependent weight:
 
 $$
 w(d) = k \times \left[\max\left(0, 1-\frac{d}{R}\right)\right]^n
