@@ -33,7 +33,7 @@ Although rich in information, the recordings are not amenable to direct quantita
 
 ## 2. Run Analysis
 
-Each run recording is analysed independently to produce an analysis workbook and companion JSON-format analysis data file. This is the first level of data reduction, transforming recorded simulation state into meaningful quantitative measures and behavioural descriptors, including:
+Each run recording is analysed independently to produce an analysis workbook. This is the first level of data reduction, transforming recorded simulation state into meaningful quantitative measures and behavioural descriptors, including:
 
 - Spatial aggregation and group structure
 - Polarisation and rotational order
@@ -47,7 +47,7 @@ The analytical results are conditional on the analytical parameters used, includ
 
 ## 3. Experiment-Level Analysis
 
-The per-run analysis data files are subsequently analysed together to produce a single experiment-level analysis, in the form of a human-readable report and companion structured JSON file. This stage moves the focus from individual simulation runs to the experiment as a whole, examining:
+Experiment-level analysis compares the per-run analysis workbooks and reads the corresponding simulation and analysis presets. It produces a human-readable report and a companion structured JSON file. This stage moves the focus from individual simulation runs to the experiment as a whole, examining:
 
 - Recurring behavioural patterns
 - Consistency and variability between runs

@@ -31,14 +31,16 @@ The connectivity-based definition of group membership arises from the choice of 
 
 Group identification based on connectivity and spatial separation determines which groups exist at a particular point in time. Group identity allows those groups to be tracked throughout a simulation.
 
-Each fish has its own persistent identity, allowing the application to track its group membership throughout a recording. At each step in the simulation, the application:
+Each fish has its own persistent identity, allowing the application to track its group membership throughout a recording. At each recorded sample, the application:
 
 - Identifies the groups existing at that time, based on the current positions of the fish and the configured group distance
-- Examines the membership of each newly identified group to determine which groups its constituent fish belonged to at the previous step
+- Examines the membership of each newly identified group to determine which groups its constituent fish belonged to at the previous recorded sample
 - Uses this information to establish relationships between the previous and current groups
 - Determines which existing group identifiers should be retained, which should be retired and where new identifiers are required
 
-A group identified at the current step that contains members of a previously identified group in the immediately preceding step is referred to as a _successor group_ of that previous group. A previous group may have multiple successor groups, and a successor group may contain fish from multiple previous groups. This allows the model to account for mergers, splits and other changes in group membership occurring simultaneously.
+A group at the current recorded sample is a _successor group_ of any group from the previous recorded sample with which it shares at least one fish. A previous group may have multiple successor groups, and a successor group may contain fish from multiple previous groups. This allows the model to account for mergers, splits and other changes in group membership occurring simultaneously.
+
+
 
 It is the continuity of group membership, rather than the continuity of the group's spatial position, geometry or collective behaviour, that provides the basis for persistent group identity.
 
@@ -54,13 +56,13 @@ Over time, groups may undergo changes in both their structure and individual mem
 | Group split          | One group divides into two or more groups, meeting the split criteria  |
 | Individual arrival   | A previously ungrouped fish joins a group                              |
 | Individual departure | A fish leaves a group and becomes ungrouped                            |
-| Individual transfer  | A fish moves directly from one group to another                        |
+| Individual transfer  | A fish moves from one group to another                                 |
 
-These events are identified by comparing persistent group IDs and individual fish membership at consecutive steps.
+These events are identified by comparing persistent group IDs and individual fish membership at consecutive recorded samples.
 
 ### Membership Links
 
-_Membership links_ show which groups at consecutive steps share one or more of the same fish, and how many they share. The analysis compares the groups at the two steps and if a group at the earlier step and a group at the later step have at least one fish in common, a membership link is recorded from the earlier group to the later one. Each link records the two group identifiers and how many of the same individual fish the groups share.
+_Membership links_ show which groups at consecutive recorded samples share one or more of the same fish, and how many they share. The analysis compares the groups at the two steps and if a group at the earlier step and a group at the later step have at least one fish in common, a membership link is recorded from the earlier group to the later one. Each link records the two group identifiers and how many of the same individual fish the groups share.
 
 {% include fullwidth-image.html assets=page.assets img=page.membership_links %}
 
@@ -68,7 +70,7 @@ The identifiers on either end of a link can be the same. For example, if fish 10
 
 The group at the earlier step can have links to several groups at the later step, and a group at the later step can have links from several earlier groups.
 
-A link is _outgoing_ when viewed from the earlier group and _incoming_ when viewed from the later group. Together, the links show which fish stayed together and how membership changed between the two observations.
+A link is _outgoing_ when viewed from the earlier group and _incoming_ when viewed from the later group. Together, the links show how many fish the groups share and how membership changed between the two observations.
 
 ### Identifying Mergers
 
@@ -77,15 +79,15 @@ Membership links _into_ each group at the current recorded step are used to iden
 - Each link must represent at least two shared fish
 - The receiving group must also meet one of these conditions for that link to count:
   - It retained the contributing group’s identifier and the shared fish are members that stayed in the group
-  - The contributing group’s identifier disappeared at the current step, and the receiving group now contains at least half of that group’s former members
+  - The contributing group’s identifier disappeared at the current recorded sample, and the receiving group now contains at least half of that group’s former members
 
 For example, suppose `G2` keeps its identifier and still contains three of its former members. That gives it one link that counts towards a merger. If `G1` disappears and four of its six former members are now in `G2`, that gives it a second and the analysis records a possible merger into `G2`.
 
-At the next step, the analysis checks whether the merger persisted. For each of the links that counted towards the merger, at least two of the shared fish, and at least half of those originally shared, must still be in the receiving group. If every link passes this check, the merger is confirmed but if any link fails it, the merger is marked transient. If the simulation ends before the check can be made, the merger remains unverified.
+At the next recorded sample, the analysis checks whether the merger persisted. For each of the links that counted towards the merger, at least two of the shared fish, and at least half of those originally shared, must still be in the receiving group. If every link passes this check, the merger is confirmed but if any link fails it, the merger is marked transient. If the recording ends before the check can be made, the merger remains unverified.
 
 ### Identifying Splits
 
-Membership links _out of_ each group at the previous step are used to identify possible splits when that group has links to at least two different groups at the current step that meet the criteria below:
+Membership links _out of_ each group at the previous recorded sample are used to identify possible splits when that group has links to at least two different groups at the current recorded sample that meet the criteria below:
 
 - Each link must represent at least two shared fish
 - The resulting group must also meet one of these conditions for that link to count:
@@ -94,7 +96,7 @@ Membership links _out of_ each group at the previous step are used to identify p
 
 For example, suppose four fish from `G1` stay in `G1`, while two others join a newly identified group, `G3`, which has four members in total. The link from `G1` to itself counts because four fish kept the original identifier. The link from `G1` to `G3` also counts because two of `G3`’s four members came from `G1`. The analysis therefore records a possible split of `G1`.
 
-At the next step, the analysis checks whether the split persisted. For each link that counted towards the split, at least two of the shared fish, and at least half of those originally shared, must still belong to that link’s resulting group. If every link passes this check, the split is confirmed. If any link fails, the split is marked transient. If the recording ends before the check can be made, the split remains unverified.
+At the next recorded sample, the analysis checks whether the split persisted. For each link that counted towards the split, at least two of the shared fish, and at least half of those originally shared, must still belong to that link’s resulting group. If every link passes this check, the split is confirmed. If any link fails, the split is marked transient. If the recording ends before the check can be made, the split remains unverified.
 
 ### The Rule of Half
 
