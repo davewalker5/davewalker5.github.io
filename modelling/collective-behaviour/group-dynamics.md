@@ -58,13 +58,15 @@ Changes in the position of a group's geometric centre can result from both colle
 
 To isolate collective movement from the effects of membership changes, the application calculates the displacement of each group member relative to its own position at the previous recorded observation, with fish joining or leaving the group excluded from the calculation. These displacements are averaged along each axis to estimate the collective displacement of the group within the arena. Dividing the result by the elapsed simulation time then gives the group's velocity.
 
+The calculation requires at least two fish to have the same group identifier at both recorded observations. If fewer than two fish meet this condition, the group’s motion measurements are unavailable.
+
 In a periodic arena, movement is calculated using the shortest displacement across the connected boundaries. This assumes that fish travel less than half the length of each arena axis between observations. Where two opposite displacements are equally short, the affected motion measurement is unavailable.
 
 ## Group and Relative Speed
 
 _Relative speed_ expresses the speed at which a group moves across the arena as a percentage of the average swimming speed of its members.
 
-_Group speed_ or _Centre speed_ is calculated by measuring how far and in which direction each fish has moved between consecutive recorded steps, including only fish that belong to the group at both steps and thereby eliminating apparent movement caused by changes in group membership. The individual displacements along each axis are averaged to determine how far and in which direction the group as a whole has moved. Dividing this displacement by the elapsed simulation time gives the group speed in body lengths per second (BL/s).
+_Group speed_ or _Centre speed_ is calculated by measuring how far and in which direction each fish has moved between consecutive recorded steps, including only fish that belong to the group at both steps and thereby eliminating apparent movement caused by changes in group membership. The individual displacements along each axis are averaged to determine how far and in which direction the group as a whole has moved. Dividing the average displacement along each axis by the elapsed simulation time gives the two components of the group’s centre velocity. The centre speed is the magnitude of that velocity, expressed in body lengths per second (BL/s).
 
 This group speed is then expressed as a percentage of the average swimming speed of all current members of the group. For example, if the fish within a group swim at an average speed of 4 BL/s and the group as a whole moves at 1 BL/s, its relative speed is 25%.
 

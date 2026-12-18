@@ -157,13 +157,13 @@ When a fish has neither direct detection nor a social cue ready to copy under P6
 
 Note that a fish that is still slowing down can provide a social cue if its observed speed and turn rate both qualify.
 
-If recovery latency is 0, the fish return to normal speed immediately.
+If escape recovery time is 0, the fish return to normal speed immediately.
 
 {% include fullwidth-image.html assets=page.assets img=page.escape_recovery %}
 
 ## Chase Modes
 
-Once a predator detects fish in any direction at or within its search radius, its behaviour is controlled by another model parameter, the _pursuit mode_:
+At each configured target refresh, the predator considers fish in any direction at or within its search radius. If any fish are in range, it selects a target according to the _pursuit mode_ shown below. Between refreshes, it continues to pursue the selected fish as long as that fish remains within range.
 
 | Mode                | Description                                                                                                   |
 | ------------------- | ------------------------------------------------------------------------------------------------------------- |
