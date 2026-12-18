@@ -236,7 +236,7 @@ This scaling applies to the random adjustments themselves. Other factors, includ
 At each simulation step, the behavioural rules described above determine the desired heading of each fish but real fish cannot change their direction of movement instantaneously and the model represents this physical constraint through a maximum turning rate, expressed in degrees per second. The maximum angle through which a fish can turn during a single simulation step is calculated as:
 
 ```
-Maximum angular displacement = maximum turning rate × dt
+maximum angular displacement = maximum turning rate × dt
 ```
 
 For example, a maximum turning rate of 90°/s and a timestep of 0.05 seconds allows a fish to turn through a maximum of 4.5° during each simulation step.
