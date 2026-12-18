@@ -31,14 +31,21 @@ Couzin et al. (2002) <sup>[3]</sup> developed a biologically motivated model in 
 
 Noting that a _cohesive_ group is not necessarily an _aligned_ group and that several locally coordinated groups may coexist without coherent population-wide movement, a number of emergent states are possible:
 
-| Organisation              | Description                                               |
+| Organisation         | Description                                          |
+| -------------------- | ---------------------------------------------------- |
+| Dispersed population | Fish remain relatively isolated or associate briefly |
+| Disordered shoaling  | Fish aggregate without strong directional agreement  |
+| Schooling            | Fish move together with strong directional alignment |
+| Milling              | Fish exhibit coordinated rotation around a centre    |
+
+Further, collective organisation is not necessarily stable and groups may form, grow, fragment, merge or dissolve, and undergo transitions between different forms of collective behaviour:
+
+| Process                   | Description                                               |
 | ------------------------- | --------------------------------------------------------- |
-| Dispersed population      | Fish remain relatively isolated or associate briefly      |
-| Disordered shoaling       | Fish aggregate without strong directional agreement       |
-| Schooling                 | Fish move together with strong directional alignment      |
-| Milling                   | Fish exhibit coordinated rotation around a centre         |
 | Fragmentation and merging | Groups divide or combine                                  |
 | Transitions               | Collective organisation changes from one state to another |
+
+As a result, understanding collective behaviour needs an understanding of both the forms of organisation that emerge _and_ how that organisation develops and changes over time.
 
 ## References
 

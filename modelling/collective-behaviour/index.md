@@ -77,7 +77,7 @@ Although the terms _shoaling_ and _schooling_ are sometimes used interchangeably
 - A _shoal_ is a group of fish that associate with one another for social reasons
 - A _school_ is a more coordinated form of shoal in which individuals swim together with a degree of synchronisation and alignment
 - _Milling_ is a form of collective behaviour in which individuals swim in a coordinated circular pattern around a common centre, maintaining group cohesion without travelling in a common direction
-- 
+
 These forms of organisation are not mutually exclusive categories - schooling and milling both involve cohesive groups of fish but differ in the nature of their coordinated movement, with schooling characterised by directional alignment and milling by rotational order.
 
 {% assign assets_path = site.assets_url | append: page.assets %}
@@ -135,7 +135,9 @@ The findings of an experiment may challenge existing assumptions, expose limitat
 
 > **ⓘ Note — Under Construction**
 >
-> This section is being published progressively. The initial chapters cover the scientific background, the computational model and predator avoidance, with further chapters on behavioural analysis, experimental methodology and interpretation currently in preparation.
+> This section is being published progressively. The chapters currently available describe the scientific foundations, computational model, predator avoidance, quantitative measurement of collective behaviour, group dynamics and the ShoalSim analytical workflow.
+>
+> Further chapters exploring experimental methodology, analysis, interpretation and the findings of individual investigations are currently in preparation.
 {: .note}
 
 The following pages document an ongoing investigation, progressing from the biological principles of collective behaviour through the computational model, the analysis of simulated behaviour and the design, findings and interpretation of successive experiments.

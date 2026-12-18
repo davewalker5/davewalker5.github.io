@@ -5,6 +5,14 @@ breadcrumb: Identifying and Tracking Groups
 description: Identifying spatial groups and tracking their evolution through the simulation
 series: collective_behaviour
 chapter: 5
+assets: "/images/modelling/shoaling/"
+membership_links:
+  name: "group-identity-and-membership-links.svg"
+  alt: "Tracking group identity across successive recorded samples. Individual fish retain their original colours, illustrating how membership links and the continuity of individual membership allow group identities to be maintained and mergers and splits to be identified"
+  caption: "Tracking group identity across successive recorded samples. Individual fish retain their original colours, illustrating how membership links and the continuity of individual membership allow group identities to be maintained and mergers and splits to be identified"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 # Identifying and Tracking Groups
@@ -16,6 +24,8 @@ Before investigating a group, we must decide what constitutes one! In the curren
 - If an individual is connected to a second individual, which is itself connected to a third, all three individuals belong to the same group, even if the first and third individuals are separated by more than the configured group distance
 
 In a simulation with periodic boundaries, the shortest wrapped distance between individuals is used, allowing fish on opposite edges of the arena to belong to the same group.
+
+The connectivity-based definition of group membership arises from the choice of analytical parameters so the resulting measurements characterise emergent collective organisation under a specified analytical parameter set, rather than establishing an objectively unique partitioning of the population or a biologically validated definition of a shoal.
 
 ## Group Identity
 
@@ -51,6 +61,8 @@ These events are identified by comparing persistent group IDs and individual fis
 ### Membership Links
 
 _Membership links_ show which groups at consecutive steps share one or more of the same fish, and how many they share. The analysis compares the groups at the two steps and if a group at the earlier step and a group at the later step have at least one fish in common, a membership link is recorded from the earlier group to the later one. Each link records the two group identifiers and how many of the same individual fish the groups share.
+
+{% include fullwidth-image.html assets=page.assets img=page.membership_links %}
 
 The identifiers on either end of a link can be the same. For example, if fish 10 and 20 belonged to `G1` at both steps, there is one link from the earlier `G1` to the later `G1`, with two shared fish. If three other fish from the earlier `G1` are now in `G2`, there is a separate link from `G1` to `G2`, with three shared fish.
 
