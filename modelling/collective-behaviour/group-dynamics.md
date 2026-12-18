@@ -5,6 +5,14 @@ breadcrumb: Group Dynamics
 description: Characterising the behaviour of groups and how their properties change over time
 series: collective_behaviour
 chapter: 6
+assets: "/images/modelling/shoaling/"
+group_dynamics:
+  name: "group-dynamics-and-spatial-relationships.svg"
+  alt: "Spatial and behavioural relationships between two groups, illustrating centre separation, minimum inter-group distance, collective headings, relative bearing and heading offset. The collective movement of the groups in this example results in a positive closing speed"
+  caption: "Spatial and behavioural relationships between two groups, illustrating centre separation, minimum inter-group distance, collective headings, relative bearing and heading offset. The collective movement of the groups in this example results in a positive closing speed"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
 # Group Dynamics
@@ -75,6 +83,8 @@ Heading is unavailable when centre speed cannot be calculated or is below 0.01 B
 ## Relationships Between Groups
 
 The application describes each relationship from the point of view of a reference group, measuring how close another group is, where it lies, and whether the two groups’ movements are bringing them closer together. These measurements help answer different questions. For example, two groups can have fish close to one another even when their centres are far apart.
+
+{% include fullwidth-image.html assets=page.assets img=page.group_dynamics %}
 
 | Measurement                  | Description                                                                                                                                                                                                                     | Unit    |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |

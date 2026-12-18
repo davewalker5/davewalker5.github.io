@@ -42,15 +42,15 @@ Introducing a predator provides a way to investigate how a school responds to a 
 
 | Rule | Behaviour                               | References                                                                                 |
 | ---- | --------------------------------------- | ------------------------------------------------------------------------------------------ |
-| P1   | Local predator detection                | Vabø & Nøttestad <sup><sup>[1]</sup></sup>                                                 |
-| P2   | Directional predator avoidance          | Vabø & Nøttestad <sup><sup>[1]</sup></sup>; Pertzelan et al. <sup><sup>[4]</sup></sup>     |
-| P3   | Distance-dependent avoidance strength   | Vabø & Nøttestad <sup><sup>[1]</sup></sup>; Zheng et al. <sup><sup>[2]</sup></sup>         |
-| P4   | Temporary increase in swimming speed    | Herbert-Read et al. <sup><sup>[3]</sup></sup>                                              |
-| P5   | Social transmission of escape behaviour | Herbert-Read et al. <sup><sup>[3]</sup></sup> ; Pertzelan et al. <sup><sup>[4]</sup></sup> |
-| P6   | Reaction latency                        | Pertzelan et al. <sup><sup>[4]</sup></sup>                                                 |
-| P7   | Recovery and return to schooling        | Herbert-Read et al. <sup><sup>[3]</sup></sup> ; Pertzelan et al. <sup><sup>[4]</sup></sup> |
+| P1   | Local predator detection                | Vabø & Nøttestad <sup>[1]</sup>                                                 |
+| P2   | Directional predator avoidance          | Vabø & Nøttestad <sup>[1]</sup>; Pertzelan et al. <sup>[4]</sup>     |
+| P3   | Distance-dependent avoidance strength   | Vabø & Nøttestad <sup>[1]</sup>; Zheng et al. <sup>[2]</sup>         |
+| P4   | Temporary increase in swimming speed    | Herbert-Read et al. <sup>[3]</sup>                                              |
+| P5   | Social transmission of escape behaviour | Herbert-Read et al. <sup>[3]</sup> ; Pertzelan et al. <sup>[4]</sup> |
+| P6   | Reaction latency                        | Pertzelan et al. <sup>[4]</sup>                                                 |
+| P7   | Recovery and return to schooling        | Herbert-Read et al. <sup>[3]</sup> ; Pertzelan et al. <sup>[4]</sup> |
 
-It should be noted that no freely accessible full-text version of Zheng et al. <sup><sup>[2]</sup></sup> has been found so its contribution to the rules is based solely on the publicly available abstract and introduction.
+It should be noted that no freely accessible full-text version of Zheng et al. <sup>[2]</sup> has been found so its contribution to the rules is based solely on the publicly available abstract and introduction.
 
 ## Scientific Background
 
@@ -70,13 +70,13 @@ Vabø and Nøttestad <sup>[1]</sup> distinguish the distance over which herring 
 
 ## P2 — Directional Predator Avoidance
 
-Vabø et al <sup><sup>[1]</sup></sup> describe an escape/attraction trade-off and Pertzelan et al. <sup><sup>[4]</sup></sup> describe a direct predator-response mechanism. Taken together, the support an individual escape preference such that on detecting a predator a fish develops a steering preference away from it, acting alongside its existing schooling behaviours.
+Vabø et al <sup>[1]</sup> describe an escape/attraction trade-off and Pertzelan et al. <sup>[4]</sup> describe a direct predator-response mechanism. Taken together, the support an individual escape preference such that on detecting a predator a fish develops a steering preference away from it, acting alongside its existing schooling behaviours.
 
 The current model implements this as the unit vector `P` pointing from _p_ towards _f_, where _f_ is the position of the fish and _p_ that of the predator. The strength of the steering preference is controlled by P3.
 
 ## P3 — Distance-Dependent Avoidance Strength
 
-Vabø et al. <sup><sup>[1]</sup></sup> proposed that detecting a predator and experiencing an urgent need to escape are distinct aspects of behaviour while Zheng et al. <sup><sup>[2]</sup></sup> proposed that the relative importance of schooling and predator avoidance changes in response to a threat.
+Vabø et al. <sup>[1]</sup> proposed that detecting a predator and experiencing an urgent need to escape are distinct aspects of behaviour while Zheng et al. <sup>[2]</sup> proposed that the relative importance of schooling and predator avoidance changes in response to a threat.
 
 In the absence of a predator, the model gives repulsion priority whenever a neighbour is in the repulsion zone, otherwise, it normalises the alignment and cohesion vectors individually and adds them, giving them equal weight when both are present:
 
@@ -113,13 +113,13 @@ $\frac{d}{R}$ normalises the predator distance and subtracting this from 1 there
 
 ## P4 — Escape Speed
 
-In the experiments described by Herbert-Read et al. <sup><sup>[3]</sup></sup>, early responders accelerated and changed direction, initiating collective escape and the direct-response model due to Pertzelan et al. <sup><sup>[4]</sup></sup> also incorporates accelerated swimming.
+In the experiments described by Herbert-Read et al. <sup>[3]</sup>, early responders accelerated and changed direction, initiating collective escape and the direct-response model due to Pertzelan et al. <sup>[4]</sup> also incorporates accelerated swimming.
 
 The model implements escape speed multiplier and acceleration parameters to support this concept. At the start of each step, a fish inside the detection radius from a predator accelerates by at most the configured acceleration times the time step with its speed capped at normal speed times the multiplier. At or beyond the radius, direct acceleration stops. The fish can still respond to a social cue under P5 or retain a declining speed boost under P7.
 
 ## P5 — Social Transmission of Escape Behaviour
 
-A fish need not detect the predator itself to respond to a threat but may react to nearby fish displaying conspicuous changes in movement. Herbert-Read et al. <sup><sup>[3]</sup></sup> reported that the movements of a small initial group of responders generated a travelling density disturbance and collective turning while Pertzelan et al <sup><sup>[4]</sup></sup> noted that copying the velocity of an informed neighbour enabled the escape response to spread through the simulated school.
+A fish need not detect the predator itself to respond to a threat but may react to nearby fish displaying conspicuous changes in movement. Herbert-Read et al. <sup>[3]</sup> reported that the movements of a small initial group of responders generated a travelling density disturbance and collective turning while Pertzelan et al <sup>[4]</sup> noted that copying the velocity of an informed neighbour enabled the escape response to spread through the simulated school.
 
 The current model provides _social response_ parameters to support this copied behaviour. A neighbour qualifies as an escape cue if, in the last completed simulation step, it swam faster than normal, met the configured speed threshold and turned at or above the configured turn-rate threshold. Turn rate is measured by taking the smaller angle between the fish’s starting and ending headings and dividing it by the length of the step. This gives the turn rate in degrees per second.
 
@@ -139,7 +139,7 @@ For example, suppose ordinary schooling would steer a fish north, but the neighb
 
 ## P6 — Reaction Latency
 
-Pertzelan et al's <sup><sup>[4]</sup></sup> copy-response mechanism includes a reaction delay, and the study's sensitivity analysis linked longer delays to slower propagation in that model. The current model implements a reaction latency to support this, applying it to both the copied heading and the speed boost:
+Pertzelan et al's <sup>[4]</sup> copy-response mechanism includes a reaction delay, and the study's sensitivity analysis linked longer delays to slower propagation in that model. The current model implements a reaction latency to support this, applying it to both the copied heading and the speed boost:
 
 - A fish starts waiting as soon as it selects a neighbour whose movement meets the speed and turn-rate thresholds
 - The same neighbour must remain selected and meet both thresholds at every step throughout the wait
@@ -151,7 +151,7 @@ Pertzelan et al's <sup><sup>[4]</sup></sup> copy-response mechanism includes a r
 
 ## P7 — Recovery and Return to Schooling
 
-The experiments reported by Herbert-Read et al. <sup><sup>[3]</sup></sup> describe initial acceleration followed by slowing while Pertzelan et al's model <sup><sup>[4]</sup></sup> includes an evasive state followed by a gradual return to schooling.
+The experiments reported by Herbert-Read et al. <sup>[3]</sup> describe initial acceleration followed by slowing while Pertzelan et al's model <sup>[4]</sup> includes an evasive state followed by a gradual return to schooling.
 
 When a fish has neither direct detection nor a social cue ready to copy under P6, its speed boost decays linearly from the speed it actually reached, each step without a response subtracting one time step's share of that original boost. The speed reaches normal on the first step at or beyond the recovery time though direct detection or a social cue ready to copy will interrup recovery and reapply escape acceleration from the current speed.
 

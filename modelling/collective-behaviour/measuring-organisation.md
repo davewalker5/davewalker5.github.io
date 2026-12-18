@@ -6,6 +6,13 @@ description: Quantifying alignment, rotation, local spacing, spatial spread and 
 series: collective_behaviour
 chapter: 4
 assets: "/images/modelling/shoaling/"
+timesteps_vs_samples:
+  name: "simulation-timesteps-and-recorded-samples.svg"
+  alt: "Two aligned timelines showing simulation updates every 0.05 seconds and recorded samples every 0.25 seconds, illustrating how a transient event can occur between recorded observations"
+  caption: "The distinction between simulation timesteps and recorded samples. In this illustrative example, the model updates every 0.05 seconds but observations are recorded every 0.25 seconds. Short-lived behavioural or structural events occurring between recorded samples may not be directly captured in the recording"
+  credit: "David Walker, Field Notes Journal"
+  license: "CC BY 4.0"
+  license_link: "https://creativecommons.org/licenses/by/4.0"
 rotational_order:
   name: "rotational-order.svg"
   alt: "Relationship between the radial direction, tangential direction and individual fish heading relative to the population centre"
@@ -51,13 +58,21 @@ Tunstrøm et al. tracked golden shiners in a tank and used polarisation and rota
 
 The current model uses simulated headings to measure polarisation and follows Tunstrøm et al.'s unit-vector formulation for rotational order.
 
-Lopez et al. reviewed how observations of fish movement inform schooling models, including models that use fixed or variable swimming speeds. Xue et al. tracked rummy-nose tetras under different light levels and compared experimental measurements with model simulations. Their measurements included swimming speed and nearest-neighbour distance. In this study, mean nearest-neighbour distances are used to describe local spacing at each sample. Its mean speed reflects the configured, constant swimming speed shared by all fish. <sup>[3]</sup> <sup>[4]</sup>
+Lopez et al. reviewed how observations of fish movement inform schooling models, including models that use fixed or variable swimming speeds. Xue et al. tracked rummy-nose tetras under different light levels and compared experimental measurements with model simulations. Their measurements included swimming speed and nearest-neighbour distance. _ShoalSim_ uses mean nearest-neighbour distance to describe local spacing at each sample. Mean speed equals the configured swimming speed in constant-speed runs and reflects changes in individual swimming speeds during predator escape and subsequent recovery.<sup>[3],[4]</sup>
 
 The current model uses radius of gyration to describe how far the fish are spread around their centre. The standard definition weights each squared distance by mass, giving heavier objects more influence. _ShoalSim_ gives every fish equal weight, then takes the square root of the average squared distance. <sup>[5]</sup>
 
 _Close encounters_ is a _ShoalSim_ metric. At each sample it counts distinct pairs of fish whose separation is below a configurable threshold. A pair that stays close across several samples can contribute to the count at each one.
 
 It should also be noted that group membership arises from the choice of analytical parameters so the resulting measurements characterise emergent collective organisation under a specified analytical parameter set, rather than establishing an objectively unique partitioning of the population or a biologically validated definition of a shoal.
+
+## Simulation Timesteps and Recorded Samples
+
+A distinction should be made between a simulation timestep, during which the model updates the state of the simulated population, and a recorded sample, which represents an observation of that population at a particular point in simulated time:
+
+{% include fullwidth-image.html assets=page.assets img=page.timesteps_vs_samples %}
+
+The analytical measurements described in this page are calculated from recorded samples. Comparing successive samples allows changes in collective organisation to be investigated. It should be noted that the resolution of the recording has an impact on the ability of the analysis to detect short-lived behavioural and structural changes.
 
 ## Polarisation
 
@@ -152,13 +167,11 @@ As with rotational order, radius of gyration requires a population centre and wi
 
 ## Mean Speed
 
-Mean speed measures the mean fish speed across the population, expressed in body lengths per second (BL/s).
-
-In the current model, all individuals move at a common configured speed so the metric reflects the value specified in the simulation settings rather than an emergent property of collective behaviour.
+Mean speed is the average swimming speed of all fish at a recorded sample, expressed in body lengths per second (BL/s). It equals the configured swimming speed in constant-speed runs and reflects changes in individual swimming speeds during predator escape and subsequent recovery.
 
 ## Interpreting the Metrics
 
-The table illustrates how combinations of measurements can support interpretations of collective behaviour. Spatial context from the "Replay" function (see [[Analysis Window|Analysis-Window]] for details) and examination of successive samples help distinguish bettween different behaviours that produce similar readings at a given instant:
+The table illustrates how combinations of measurements can support interpretations of collective behaviour. Spatial context from observation of the simulation and examination of successive samples help distinguish between different behaviours that produce similar readings at a given instant:
 
 | Behaviour             | Polarisation                       | Rotational order        | Spatial characteristics                                       |
 | --------------------- | ---------------------------------- | ----------------------- | ------------------------------------------------------------- |
@@ -167,6 +180,8 @@ The table illustrates how combinations of measurements can support interpretatio
 | Coordinated schooling | High                               | Generally low           | Individuals aggregate and move in a common direction          |
 | Coherent milling      | Low                                | High                    | Individuals rotate around a common centre                     |
 | Fragmented population | Variable                           | Variable or unavailable | Multiple spatially separated groups                           |
+
+These measurements provide a means of characterising collective organisation, but population-level measurements can conceal the presence of smaller, differently organised groups. To investigate the behaviour of those groups, we need to define how individual groups are identified and followed throughout a simulation.
 
 ## References
 

@@ -35,7 +35,7 @@ field_of_view:
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
 boundary_conditions:
-  name: "field-of-view.svg"
+  name: "boundary-conditions.svg"
   alt: "Comparison of periodic and enclosed boundary conditions. Periodic boundaries preserve the heading of an individual, whilst enclosed boundaries reflect its direction of movement at the wall"
   caption: "Comparison of periodic and enclosed boundary conditions. Periodic boundaries preserve the heading of an individual, whilst enclosed boundaries reflect its direction of movement at the wall"
   credit: "David Walker, Field Notes Journal"
@@ -65,7 +65,7 @@ These decisions define the behaviour of the implementation and should be conside
 
 ## Model Assumptions
 
-The model uses a homogeneous population of fish moving within a rectangular two-dimensional environment, or arena. It assumes that:
+The model uses a homogeneous population of fish moving within a rectangular two-dimensional environment, or arena. In the absence of a predator-related response, it assumes that:
 
 - All fish share the same behavioural parameters
 - All fish move at the same configured speed
@@ -76,7 +76,9 @@ The model uses a homogeneous population of fish moving within a rectangular two-
 - Behavioural interactions are evaluated at discrete intervals of simulated time
 - There is no designated leader or central mechanism controlling collective movement
 
-Fish are represented as _behavioural agents_ rather than detailed physical or physiological representations of animals and the model does not explicitly model hydrodynamics, acceleration, energy expenditure, sensory processing, anatomy or species-specific behaviour.
+These assumptions describe the baseline model. The introduction of a predator extends it to incorporate additional mechanisms, including variable swimming speeds, acceleration, recovery and the social transmission of escape responses. This is described in the next chapter.
+
+Fish are represented as _behavioural agents_ rather than detailed physical or physiological representations of animals and the model does not explicitly model hydrodynamics, energy expenditure, sensory processing, anatomy or species-specific behaviour.
 
 ## Coordinate System and Units
 
@@ -106,6 +108,10 @@ Spatial quantities are expressed in relative body lengths (_BL_), rather than ab
 | Simulation timestep      | Seconds    |
 
 ## Initial Conditions
+
+### Reproducibility
+
+The model exposes the random seed as a simulation parameter so, as a consequence, using the same model rules, settings and seed, a run, including its random choices, becomes reproducible. Varying the seed while keeping everything else fixed, enables exploration of how much the outcome depends on those random choices.
 
 ### Positions and Headings
 
@@ -255,11 +261,11 @@ For example, at a speed of 2 BL/s and a timestep of 0.05 seconds, a fish travels
 
 The fish move within a rectangular environment the dimensions of which, along with the number of fish, determine population density. The environment supports two types of boundary.
 
-_Periodic boundary conditions_ (PBCs) are a well-established technique used in computational modelling to reduce the influence of environmental boundaries <sup>[6]</sup>. In _ShoalSim_, they allow fish leaving one side of the environment to re-enter through the opposite side without changing their speed or direction of movement. 
+_Periodic boundary conditions_ (PBCs) are a well-established technique used in computational modelling to reduce the influence of environmental boundaries <sup>[5]</sup>. In _ShoalSim_, they allow fish leaving one side of the environment to re-enter through the opposite side without changing their speed or direction of movement. 
 
 In contrast, _enclosed boundaries_ act as reflecting walls. When a fish encounters a wall, the component of its movement perpendicular to the wall is reversed, whilst the component parallel to the wall remains unchanged. The fish therefore changes direction without changing its speed. Boundary reflections are treated separately from behavioural steering and are not subject to the maximum turning-rate constraint.
 
-_Periodic boundaries_ also affect perception of neighbours, with the model using the shortest route between two fish, including routes that cross boundaries, a technique known as the _minimum-image convention_ <sup>[6]</sup>.
+_Periodic boundaries_ also affect perception of neighbours, with the model using the shortest route between two fish, including routes that cross boundaries, a technique known as the _minimum-image convention_ <sup>[5]</sup>.
 
 Consequently, two fish appearing close to opposite edges of the graphical display may actually be close neighbours within the simulated environment.
 
@@ -282,8 +288,6 @@ Potential forms of collective behaviour include:
 | Fragmentation           | The population separates into multiple spatially distinct groups            |
 | Group merging           | Previously distinct groups combine into larger aggregations                 |
 | Behavioural transitions | The population changes from one form of collective organisation to another  |
-
-
 
 ## References
 

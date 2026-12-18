@@ -27,7 +27,7 @@ The interpretation report therefore represents both the culmination of the autom
 
 ## 1. Simulation and Recording
 
-The simulation is run one or more times according to the experimental design, with each run producing a recording containing the evolving state of the population. These recordings constitute the primary experimental data, retaining the detail necessary to replay individual runs and examine the behaviour of the simulated fish at particular points in time.
+The simulation is run one or more times according to the experimental design, with each run producing a recording containing the simulation configuration and evolving state of the population. These recordings constitute the primary experimental data, retaining the detail necessary to replay individual runs and examine the behaviour of the simulated fish at particular points in time and providing the context within which the resulting behaviour should be interpreted.
 
 Although rich in information, the recordings are not amenable to direct quantitative comparison or interpretation.
 
@@ -42,6 +42,8 @@ Each run recording is analysed independently to produce an analysis workbook and
 - Summary statistics and event timelines
 
 Rather than examining the state of every individual fish at every recorded instant, the investigator can examine measurable characteristics of the developing collective behaviour.
+
+The analytical results are conditional on the analytical parameters used, including those governing group identification and the detection of behavioural and structural events. Comparisons between runs should therefore take account of both the simulation conditions and the analytical parameters applied.
 
 ## 3. Experiment-Level Analysis
 
