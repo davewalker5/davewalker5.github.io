@@ -46,7 +46,7 @@ Over time, groups may undergo changes in both their structure and individual mem
 | Individual departure | A fish leaves a group and becomes ungrouped                            |
 | Individual transfer  | A fish moves directly from one group to another                        |
 
-These events are identified by comparing persistent group IDs and individual fish membership at consecutive recorded observations.
+These events are identified by comparing persistent group IDs and individual fish membership at consecutive steps.
 
 ### Membership Links
 
