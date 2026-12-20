@@ -27,3 +27,7 @@ chapters:
 - title: The ShoalSim Workflow
   url: /modelling/collective-behaviour/workflow.html
   description: Using progressive data reduction to turn simulation recordings into an evidence-based interpretation
+
+- title: Single Run Analysis
+  url: /modelling/collective-behaviour/single-run-analysis.html
+  description: Using replay, behavioural measurements and spatial maps to reveal what happened during a single run
