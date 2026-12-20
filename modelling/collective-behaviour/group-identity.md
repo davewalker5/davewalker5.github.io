@@ -40,8 +40,6 @@ Each fish has its own persistent identity, allowing the application to track its
 
 A group at the current recorded sample is a _successor group_ of any group from the previous recorded sample with which it shares at least one fish. A previous group may have multiple successor groups, and a successor group may contain fish from multiple previous groups. This allows the model to account for mergers, splits and other changes in group membership occurring simultaneously.
 
-
-
 It is the continuity of group membership, rather than the continuity of the group's spatial position, geometry or collective behaviour, that provides the basis for persistent group identity.
 
 ## Group Evolution
