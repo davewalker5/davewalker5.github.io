@@ -31,3 +31,7 @@ chapters:
 - title: Single Run Analysis
   url: /modelling/collective-behaviour/single-run-analysis.html
   description: Using replay, behavioural measurements and spatial maps to reveal what happened during a single run
+
+- title: Experiment-Level Analysis
+  url: /modelling/collective-behaviour/experiment-analysis.html
+  description: Comparing aggregation, emergence, stability and variability across repeated runs
