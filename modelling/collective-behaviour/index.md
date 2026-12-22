@@ -135,9 +135,9 @@ The findings of an experiment may challenge existing assumptions, expose limitat
 
 > **ⓘ Note — Under Construction**
 >
-> This section is being published progressively. The chapters currently available describe the scientific foundations, computational model, predator avoidance, quantitative measurement of collective behaviour, group dynamics, the ShoalSim analytical workflow and run-level and experiment-level analyses.
+> This section is being published progressively. The chapters currently available describe the scientific foundations, computational model, quantitative measurement of collective behaviour and the analytical workflow, including run-level and experiment-level analysis and interpretation.
 >
-> Further chapters exploring interpretation and the findings of individual investigations are currently in preparation.
+> Further chapters exploring an initial baseline experiment are currently in preparation.
 {: .note}
 
 The following pages document an ongoing investigation, progressing from the biological principles of collective behaviour through the computational model, the analysis of simulated behaviour and the design, findings and interpretation of successive experiments.
