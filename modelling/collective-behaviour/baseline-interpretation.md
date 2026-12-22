@@ -45,8 +45,6 @@ Low polarisation paired with high rotational order was the most frequent joint s
 
 The absence of sustained polarisation does not imply that directional alignment never occurs. For example, run 04 crosses the entry threshold without meeting the persistence criterion, and brief or local polarisation can occur without the establishment of a sustained group-weighted state.
 
-In all five runs, rotational order established in at least one individual group before it established in the group-weighted measure, 
-
 In all five runs, sustained rotation was detected in at least one group before it was detected in the group-weighted measure. Reviewing the replay alongside the group-level measurements could help determine whether rotation subsequently strengthened within groups, spread to more groups, or whether the set of groups contributing to the measure changed.
 
 ## Window Effects

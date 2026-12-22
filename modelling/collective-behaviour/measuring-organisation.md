@@ -44,7 +44,7 @@ Six behavioural metrics are calculated, describing the movement, spatial organis
 
 Distances are expressed in body lengths (BL), with speeds expressed in body lengths per second (BL/s).
 
-Distance-based metrics respect the simulation boundaries. When using enclosed boundaries, pair distances are ordinary straight-line distances and the centre is the arithmetic mean of fish positions while. If periodic boundaries are selected, pair distances use the shortest separation across the wraparound edges.
+Distance-based metrics respect the simulation boundaries. When using enclosed boundaries, pair distances are ordinary straight-line distances and the centre is the arithmetic mean of fish positions. If periodic boundaries are selected, pair distances use the shortest separation across the wraparound edges.
 
 If there is no unique periodic centre, rotational order and radius of gyration are unavailable.
 

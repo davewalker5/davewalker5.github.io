@@ -70,7 +70,7 @@ Vabø and Nøttestad <sup>[1]</sup> distinguish the distance over which herring 
 
 ## P2 — Directional Predator Avoidance
 
-Vabø et al <sup>[1]</sup> describe an escape/attraction trade-off and Pertzelan et al. <sup>[4]</sup> describe a direct predator-response mechanism. Taken together, the support an individual escape preference such that on detecting a predator a fish develops a steering preference away from it, acting alongside its existing schooling behaviours.
+Vabø et al <sup>[1]</sup> describe an escape/attraction trade-off and Pertzelan et al. <sup>[4]</sup> describe a direct predator-response mechanism. Taken together, they support an individual escape preference such that on detecting a predator a fish develops a steering preference away from it, acting alongside its existing schooling behaviours.
 
 The current model implements this as the unit vector `P` pointing from _p_ towards _f_, where _f_ is the position of the fish and _p_ that of the predator. The strength of the steering preference is controlled by P3.
 
@@ -153,7 +153,7 @@ Pertzelan et al's <sup>[4]</sup> copy-response mechanism includes a reaction del
 
 The experiments reported by Herbert-Read et al. <sup>[3]</sup> describe initial acceleration followed by slowing while Pertzelan et al's model <sup>[4]</sup> includes an evasive state followed by a gradual return to schooling.
 
-When a fish has neither direct detection nor a social cue ready to copy under P6, its speed boost decays linearly from the speed it actually reached, each step without a response subtracting one time step's share of that original boost. The speed reaches normal on the first step at or beyond the recovery time though direct detection or a social cue ready to copy will interrup recovery and reapply escape acceleration from the current speed.
+When a fish has neither direct detection nor a social cue ready to copy under P6, its speed boost decays linearly from the speed it actually reached, each step without a response subtracting one time step's share of that original boost. The speed reaches normal on the first step at or beyond the recovery time though direct detection or a social cue ready to copy will interrupt recovery and reapply escape acceleration from the current speed.
 
 Note that a fish that is still slowing down can provide a social cue if its observed speed and turn rate both qualify.
 
@@ -170,7 +170,7 @@ At each configured target refresh, the predator considers fish in any direction 
 | Chase nearest group | Pursues the closest detected fish                                                                             |
 | Chase largest group | Pursue the nearest member of the group with the most detected fish, with a lone fish counting as a group of 1 |
 
-The model selects the closer candidate and, if this results in a tie between multiple fish, it choses the lowest fish index. The shortest distance across periodic boundaries is used to establish the distance.
+The model selects the closer candidate and, if this results in a tie between multiple fish, it chooses the lowest fish index. The shortest distance across periodic boundaries is used to establish the distance.
 
 No capture rule has been implemented in the current model.
 
