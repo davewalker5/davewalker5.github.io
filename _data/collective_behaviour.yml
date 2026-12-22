@@ -35,3 +35,7 @@ chapters:
 - title: Experiment-Level Analysis
   url: /modelling/collective-behaviour/experiment-analysis.html
   description: Comparing aggregation, emergence, stability and variability across repeated runs
+
+- title: Interpreting Experiment Results
+  url: /modelling/collective-behaviour/interpretation.html
+  description: Identifying recurring behaviour, differences between runs and questions for further investigation
