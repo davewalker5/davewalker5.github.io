@@ -43,3 +43,7 @@ chapters:
 - title: The Baseline Experiment
   url: /modelling/collective-behaviour/baseline-experiment.html
   description: A reference configuration and experimental protocol for investigating collective behaviour
+
+- title: Baseline Interpretation
+  url: /modelling/collective-behaviour/baseline-interpretation.html
+  description: Interpreting the baseline results to characterise aggregation, rotational organisation and developmental variability
