@@ -39,3 +39,7 @@ chapters:
 - title: Interpreting Experiment Results
   url: /modelling/collective-behaviour/interpretation.html
   description: Identifying recurring behaviour, differences between runs and questions for further investigation
+
+- title: The Baseline Experiment
+  url: /modelling/collective-behaviour/baseline-experiment.html
+  description: A reference configuration and experimental protocol for investigating collective behaviour
