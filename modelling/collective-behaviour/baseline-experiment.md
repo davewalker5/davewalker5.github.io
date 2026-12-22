@@ -37,6 +37,17 @@ The following configuration is used, describing a population of 100 fish interac
 
 The periodic boundary allows fish to cross an edge of the environment and reappear at the corresponding opposite edge, rather than introducing a physical wall around which behaviour might organise. Predation is not enabled as the purpose is to investigate collective behaviour arising from the basic interaction rules, without an imposed threat.
 
+The corresponding analysis configuration used in the analysis and interpretation is as follows:
+
+| Parameter                                  | Value |
+| ------------------------------------------ | ----: |
+| Encounter threshold                        |   100 |
+| Group distance                             |  5 BL |
+| Rotational order establishment threshold   |   0.7 |
+| Rotational order loss threshold            |   0.5 |
+| Rotational order establishment persistence | 2.0 s |
+| Rotational order loss persistence          | 2.0 s |
+
 ## Replication
 
 A single simulation run can illustrate a particular outcome but cannot establish how representative that outcome is so five independent runs are used, each with the same configuration but a different predetermined random seed:
@@ -63,7 +74,7 @@ The window should not be adjusted to capture a more convenient or representative
 
 ## Measuring Collective Behaviour
 
-The principle measures are as follows:
+The principal measures are as follows:
 
 | Measure                               | Interpretation                                                                                                                        |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |

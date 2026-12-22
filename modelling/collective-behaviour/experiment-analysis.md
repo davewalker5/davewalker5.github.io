@@ -81,7 +81,7 @@ Polarisation and rotational order milestones are calculated using three paramete
 - Loss threshold
 - Persistence duration
 
-The analysis records the first reading at or above the establishment threshold, confirms establishment once consecutive qualifying readings span the persistence duration, and sets the onset time to the first reading in that sustained sequence. Once order is established, it confirms loss when consecutive readings below the loss threshold and persist for the persistence duration, setting the loss time to the first reading in that sustained sequence.
+The analysis records the first reading at or above the establishment threshold, confirms establishment once consecutive qualifying readings span the persistence duration, and sets the onset time to the first reading in that sustained sequence. Once order is established, it confirms loss when consecutive readings below the loss threshold persist for the persistence duration, setting the loss time to the first reading in that sustained sequence.
 
 ### Group Dynamics
 
@@ -101,7 +101,7 @@ The characteristics of a simulated population may change substantially over the 
 
 Analysis is undertaken over two time windows, one across the full run and one for those recorded steps after the specified settling threshold. Comparison of these windows helps establish the extent to which initial transient behaviour influences the overall statistical characteristics of a run.
 
-It should be noted that the settling threshold is an arbitray analytical parameter rather than an assertion that the population has reached a stable or stationary state, so the post-settling period may itself contain substantial changes in spatial organisation, behavioural order and group structure.
+It should be noted that the settling threshold is an arbitrary analytical parameter rather than an assertion that the population has reached a stable or stationary state, so the post-settling period may itself contain substantial changes in spatial organisation, behavioural order and group structure.
 
 ### Consistency and Variability Across Runs
 

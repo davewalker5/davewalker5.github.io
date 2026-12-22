@@ -98,7 +98,7 @@ The grouped-fish fraction describes how much of the population belongs to groups
 
 In the baseline, grouping became established in all five runs early in the simulation, while the onset of sustained dominance, concentration of much of the population in one group, varied from early to quite late in the simulation. 
 
-Examining the time-series charts for the spacial measurements such as grouped-fish fraction and largest group fraction can help investigate group structure:
+Examining the time-series charts for the spatial measurements such as grouped-fish fraction and largest group fraction can help investigate group structure:
 
 {% include fullwidth-image.html assets=page.assets img=page.baseline_02_largest_group_size %}
 {% include fullwidth-image.html assets=page.assets img=page.baseline_02_grouped_fish_fraction %}
@@ -181,7 +181,7 @@ The group-based measures point to strong internal rotation and reviewing group l
 
 A recorded _trajectory_ shows how a measure changes through time so the interpretation looks for runs with similar full-run mean order and different establishment histories, including differences in onset, loss and recovery. The trajectories let us follow these changes alongside the spatial measures to see whether the runs converge on similar behaviour by the end.
 
-For example, baseline runs 01 and 03 had similar mean group-weighted rotational order (0.68002 and 0.69192 respectively), with run 01 establishing rotation relatively early and sustaining it to the end and run 03 establishing it very early, losing it and subseequently recovering it again. Comparing their spatial and rotational trajectories around those milestones is a way to investigate how group organisation changed along each path.
+For example, baseline runs 01 and 03 had similar mean group-weighted rotational order (0.68002 and 0.69192 respectively), with run 01 establishing rotation relatively early and sustaining it to the end and run 03 establishing it very early, losing it and subsequently recovering it again. Comparing their spatial and rotational trajectories around those milestones is a way to investigate how group organisation changed along each path.
 
 <footer class="notebook-entry-footer">
   {% include journal-nav.html %}
