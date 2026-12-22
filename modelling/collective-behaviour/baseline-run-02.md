@@ -5,7 +5,7 @@ breadcrumb: Further Investigation of Baseline Run 02
 description: Following the development of group structure in run 02 and examining its relationship to rotational order at different spatial scales
 series: collective_behaviour
 chapter: 13
-assets: "/images/modelling/shoaling/baseline-run-02"
+assets: "/images/modelling/shoaling/baseline-run-02/"
 fraction_in_groups_7_5:
   name: "baseline-02-fraction-in-groups-7.5.png"
   alt: "Fraction of fish in groups"
