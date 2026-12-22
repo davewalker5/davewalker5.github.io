@@ -147,13 +147,6 @@ The explorer is intended to support interactive exploration and the development 
 
 ## Contents
 
-> _ⓘ Note — Under Construction_
->
-> This section is being published progressively. The chapters currently available describe the scientific foundations, computational model, quantitative measurement of collective behaviour and the analytical workflow, including run-level and experiment-level analysis and interpretation.
->
-> Further chapters exploring an initial baseline experiment are currently in preparation.
-{: .note}
-
 The following pages document an ongoing investigation, progressing from the biological principles of collective behaviour through the computational model, the analysis of simulated behaviour and the design, findings and interpretation of successive experiments.
 
 <table class="data-table">
