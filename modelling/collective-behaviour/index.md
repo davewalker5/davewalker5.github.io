@@ -131,9 +131,23 @@ _ShoalSim_ has been developed to support this approach, providing an integrated 
 
 The findings of an experiment may challenge existing assumptions, expose limitations in the model or suggest alternative explanations that warrant further investigation. The process is therefore iterative, with the findings of one experiment informing the questions and design of the next.
 
+## Interactive ShoalSim Explorer
+
+The collective behaviour described here can also be explored interactively in a web browser using the _ShoalSim Explorer_.
+
+A good place to begin is with the default simulation settings - click _Play_ and watch how an initially dispersed population begins to organise itself. Then try changing the orientation radius whilst keeping the other parameters unchanged. How does this influence the formation of groups, the degree of directional alignment and the emergence of rotational behaviour?
+
+Simulation settings can be saved and loaded as presets, allowing interesting configurations to be revisited and shared.
+
+The explorer is intended to support interactive exploration and the development of an intuitive understanding of collective behaviour. The full _ShoalSim_ desktop application includes simulation recording, detailed behavioural analysis, comparative experiments and automated interpretation.
+
+<p class="feature-invite-action">
+<a href="/modelling/collective-behaviour/explorer/">Launch the ShoalSim Explorer</a>
+</p>
+
 ## Contents
 
-> **ⓘ Note — Under Construction**
+> _ⓘ Note — Under Construction_
 >
 > This section is being published progressively. The chapters currently available describe the scientific foundations, computational model, quantitative measurement of collective behaviour and the analytical workflow, including run-level and experiment-level analysis and interpretation.
 >
@@ -181,9 +195,9 @@ These references provide the theoretical and empirical foundations for modelling
 
 These references explore how individual responses to perceived threats can give rise to coordinated collective behaviour, including predator evasion and the propagation of escape responses through groups of fish.
 
-6. Vabø, R. & Nøttestad, L. (1997). An individual based model of fish school reactions: predicting antipredator behaviour as observed in nature. *Fisheries Oceanography*, **6**(3), 155–171. [https://doi.org/10.1046/j.1365-2419.1997.00037.x](https://doi.org/10.1046/j.1365-2419.1997.00037.x), [https://www.researchgate.net/publication/227815062_An_individual_based_model_of_fish_school_reactions_Predicting_antipredator_behaviour_as_observed_in_nature](https://www.researchgate.net/publication/227815062_An_individual_based_model_of_fish_school_reactions_Predicting_antipredator_behaviour_as_observed_in_nature)
-7. Zheng, M., Kashimori, Y., Hoshino, O., Fujita, K. & Kambara, T. (2005). Behavior pattern (innate action) of individuals in fish schools generating efficient collective evasion from predation. *Journal of Theoretical Biology*, **235**(2), 153–167. [https://doi.org/10.1016/j.jtbi.2004.12.025](https://doi.org/10.1016/j.jtbi.2004.12.025), [https://pubmed.ncbi.nlm.nih.gov/15862586/](https://pubmed.ncbi.nlm.nih.gov/15862586/)
-8. Herbert-Read, J. E., Buhl, J., Hu, F., Ward, A. J. W. & Sumpter, D. J. T. (2015). Initiation and spread of escape waves within animal groups. *Royal Society Open Science*, **2**, 140355. [https://doi.org/10.1098/rsos.140355](https://doi.org/10.1098/rsos.140355), [https://pmc.ncbi.nlm.nih.gov/articles/PMC4448869/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4448869/)
-9.  Pertzelan, A., Ariel, G. & Kiflawi, M. (2023). Schooling of light reflecting fish. *PLOS ONE*, **18**(7), e0289026. [https://doi.org/10.1371/journal.pone.0289026](https://doi.org/10.1371/journal.pone.0289026)
+6. Vabø, R. & Nøttestad, L. (1997). An individual based model of fish school reactions: predicting antipredator behaviour as observed in nature. *Fisheries Oceanography*, _6_(3), 155–171. [https://doi.org/10.1046/j.1365-2419.1997.00037.x](https://doi.org/10.1046/j.1365-2419.1997.00037.x), [https://www.researchgate.net/publication/227815062_An_individual_based_model_of_fish_school_reactions_Predicting_antipredator_behaviour_as_observed_in_nature](https://www.researchgate.net/publication/227815062_An_individual_based_model_of_fish_school_reactions_Predicting_antipredator_behaviour_as_observed_in_nature)
+7. Zheng, M., Kashimori, Y., Hoshino, O., Fujita, K. & Kambara, T. (2005). Behavior pattern (innate action) of individuals in fish schools generating efficient collective evasion from predation. *Journal of Theoretical Biology*, _235_(2), 153–167. [https://doi.org/10.1016/j.jtbi.2004.12.025](https://doi.org/10.1016/j.jtbi.2004.12.025), [https://pubmed.ncbi.nlm.nih.gov/15862586/](https://pubmed.ncbi.nlm.nih.gov/15862586/)
+8. Herbert-Read, J. E., Buhl, J., Hu, F., Ward, A. J. W. & Sumpter, D. J. T. (2015). Initiation and spread of escape waves within animal groups. *Royal Society Open Science*, _2_, 140355. [https://doi.org/10.1098/rsos.140355](https://doi.org/10.1098/rsos.140355), [https://pmc.ncbi.nlm.nih.gov/articles/PMC4448869/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4448869/)
+9.  Pertzelan, A., Ariel, G. & Kiflawi, M. (2023). Schooling of light reflecting fish. *PLOS ONE*, _18_(7), e0289026. [https://doi.org/10.1371/journal.pone.0289026](https://doi.org/10.1371/journal.pone.0289026)
 
 {% include shoalsim-invitation.html %}
