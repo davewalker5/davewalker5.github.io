@@ -268,7 +268,7 @@ That last part matters. The Other Minds reading project shares my notes and inte
 So, inevitably, I rewrote the explorer in HTML, CSS and JavaScript.
 
 <p class="feature-invite-action">
-  <a href="/wildlife/chromatophores/explorer/">Launch the Chromatophore Explorer</a>
+  <a href="/modelling/chromatophores/explorer/">Launch the Chromatophore Explorer</a>
 </p>
 
 ## From Reading to Something Shareable
