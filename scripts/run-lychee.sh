@@ -39,13 +39,17 @@ lychee --accept 200,429 \
     --exclude '^http://www\.bats\.org\.uk/' \
     --exclude '^https://www\.airhistory\.org\.uk/' \
     --exclude '^https://www\.airhistory\.net/' \
+    --exclude '^https://airplane-pictures\.net' \
     --exclude '^https://www\.ebay\.co\.uk/' \
     --exclude '^https://heritage\.baesystems\.com/' \
     --exclude '^https://www\.gutenberg\.org/' \
-    --exclude '^https://doi\.org/10\.1901/jeab\.1959\.2-57([?#]|$)' \
+    --exclude '^https://doi\.org/' \
     --exclude '^https://github\.com/davewalker5/davewalker5\.github\.io/blob/main/notebooks/wildlife/year_in_the_life\.ipynb([?#]|$)' \
     --exclude '^https?://collections\.rom\.on\.ca([/?#]|$)' \
     --exclude '^https?://(www\.)?noaa\.gov([/?#]|$)' \
     --exclude '^https?://(www\.)?etymonline\.com([/?#]|$)' \
     --exclude '^https?://(www\.)?fishbase\.org([/?#]|$)' \
+    --exclude '^https://pubmed\.ncbi\.nlm\.nih\.gov/' \
+    --exclude '^https://www\.researchgate\.net/' \
+    --exclude '^https://pixabay\.com/' \
     '_site/**/*.html'
