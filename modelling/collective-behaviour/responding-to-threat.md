@@ -3,8 +3,8 @@ layout: default
 title: Responding to a Threat
 breadcrumb: Responding to a Threat
 description: How local detection, escape responses and social information can produce collective responses to predators
-series: collective_behaviour
-chapter: 3
+series: collective_behaviour_foundations
+chapter: 4
 assets: "/images/modelling/shoaling/"
 predator_detection:
   name: "predator-detection.svg"

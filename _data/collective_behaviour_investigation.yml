@@ -1,0 +1,21 @@
+series_name: "Investigating Collective Behaviour"
+chapters:
+- title: The Baseline Experiment
+  url: /modelling/collective-behaviour/baseline-experiment.html
+  description: A reference configuration and experimental protocol for investigating collective behaviour
+
+- title: Baseline Interpretation
+  url: /modelling/collective-behaviour/baseline-interpretation.html
+  description: Interpreting the baseline results to characterise aggregation, rotational organisation and developmental variability
+
+- title: Baseline Run 02
+  url: /modelling/collective-behaviour/baseline-run-02.html
+  description: Following the development of group structure in run 02 and examining its relationship to rotational order at different spatial scales
+
+- title: Baseline Run 03
+  url: /modelling/collective-behaviour/baseline-run-03.html
+  description: Examining the changes in group structure and behaviour accompanying the loss and subsequent recovery of rotational order in run 03
+
+- title: Baseline Run 01
+  url: /modelling/collective-behaviour/baseline-run-01.html
+  description: Examining the circumstances of a short-lived fragmentation and reintegration in run 01

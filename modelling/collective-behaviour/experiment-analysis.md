@@ -3,8 +3,8 @@ layout: default
 title: Experiment-Level Analysis
 breadcrumb: Experiment-Level Analysis
 description: Comparing aggregation, emergence, stability and variability across repeated runs
-series: collective_behaviour
-chapter: 9
+series: collective_behaviour_framework
+chapter: 3
 ---
 
 # Experiment Level Analysis

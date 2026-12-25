@@ -3,8 +3,8 @@ layout: default
 title: The ShoalSim Workflow
 breadcrumb: The ShoalSim Workflow
 description: "An overview of the ShoalSim analytical workflow, illustrating how progressive data reduction transforms raw simulation recordings into quantitative evidence, experiment-level findings and concise, evidence-based interpretation"
-series: collective_behaviour
-chapter: 7
+series: collective_behaviour_framework
+chapter: 1
 assets: "/images/modelling/shoaling/"
 workflow:
   name: "shoalsim-workflow.svg"

@@ -3,8 +3,8 @@ layout: default
 title: The Baseline Experiment
 breadcrumb: The Baseline Experiment
 description: A reference configuration and experimental protocol for investigating collective behaviour
-series: collective_behaviour
-chapter: 11
+series: collective_behaviour_investigation
+chapter: 1
 ---
 
 # The Baseline Experiment
