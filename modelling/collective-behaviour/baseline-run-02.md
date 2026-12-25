@@ -161,7 +161,7 @@ Group rotational order, however, measures the rotational alignment of the fish a
 
 The low population-wide rotational order therefore doesn't indicate an absence of milling but reflects the fact that the milling behaviour in this run is organised locally, in two groups, and not as a single population-wide structure.
 
-## Characterisation
+## Summary
 
 The review provides some context for the prolonged interval of 239.5 seconds identified in the baseline interpretation report. Aggregation occurs rapidly, but the development of a dominant group proceeds much more slowly as the fish remain organised into several distinct groups for much of the recording.
 

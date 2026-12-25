@@ -186,7 +186,7 @@ A milling form of behaviour has developed in G4, although the central vacuole (t
 
 By this stage the spatial and behavioural organisation of the population differs considerably from that observed at 92.5 seconds. Rather than rotational movement being organised locally in one of two spatially distinct groups, most of the fish are now circulating about the centre of a common group and this is reflected in the close correspondence between the rotational order of G4 and that of the population as a whole.
 
-## Characterisation
+## Summary
 
 The review of the recording provides a more detailed picture of the changes in spatial and behavioural organisation that accompany the loss and recovery of rotational order identified by the interpretation report:
 
