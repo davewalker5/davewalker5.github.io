@@ -1,0 +1,17 @@
+series_name: "The ShoalSim Analytical Framework"
+chapters:
+- title: The ShoalSim Workflow
+  url: /modelling/collective-behaviour/workflow.html
+  description: Using progressive data reduction to turn simulation recordings into an evidence-based interpretation
+
+- title: Single Run Analysis
+  url: /modelling/collective-behaviour/single-run-analysis.html
+  description: Using replay, behavioural measurements and spatial maps to reveal what happened during a single run
+
+- title: Experiment-Level Analysis
+  url: /modelling/collective-behaviour/experiment-analysis.html
+  description: Comparing aggregation, emergence, stability and variability across repeated runs
+
+- title: Interpreting Experiment Results
+  url: /modelling/collective-behaviour/interpretation.html
+  description: Identifying recurring behaviour, differences between runs and questions for further investigation

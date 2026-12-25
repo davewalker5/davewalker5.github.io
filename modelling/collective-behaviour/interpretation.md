@@ -3,8 +3,8 @@ layout: default
 title: Interpretation
 breadcrumb: Interpretation
 description: Using rule-based interpretation to identify recurring behaviour, differences between runs and questions for further investigation
-series: collective_behaviour
-chapter: 10
+series: collective_behaviour_framework
+chapter: 4
 assets: "/images/modelling/shoaling/"
 baseline_01_rotational_order:
   name: "baseline-01-rotational-order.png"

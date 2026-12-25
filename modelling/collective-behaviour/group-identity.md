@@ -3,8 +3,8 @@ layout: default
 title: Identifying and Tracking Groups
 breadcrumb: Identifying and Tracking Groups
 description: Identifying spatial groups and tracking their evolution through the simulation
-series: collective_behaviour
-chapter: 5
+series: collective_behaviour_foundations
+chapter: 6
 assets: "/images/modelling/shoaling/"
 membership_links:
   name: "group-identity-and-membership-links.svg"

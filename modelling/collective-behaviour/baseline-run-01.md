@@ -3,8 +3,8 @@ layout: default
 title: Further Investigation of Baseline Run 01
 breadcrumb: Further Investigation of Baseline Run 01
 description: Examining the circumstances of a short-lived fragmentation and reintegration
-series: collective_behaviour
-chapter: 15
+series: collective_behaviour_investigation
+chapter: 5
 assets: "/images/modelling/shoaling/baseline-run-01/"
 replay_6_5:
   name: "baseline-01-replay-6-5.png"

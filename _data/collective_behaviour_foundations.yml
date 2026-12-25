@@ -1,0 +1,29 @@
+series_name: "Foundations of Collective Behaviour"
+chapters:
+- title: Introduction to Collective Behaviour
+  url: /modelling/collective-behaviour/introduction.html
+  description: Introducing the forms of collective organisation and the principles of investigating emergent behaviour
+
+- title: Emergent Collective Behaviour
+  url: /modelling/collective-behaviour/emergent-behaviour.html
+  description: How local interactions can give rise to collective organisation
+
+- title: The Model
+  url: /modelling/collective-behaviour/the-model.html
+  description: How repulsion, orientation and attraction determine the preferred direction of an individual fish
+
+- title: Responding to a Threat
+  url: /modelling/collective-behaviour/responding-to-threat.html
+  description: How local detection, escape responses and social information can produce collective responses to predators
+
+- title: Measuring Collective Organisation
+  url: /modelling/collective-behaviour/measuring-organisation.html
+  description: Quantifying alignment, rotation, local spacing, spatial spread and movement
+
+- title: Identifying and Tracking Groups
+  url: /modelling/collective-behaviour/group-identity.html
+  description: Identifying spatial groups and tracking their evolution through the simulation
+
+- title: Group Dynamics
+  url: /modelling/collective-behaviour/group-dynamics.html
+  description: Characterising the behaviour of groups and how their properties change over time

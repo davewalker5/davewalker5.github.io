@@ -3,8 +3,8 @@ layout: default
 title: Emergent Collective Behaviour
 breadcrumb: Emergent Collective Behaviour
 description: How local interactions can give rise to collective organisation without central control
-series: collective_behaviour
-chapter: 1
+series: collective_behaviour_foundations
+chapter: 2
 ---
 
 # Emergent Collective Behaviour

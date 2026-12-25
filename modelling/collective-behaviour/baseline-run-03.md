@@ -3,8 +3,8 @@ layout: default
 title: Further Investigation of Baseline Run 03
 breadcrumb: Further Investigation of Baseline Run 03
 description: Examining the changes in group structure and behaviour accompanying the loss and subsequent recovery of rotational order in run 03
-series: collective_behaviour
-chapter: 14
+series: collective_behaviour_investigation
+chapter: 4
 assets: "/images/modelling/shoaling/baseline-run-03/"
 replay_92_5:
   name: "baseline-03-replay-92-5.png"

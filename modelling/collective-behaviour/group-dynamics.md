@@ -3,8 +3,8 @@ layout: default
 title: Group Dynamics
 breadcrumb: Group Dynamics
 description: Characterising the behaviour of groups and how their properties change over time
-series: collective_behaviour
-chapter: 6
+series: collective_behaviour_foundations
+chapter: 7
 assets: "/images/modelling/shoaling/"
 group_dynamics:
   name: "group-dynamics-and-spatial-relationships.svg"

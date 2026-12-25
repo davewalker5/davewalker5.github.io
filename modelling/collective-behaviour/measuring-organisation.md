@@ -3,8 +3,8 @@ layout: default
 title: Measuring Collective Organisation
 breadcrumb: Measuring Collective Organisation
 description: Quantifying alignment, rotation, local spacing, spatial spread and movement
-series: collective_behaviour
-chapter: 4
+series: collective_behaviour_foundations
+chapter: 5
 assets: "/images/modelling/shoaling/"
 timesteps_vs_samples:
   name: "simulation-timesteps-and-recorded-samples.svg"

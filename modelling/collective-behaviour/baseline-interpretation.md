@@ -3,8 +3,8 @@ layout: default
 title: Baseline Interpretation
 breadcrumb: Baseline Interpretation
 description: Interpreting the five baseline runs to characterise aggregation, rotational organisation and variability in their developmental histories
-series: collective_behaviour
-chapter: 12
+series: collective_behaviour_investigation
+chapter: 2
 ---
 
 # Baseline Interpretation
