@@ -9,7 +9,7 @@ assets: "/images/modelling/shoaling/baseline-run-01/"
 replay_6_5:
   name: "baseline-01-replay-6-5.png"
   alt: "G3 comprising a larger concentration of 14 fish and a smaller concentration of five fish connected to it"
-  caption: "At 6.5 seconds, two spatially distinguishable concentrations of fish belong to the same detected group, G3"
+  caption: "At 6.5 seconds, two spatially distinguishable concentrations of fish belong to the same group, G3"
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
@@ -111,20 +111,8 @@ relative_position_vectors:
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
-course_angle:
-  name: "baseline-01-course-angle.svg"
-  alt: "Vector diagram showing the horizontal and vertical components of centroid displacement and the resulting course angle"
-  caption: "The course angle describes the direction of displacement of the cohort centroid between two successive recorded positions, measured relative to the positive horizontal axis"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
-course_interval_midpoints:
-  name: "baseline-01-course-interval-midpoints.svg"
-  alt: "Timeline showing recorded centroid positions at half-second intervals and calculated course angles assigned to the intervening temporal midpoints"
-  caption: "Course angles calculated from successive centroid positions are assigned to the temporal midpoints of their respective sampling intervals. Successive course angles are therefore separated by the original sampling interval of 0.5 seconds"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
+# DUPLICATE REMOVED: course_angle image metadata; the generic diagram is now in measuring-organisation.md.
+# DUPLICATE REMOVED: course_interval_midpoints image metadata; the generic diagram is now in measuring-organisation.md.
 inter_centroid_distance:
   name: "baseline-01-inter-centroid-distance.svg"
   alt: "Two centroid position vectors extending from a common coordinate origin, with their vector difference connecting the two centroids"
@@ -198,57 +186,15 @@ The replay is consistent with the interpretation report's identification of a fr
 
 The changing headings and trajectory of the two fish provide a plausible description of how the separation and subsequent reintegration occur. The visual inspection doesn't, however, establish which of the model's local interactions are responsible for those changes, nor does it independently verify the identities of the individuals involved.
 
-## Method for Cohort Analysis
-
-Cohort analysis allows the properties and behaviour of a fixed set of individuals to be examined independently of changes in their detected group membership.
-
-| Step | Method                                                                                        | What it reveals                                                                                                   |
-| ---- | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| 1    | Identify the members of the cohort and define the observation window                          | Establishes a consistent set of individuals whose behaviour can be examined over time                             |
-| 2    | Examine detected group membership                                                             | Establishes when individuals remain together, separate from other individuals or rejoin a group                   |
-| 3    | Examine spatial organisation using mean nearest-neighbour distance and radius of gyration     | Reveals changes in local spacing, spatial extent and cohesion                                                     |
-| 4    | Examine behavioural organisation using polarisation, rotational order and mean swimming speed | Reveals changes in directional alignment, rotational organisation and swimming activity                           |
-| 5    | Track the position of the cohort centroid                                                     | Reveals the overall trajectory of the cohort independently of its internal organisation                           |
-| 6    | Calculate course angles and their rates of change                                             | Identifies changes in direction and the extent and rate of turning                                                |
-| 7    | Compare observed behaviour with the parameters and constraints of the underlying model        | Assesses whether the observed behaviour is consistent with particular behavioural mechanisms or model constraints |
-
-Together, these steps provide a description of how a cohort is organised, how its organisation changes over time and how it moves through the simulation arena.
-
-## Method for Cohort Comparison
-
-Whilst cohort analysis examines the properties of a single set of individuals, cohort comparison examines the relationships between two cohorts over a common observation window.
-
-| Step | Method                                                                                             | What it reveals                                                                                            |
-| ---- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| 1    | Establish fixed membership for both cohorts over a common observation window                       | Provides a consistent basis for comparison, independent of changes in detected group membership            |
-| 2    | Compare measures of spatial and behavioural organisation                                           | Identifies similarities and differences in the collective behaviour of the cohorts                         |
-| 3    | Examine centroid trajectories on common spatial axes                                               | Reveals how the cohorts move relative to one another                                                       |
-| 4    | Calculate inter-centroid distance over time                                                        | Identifies periods of increasing separation (divergence) and decreasing separation (convergence)           |
-| 5    | Decompose the change in inter-centroid distance into the signed contributions of each cohort       | Quantifies the extent to which the movement of each cohort contributes to divergence or convergence        |
-| 6    | Examine the direction of movement of one cohort relative to the position of the other              | Establishes whether a cohort is moving towards, away from or across the direction towards the other cohort |
-| 7    | Examine inter-centroid separation and spatial extent relative to behavioural interaction distances | Assesses the potential for continued behavioural interaction between individuals in the two cohorts        |
-
-These steps allow the structural events identified by the group-detection process to be examined in the context of the movement and organisation of the individuals involved.
-
-The methods are complementary: cohort analysis establishes how each cohort behaves, whilst cohort comparison establishes how their behaviour relates to one another. Neither method necessarily establishes the individual behavioural mechanisms responsible for the observed collective behaviour. However, together they can identify plausible mechanisms and provide a basis for more targeted investigation.
+The investigation below follows the methods described in [Cohort Analysis]({% link modelling/collective-behaviour/cohort-analysis.md %}).
 
 ## Spatial Coordinate Representation
 
-An important consideration in the analysis of individual and collective movement is the possibility that the simulation arena may be configured to be _periodic_ such that an individual crossing one boundary reappears at the corresponding position on the opposite boundary. As a consequence, individuals near opposite edges may be physically close to one another, despite having substantially different recorded coordinates.
-
-This affects both inter-fish distance and centroid position calculations.
-
-To address the issue, the positions can be expressed as _locally unwrapped_ coordinates. For example, if the arena is 100 BL wide and two individuals are at horizontal coordinates of 98 BL and 2 BL, then their shortest separation across the boundary is actually 4 BL, despite a subtraction of their positions yielding a separation of 96 BL. Instead, the second individual's coordinate can be represented as 102 BL, giving the correct separation of 4 BL and a mean position of 100 BL, positioning their centroid at the periodic boundary.
-
-This process, referred to as _spatial unwrapping_, doesn't alter the physical positions of the individuals but expresses those positions in an equivalent coordinate representation that preserves their local spatial relationships. Without it, crossing a periodic boundary could appear to produce a sudden, substantial change in position even though the actual movement is relatively small.
-
-The calculations presented in the cohort analysis, below, assume the co-ordinates for individual fish have already been unwrapped. In the current investigation, whilst the arena was configured with periodic boundaries, visual inspection confirms that both cohorts occupy a common local region of the arena throughout the analysis window, without crossing or straddling its periodic boundaries. Spatial unwrapping is therefore unnecessary for this investigation.
+Although the arena was configured with periodic boundaries, visual inspection confirms that both cohorts occupy a common local region of the arena throughout the analysis window, without crossing or straddling its periodic boundaries. Spatial unwrapping, as described in [Measuring Organisation]({% link modelling/collective-behaviour/measuring-organisation.md %}), is therefore unnecessary for this investigation.
 
 ## Cohort Analysis of G37
 
-One of the limitations of examining detected groups alone is that their membership can change over time, so comparing the properties of a group before and after fragmentation may involve comparing different sets of fish.
-
-To investigate the observed change in direction in more detail, the two individuals identified as members of G37 are treated as a _fixed cohort_: The same two fish are followed throughout the observation window, from 6.5 to 10.5 seconds, regardless of which detected group they belong to at each sample. This allows changes in their movement and internal organisation to be examined independently of changes in group membership.
+To investigate the observed change in direction in more detail, the two individuals identified as members of G37 are treated as a fixed cohort over the observation window 6.5 to 10.5 seconds. This allows changes in their movement and internal organisation to be examined independently of changes in group membership.
 
 ### Membership
 
@@ -260,7 +206,7 @@ The group context recorded for the two members of the cohort confirms the sequen
 |  7.0 – 9.0 |           2 |             0 |              2 |
 | 9.5 – 10.5 |           2 |             2 |              0 |
 
-The recorded samples confirm that the same two individuals separate from G3, form G37 and subsequently rejoin G3. Before and after the separation, G37 isn't present as a detected group but the two-fish cohort can still be identified and analysed.
+The recorded samples confirm that the same two individuals separate from G3, form G37 and subsequently rejoin G3. Before and after the separation, G37 isn't present as a group but the two-fish cohort can still be identified and analysed.
 
 ### Spatial and Behavioural Organisation
 
@@ -276,37 +222,13 @@ The following are some key properties of the cohort:
 | Radius of gyration              |    0.506 – 0.594 BL |          Spatial cohesion |
 | Mean speed                      |            3.0 BL/s | Configured swimming speed |
 
-Polarisation and rotational order are dimensionless measures (they have no physical units), whilst the spatial measures are expressed in body lengths (BL) and speed in body lengths per second (BL/s).
-
 #### Spatial Cohesion
 
-Mean nearest-neighbour distance describes the typical distance between a fish and its closest companion while radius of gyration describes the spread of individuals about their centroid, the arithmetic mean of their positions. It is calculated by taking the square root of the mean of the squared distances of the individuals from that centre, so more widely scattered individuals result in a larger radius of gyration.
-
-For a cohort of only two fish, each is necessarily the other's nearest neighbour and their centroid lies exactly halfway between them. Their mean nearest-neighbour distance is simply the distance separating them, whilst their radius of gyration is half that distance. The two measures therefore describe the same spatial property in this particular instance.
-
-The narrow range of distances indicate that the fish remain closely spaced throughout the observation window, even as the pair as a whole changes direction and moves relative to G3.
+For the two-fish cohort, the two spatial measures describe the same separation, as explained in [Measuring Organisation]({% link modelling/collective-behaviour/measuring-organisation.md %}), and the narrow range of distances indicate that the fish remain closely spaced throughout the observation window, even as the pair as a whole changes direction and moves relative to G3.
 
 #### Directional Alignment
 
-Polarisation measures the extent to which _individuals_ are heading in the same direction, rather than the direction in which the group is heading. A value of 1 indicates perfect alignment while lower values indicate that the individuals' headings are more dispersed, with zero indicating that their heading vectors cancel out.
-
-To calculate polarisation, each heading is represented by a _unit vector_, an arrow pointing in the direction the fish is facing but given a length of one, irrespective of its swimming speed. The arrows are averaged and the length of the resulting average vector is measured. If two fish are heading in exactly the same direction, the average vector also has a length of one. If they head in opposite directions, their vectors cancel and the length is zero.
-
-For a pair of fish, polarisation has a particularly useful property: Given headings $\theta_1$ and $\theta_2$ and corresponding unit heading vectors $\mathbf{u}_1$ and $\mathbf{u}_2$, the length of their mean heading vector is related directly to the smaller angle between their headings, $\Delta\theta$:
-
-$$
-P = \left\lVert\frac{\mathbf{u}_1 + \mathbf{u}_2}{2}\right\rVert = \cos\left(\frac{\Delta\theta}{2}\right)
-$$
-
-The double vertical bars denote the length, or magnitude, of the vector. The cosine relationship follows from the geometry of averaging two equal-length vectors, with the mean pointing halfway between the two headings unless they are directly opposed, and its length decreasing as the angle between them increases.
-
-The relationship can be rearranged to recover the angular difference directly from polarisation:
-
-$$
-\Delta\theta = 2\cos^{-1}(P)
-$$
-
-Expressing the result in degrees allows a value of polarisation very close to one to be translated into a more readily interpretable measure of the difference between the fish's headings.
+The relationship between polarisation and heading difference for two fish is described in [Measuring Organisation]({% link modelling/collective-behaviour/measuring-organisation.md %}).
 
 Between 6.5 and 8.5 seconds, the value of polarisation remains virtually unchanged at 0.999868, corresponding to a difference in heading of approximately 1.86°. Throughout the observation window the maximum angular difference is only 2.46°. In other words, the two fish remain almost perfectly aligned even whilst turning.
 
@@ -314,11 +236,9 @@ Between 6.5 and 8.5 seconds, the value of polarisation remains virtually unchang
 
 #### Rotational Order
 
-Rotational order captures the extent to which individuals are moving in a common rotational sense around their cohort centre. High rotational order can be characteristic of milling, in which fish circulate around a common centre rather than travelling together in one direction.
+The very low rotational order of G37 indicates little appreciable collective circulation about its own centre and is entirely consistent with the curved trajectory observed in the replay.
 
-This shouldn't be confused with the entire cohort following a curved path. Two fish can remain alongside one another and turn together without circulating around their own moving midpoint. The very low rotational order of G37 indicates little appreciable collective circulation about its own centre and is therefore entirely consistent with the curved trajectory observed in the replay.
-
-Neither fragmentation nor reintegration is accompanied by an appreciable loss of directional alignment or spatial cohesion within the pair, and the mean speed remains at the configured swimming speed of 3 BL/s. The changes in detected group membership don't appear to disrupt the pair's internal organisation.
+Neither fragmentation nor reintegration is accompanied by an appreciable loss of directional alignment or spatial cohesion within the pair, and the mean speed remains at the configured swimming speed of 3 BL/s. The changes in group membership don't appear to disrupt the pair's internal organisation.
 
 ### Trajectory of the Cohort
 
@@ -330,27 +250,7 @@ The recorded centroid positions describe a pronounced clockwise arc during the e
 
 #### Estimating the Rate of Turning
 
-The coordinates record where the centroid is at half-second intervals. The change in its horizontal and vertical coordinates between two successive samples gives its _displacement_, a vector describing both the distance and direction of movement over that interval.
-
-{% include fullwidth-image.html assets=page.assets img=page.course_angle %}
-
-The direction of this displacement, referred to here as the _course angle_, can be calculated as follows:
-
-$$
-\phi_i = \operatorname{atan2}(y_{i+1}-y_i,\,x_{i+1}-x_i)
-$$
-
-Here, $(x_i,y_i)$ is the centroid position at sample $i$, and $(x_{i+1},y_{i+1})$ is its position at the next sample. The angle $\phi_i$ describes the direction of the displacement between those positions, not necessarily the instantaneous heading of either fish.
-
-In this coordinate convention, course angles can be expressed between -180° and +180°, so a gradual turn crossing this boundary can produce an apparent large jump in the recorded angle even though very little has changed physically. For example, successive clockwise course angles of -170° and +155° represent a turn of -35°, not +325°.
-
-The course angles can therefore be _unwrapped_: Multiples of 360° are added or subtracted where necessary to remove these artificial jumps. In the example, +155° can be represented equivalently as -205°, giving the correct change of -35°. Unwrapping doesn't smooth or alter the physical directions being measured. It assumes that successive course directions don't actually change by 180° or more between samples, a reasonable assumption for this coherent pair given the configured turning limit and sampling interval.
-
-Since each calculated course angle describes the displacement between two successive recorded times, rather than the direction of movement at a particular instant in time, it's value is assigned to the midpoint of the sampling interval. For example, the course calculated from the positions recorded at 6.5 and 7.0 seconds is assigned to 6.75 seconds:
-
-{% include fullwidth-image.html assets=page.assets img=page.course_interval_midpoints %}
-
-Successive course angles can then be compared by dividing their angular difference by the elapsed time between those midpoints, giving an estimate of the angular rate of change of course. Negative rates denote clockwise turns in the convention used here.
+Course angles and their rates of change are calculated from the half-second samples using the method described in [Measuring Organisation]({% link modelling/collective-behaviour/measuring-organisation.md %}). The assumption that successive course directions change by less than 180° is reasonable for this coherent pair given the configured turning limit and sampling interval.
 
 Across the first four intervals, successive course angles change by -35° each time. Given a sampling interval of 0.5 seconds, the magnitude of the turning rate is:
 
@@ -366,9 +266,7 @@ The initial arc is therefore consistent with both fish turning clockwise at, or 
 
 #### Theoretical Turning Radius
 
-Given the turning-rate constraint and a constant swimming speed, an individual travelling at a constant speed and continuously turning at a constant angular rate would describe a circle with a faster turn produces a tighter circle whilst a slower turn produces a wider one.
-
-The radius $r$ of this circular path is the swimming speed $v$ divided by the magnitude of the angular velocity $\omega$, the latter being expressed in radians per second. Since 180° is equivalent to $\pi$ radians, 70°/s is converted by multiplying by $\pi/180$. At the configured swimming speed of 3 BL/s and maximum turning rate of 70°/s, this gives:
+Using the theoretical turning-radius calculation described in [Measuring Organisation]({% link modelling/collective-behaviour/measuring-organisation.md %}), at the configured swimming speed of 3 BL/s and maximum turning rate of 70°/s:
 
 $$
 r = \frac{v}{\lvert\omega\rvert} = \frac{3}{70\pi/180} \simeq 2.46\,\mathrm{BL}
@@ -405,7 +303,7 @@ Group detection identifies connected sets of individuals using fish-to-fish dist
 
 The distance between the two fish lies between 1.0 and 2.0 BL at every recorded sample, so each lies within the bounds of the other's orientation zone. However, whether either fish contributes to the other's orientation depends on its relative bearing and the field-of-view restriction, since a field of view of 270° doesn't encompass all directions around an individual and other nearby fish may contribute to the orientation response.
 
-The difference between the group-detection distance and the outer limit of the attraction zone is significant. Two fish more than 5 BL apart, and belonging to independently detected groups, may nevertheless remain within attraction range of one another if their separation is no greater than 15 BL. As a result, a loss of connectivity in the group-detection network doesn't necessarily imply a loss of behavioural coupling, the continuing potential for one group's individuals to influence the movement of the other's.
+The difference between the group-detection distance and the outer limit of the attraction zone is significant. Two fish more than 5 BL apart, and belonging to independently groups, may nevertheless remain within attraction range of one another if their separation is no greater than 15 BL. As a result, a loss of connectivity in the group-detection network doesn't necessarily imply a loss of behavioural coupling, the continuing potential for one group's individuals to influence the movement of the other's.
 
 One possible interpretation of the episode is that the two fish remain behaviourally coupled to members of G3 during their separation, with attraction towards those individuals contributing to their change of direction. If the desired heading produced by their combined behavioural responses differs sufficiently from their actual heading, the maximum turning-rate constraint limits how rapidly they can turn towards it. This could account for the sustained curvature of their trajectory during the initial arc.
 
@@ -413,9 +311,9 @@ However, the cohort analysis doesn't establish which other individuals are withi
 
 ## Cohort Analysis of G3
 
-To examine the relationship between the behaviour of the pair and the movement of the larger group, the remaining 17 members of G3 are treated as a second fixed cohort and examined over the same observation window, from 6.5 to 10.5 seconds. All 17 fish remain members of the detected group G3 at every recorded sample.
+To examine the relationship between the behaviour of the pair and the movement of the larger group, the remaining 17 members of G3 are treated as a second fixed cohort and examined over the same observation window, from 6.5 to 10.5 seconds. All 17 fish remain members of the group G3 at every recorded sample.
 
-In the following analysis, G3 and G37 refer to the fixed cohorts of 17 and two fish respectively, irrespective of their detected group membership. This avoids changes in the number and identity of individuals being mistaken for changes in the behaviour of the larger cohort. It also allows the movements of the two subsets to be compared before, during and after the period in which they are detected as separate groups.
+In the following analysis, G3 and G37 refer to the fixed cohorts of 17 and two fish respectively, irrespective of their group membership. This avoids changes in the number and identity of individuals being mistaken for changes in the behaviour of the larger cohort. It also allows the movements of the two subsets to be compared before, during and after the period in which they are detected as separate groups.
 
 ### Spatial and Behavioural Organisation of G3
 
@@ -429,7 +327,7 @@ Three developments are apparent:
 - At 9 seconds, both spatial measures reach their maximum recorded values within the window, while some directional coherence has returned
 - From 9 to 10.5 seconds, the cohort contracts overall and exhibits increasingly strong rotational order. By 10.5 seconds its radius of gyration is slightly smaller than it was at the start of the observation window
 
-This contrasts with the behaviour of G37, for which polarisation remains close to 1.0 and internal spacing varies comparatively little. Whilst all 19 individuals belong to the same detected group before fragmentation and after reintegration, the two subsets exhibit quite different behavioural organisation during the episode.
+This contrasts with the behaviour of G37, for which polarisation remains close to 1.0 and internal spacing varies comparatively little. Whilst all 19 individuals belong to the same group before fragmentation and after reintegration, the two subsets exhibit quite different behavioural organisation during the episode.
 
 The increase in rotational order of G3 towards the end of the window suggests increasingly rotationally organised movement about its centre. However, a rise in rotational order over a short observation window isn't in itself sufficient to identify a sustained milling state.
 

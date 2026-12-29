@@ -43,7 +43,7 @@ replay_109:
   license_link: "https://creativecommons.org/licenses/by/4.0"
 replay_110:
   name: "baseline-03-replay-110.png"
-  alt: "A single detected group, G4, spanning two visually distinct concentrations of fish"
+  alt: "A single group, G4, spanning two visually distinct concentrations of fish"
   caption: "At 110 seconds, the two concentrations are connected and identified as a single group, G4"
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
@@ -142,7 +142,7 @@ At 109.5 seconds, all four G55 fish have joined G11 and both G4 and G11 then rem
 
 {% include fullwidth-image.html assets=page.assets img=page.replay_110 %}
 
-Although the fish are now identified as belonging to the same group, two concentrations of fish remain visually distinguishable. _ShoalSim's_ group detection uses chains of fish connected within a specified number of body lengths, so two visible concentrations can still belong to the same detected group.
+Although the fish are now identified as belonging to the same group, two concentrations of fish remain visually distinguishable. _ShoalSim's_ group detection uses chains of fish connected within a specified number of body lengths, so two visible concentrations can still belong to the same group.
 
 Rotational order around the centre of the merged group is 0.269, close to the whole-population value of 0.276. Detecting a single connected group therefore coincides with weak rotation about its common centre.
 
@@ -166,7 +166,7 @@ The fish IDs in the analysis workbook show that all 44 members of G56 belonged t
 |    111.0 |                           0.754 | Part of G4 |
 |    111.5 |                           0.754 | G56        |
 
-This calculation is independent of the group detection process and allows the behavioural organisation of the same set of individuals to be examined across changes in detected group membership. The subset of 44 fish retained strong rotational order about their own centre and their local milling persisted, even though order about the merged group’s centre was weak.
+This calculation is independent of the group detection process and allows the behavioural organisation of the same set of individuals to be examined across changes in group membership. The subset of 44 fish retained strong rotational order about their own centre and their local milling persisted, even though order about the merged group’s centre was weak.
 
 Between 111.5 and 113 seconds, the group centres draw closer and G56’s rotational order falls from 0.754 to 0.543. At 113.5 seconds, G56 has merged into G4.
 

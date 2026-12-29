@@ -15,3 +15,7 @@ chapters:
 - title: Interpreting Experiment Results
   url: /modelling/collective-behaviour/interpretation.html
   description: Identifying recurring behaviour, differences between runs and questions for further investigation
+
+- title: Cohort Analysis
+  url: /modelling/collective-behaviour/cohort-analysis.html
+  description: Methods for analysing individual cohorts and comparing their organisation and movement
