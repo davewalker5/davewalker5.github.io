@@ -15,13 +15,14 @@ UPLOAD_ARGS=(
     --target /
 )
 
-if [[ $# -gt 1 || ( $# -eq 1 && "$1" != "--dry-run" ) ]]; then
-    echo "Usage: $(basename -- "$0") [--dry-run]"
-    exit 1
-fi
+for arg in "$@"; do
+    case "$arg" in
+        --prune|--dry-run) ;;
+        *)
+            echo "Usage: $(basename -- "$0") [--prune] [--dry-run]"
+            exit 1
+            ;;
+    esac
+done
 
-if [[ "${1:-}" == "--dry-run" ]]; then
-    UPLOAD_ARGS+=(--dry-run)
-fi
-
-"$SCRIPT_DIR/upload-to-cdn.sh" "${UPLOAD_ARGS[@]}"
+"$SCRIPT_DIR/upload-to-cdn.sh" "${UPLOAD_ARGS[@]}" "$@"
