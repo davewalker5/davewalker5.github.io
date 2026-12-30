@@ -5,7 +5,7 @@ breadcrumb: Group Dynamics
 description: Characterising the behaviour of groups and how their properties change over time
 series: collective_behaviour_foundations
 chapter: 7
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 group_dynamics:
   name: "group-dynamics-and-spatial-relationships.svg"
   alt: "Spatial and behavioural relationships between two groups, illustrating centre separation, minimum inter-group distance, collective headings, relative bearing and heading offset. The collective movement of the groups in this example results in a positive closing speed"

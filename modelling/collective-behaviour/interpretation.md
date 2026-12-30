@@ -5,7 +5,7 @@ breadcrumb: Interpretation
 description: Using rule-based interpretation to identify recurring behaviour, differences between runs and questions for further investigation
 series: collective_behaviour_framework
 chapter: 4
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 baseline_01_rotational_order:
   name: "baseline-01-rotational-order.png"
   alt: "Time series showing the development of rotational order during baseline run 01"

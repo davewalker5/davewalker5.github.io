@@ -5,7 +5,7 @@ breadcrumb: Cohort Analysis
 description: Methods for analysing individual cohorts and comparing their organisation and movement
 series: collective_behaviour_framework
 chapter: 5
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 inter_centroid_distance:
   name: "inter-centroid-distance.svg"
   alt: "Two centroid position vectors extending from a common coordinate origin, with their vector difference connecting the two centroids"

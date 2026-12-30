@@ -5,7 +5,7 @@ breadcrumb: Identifying and Tracking Groups
 description: Identifying spatial groups and tracking their evolution through the simulation
 series: collective_behaviour_foundations
 chapter: 6
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 membership_links:
   name: "group-identity-and-membership-links.svg"
   alt: "Tracking group identity across successive recorded samples. Individual fish retain their original colours, illustrating how membership links and the continuity of individual membership allow group identities to be maintained and mergers and splits to be identified"

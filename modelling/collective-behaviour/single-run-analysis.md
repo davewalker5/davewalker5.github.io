@@ -5,7 +5,7 @@ breadcrumb: Single Run Analysis
 description: Using replay, behavioural measurements and spatial maps to reveal what happened during a single run
 series: collective_behaviour_framework
 chapter: 2
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 movies: "/movies/modelling/shoaling/"
 population_polarisation_rotation_chart:
   name: "population-polarisation-rotation-chart.png"
