@@ -5,7 +5,7 @@ breadcrumb: Further Investigation of Baseline Run 03
 description: Examining the changes in group structure and behaviour accompanying the loss and subsequent recovery of rotational order in run 03
 series: collective_behaviour_investigation
 chapter: 4
-assets: "/images/modelling/shoaling/baseline-run-03/"
+assets: "/images/modelling/collective-behaviour/baseline-run-03/"
 replay_92_5:
   name: "baseline-03-replay-92-5.png"
   alt: "Two spatially distinct groups, G4 and G11, with G11 exhibiting milling behaviour"

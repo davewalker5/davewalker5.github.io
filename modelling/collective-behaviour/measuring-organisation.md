@@ -5,7 +5,7 @@ breadcrumb: Measuring Collective Organisation
 description: Quantifying alignment, rotation, local spacing, spatial spread and movement
 series: collective_behaviour_foundations
 chapter: 5
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 timesteps_vs_samples:
   name: "simulation-timesteps-and-recorded-samples.svg"
   alt: "Two aligned timelines showing simulation updates every 0.05 seconds and recorded samples every 0.25 seconds, illustrating how a transient event can occur between recorded observations"

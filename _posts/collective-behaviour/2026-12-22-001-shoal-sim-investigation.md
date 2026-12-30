@@ -7,8 +7,8 @@ tags: [shoalsim, collective-behaviour, shoaling, schooling, milling, marine-life
 excerpt: "Moving beyond observation and single-run analysis to investigate emergent collective behaviour through repeated experiments, progressive data reduction and the interpretation of evidence"
 series: collective_behaviour
 series_order: 2
-assets: "/images/modelling/shoaling/"
-run02_assets: "/images/modelling/shoaling/baseline-run-02/"
+assets: "/images/modelling/collective-behaviour/"
+run02_assets: "/images/modelling/collective-behaviour/baseline-run-02/"
 movies: "/movies/modelling/shoaling/"
 workflow:
   name: "shoalsim-workflow.svg"

@@ -5,7 +5,7 @@ breadcrumb: Further Investigation of Baseline Run 01
 description: Examining the circumstances of a short-lived fragmentation and reintegration
 series: collective_behaviour_investigation
 chapter: 5
-assets: "/images/modelling/shoaling/baseline-run-01/"
+assets: "/images/modelling/collective-behaviour/baseline-run-01/"
 replay_6_5:
   name: "baseline-01-replay-6-5.png"
   alt: "G3 comprising a larger concentration of 14 fish and a smaller concentration of five fish connected to it"
@@ -101,36 +101,6 @@ g3_g37_attraction_bound:
   name: "baseline-01-g3-g37-attraction-bound.svg"
   alt: "Inter-centroid separation and an upper bound on the RMS distance from either G37 fish to the G3 fish, both below the attraction radius of 15 body lengths"
   caption: "The calculated upper bound remains below the outer attraction radius throughout the recorded window, supporting the possibility of continued attraction during structural separation, subject to a consistent local coordinate representation"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
-relative_position_vectors:
-  name: "baseline-01-relative-position-vectors.svg"
-  alt: "Vector diagram illustrating how the average of two successive relative position vectors defines a common reference direction"
-  caption: "The initial and final relative position vectors shown from a common origin. Their average provides a reference direction against which the movement of both cohorts can be assessed over the sampling interval"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
-# DUPLICATE REMOVED: course_angle image metadata; the generic diagram is now in measuring-organisation.md.
-# DUPLICATE REMOVED: course_interval_midpoints image metadata; the generic diagram is now in measuring-organisation.md.
-inter_centroid_distance:
-  name: "baseline-01-inter-centroid-distance.svg"
-  alt: "Two centroid position vectors extending from a common coordinate origin, with their vector difference connecting the two centroids"
-  caption: "Subtracting the position vector of G3 from that of G37 produces a relative position vector pointing from the centroid of G3 towards the centroid of G37. Its magnitude is the straight-line distance between the two centroids"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
-directional_weighting_vector:
-  name: "baseline-01-directional-weighting-vector.svg"
-  alt: "Three-stage vector diagram illustrating changing relative centroid positions, averaging the corresponding relative position vectors, and scaling the result to produce a dimensionless directional weighting vector"
-  caption: "Construction of the directional weighting vector from the relative positions of the two cohorts at successive samples. Averaging the relative position vectors establishes a common reference direction, whilst dividing by the average inter-centroid distance produces a dimensionless vector without altering that direction"
-  credit: "David Walker, Field Notes Journal"
-  license: "CC BY 4.0"
-  license_link: "https://creativecommons.org/licenses/by/4.0"
-rate_to_distance:
-  name: "baseline-01-rate-to-distance.svg"
-  alt: "Two shaded rectangles on rate-versus-time axes illustrating how multiplying signed separation rates by the half-second sampling interval gives changes in distance attributable to G3 and G37"
-  caption: "Illustration of the conversion of signed separation rates into changes in separation. The signed area of each rectangle represents the contribution of the corresponding cohort to the change in inter-centroid distance over the sampling interval"
   credit: "David Walker, Field Notes Journal"
   license: "CC BY 4.0"
   license_link: "https://creativecommons.org/licenses/by/4.0"
@@ -339,117 +309,11 @@ The coordinates of each cohort's centroid allow their movement to be examined re
 
 Initially the cohort centroids are moving apart, with G3 moving away from G37 before a relatively stable centroid position around 8 – 8.5 seconds. Meanwhile, G37 describes the clockwise arc identified in the previous analysis and subsequently moves towards the larger cohort.
 
-{% include fullwidth-image.html assets=page.assets img=page.inter_centroid_distance %}
-
-Each centroid position can be represented by a vector containing its horizontal and vertical coordinates. If $$\mathbf{c}_3(t)$$ and $$\mathbf{c}_{37}(t)$$ are the positions of the two centroids at time $t$, subtracting the former from the latter produces a vector pointing from G3 towards G37. The length of this arrow, equivalent to the straight-line distance between the centroids, is:
-
-$$
-D(t) = \left\lVert\mathbf{c}_{37}(t)-\mathbf{c}_3(t)\right\rVert
-$$
-
 The maximum recorded separation of 12.41 BL occurs at 8 seconds. By 9.5 seconds, when reintegration is first observed, the centroids are still almost 8 BL apart. This isn't inconsistent with the 5 BL group-detection distance, since group membership is determined by chains of individual fish-to-fish connections rather than by the distance between the centres of two groups. Individuals on the edges of the cohorts can be sufficiently close to restore connectivity even whilst their centres remain relatively far apart.
 
 ### Contributions to Separation and Convergence
 
-The change in distance between the two cohort centroids indicates whether they are moving apart or towards one another but it doesn't indicate how much the movement of each cohort contributes to that change. Increasing separation might result from one cohort moving away from the other, both cohorts moving in opposite directions, or some combination of their respective movements.
-
-To distinguish between these possibilities, the analysis needs to consider not only the speed of each cohort but also its direction of movement relative to the other. At any given instant, movement directly along the line connecting the centroids has the greatest effect on their separation, whereas movement perpendicular to that line has no instantaneous effect on their separation.
-
-Since both centroids are moving and the direction of the line connecting them may change between successive observations, the analysis uses a _finite-interval calculation_ that accounts for their relative positions at both the start and end of each sampling interval. A finite interval is simply the non-zero period of time between the two observations, in this case half a second.
-
-#### Establishing a Common Reference Direction
-
-{% include fullwidth-image.html assets=page.assets img=page.relative_position_vectors %}
-
-If $$\mathbf{c}_{3,i}$$ and $$\mathbf{c}_{37,i}$$ are the centroid positions of G3 and G37, respectively, at sample $i$ then the _relative position vector_, pointing from the centroid of G3 towards that of G37, is:
-
-$$
-\mathbf{r}_i = \mathbf{c}_{37,i}-\mathbf{c}_{3,i}
-$$
-
-The magnitude of this vector is the distance between the centroids, $D_i$.
-
-As both cohorts are moving, the direction of the line connecting their centroids may change between successive samples so to assess the contribution of each cohort's movement to the change in separation, we need a common reference direction that accounts for their relative positions at both the beginning and end of the sampling interval.
-
-{% include fullwidth-image.html assets=page.assets img=page.directional_weighting_vector %}
-
-For two successive samples, the analysis constructs a dimensionless directional weighting vector $\mathbf{w}_i$:
-
-$$
-\mathbf{w}_i = \frac{\mathbf{r}_{i+1}+\mathbf{r}_i}{D_{i+1}+D_i}
-$$
-
-This vector is obtained by dividing the average of the two relative position vectors by the average of the two inter-centroid distances. Where the average vector is non-zero, its direction represents the direction of the average relative position over the sampling interval, providing a common reference against which the movement of both cohorts can be assessed.
-
-Dividing by the average separation removes the units of distance and scales the magnitude such that the contributions calculated below sum to the actual observed change in separation. Unlike a conventional unit direction vector, its magnitude may therefore be less than one.
-
-#### Measuring Movement Relative to that Direction
-
-The average velocity of each centroid over the sampling interval, $\Delta t$, is calculated by dividing its displacement (the vector describing the change in its position between successive samples) by the elapsed time:
-
-$$
-\mathbf{v}_{k,i} = \frac{\mathbf{c}_{k,i+1}-\mathbf{c}_{k,i}}{\Delta t}, \qquad k\in\{3,37\}
-$$
-
-Here, $k$ identifies the cohort for which the velocity is being calculated and $i$ identifies the sample at the beginning of the interval. As displacement is a vector, the resulting average velocity is also a vector with a magnitude describing the rate of displacement over the interval and a direction describing the course of the centroid.
-
-The mathematical operation used to relate these velocities to the direction of separation is the _dot product_, that multiplies the lengths of the two vectors and the cosine of the angle between them. It produces a single signed scalar, rather than another vector.
-
-The effect can be understood by considering an arrow representing the velocity and another representing the reference direction:
-
-- If they point in the same direction, their dot product is positive
-- If they point in opposite directions, it is negative
-- If they are perpendicular, it is zero
-
-Intermediate angles produce intermediate values and for a unit reference vector this gives the component of the velocity along that direction. The length of the weighting vector used here additionally scales that component to account for the changing geometry over the interval.
-
-Provided the sum of the two inter-centroid distances is non-zero, the rate of change in separation over the interval can be expressed exactly as:
-
-$$
-\frac{D_{i+1}-D_i}{\Delta t} = \mathbf{w}_i\cdot(\mathbf{v}_{37,i}-\mathbf{v}_{3,i})
-$$
-
-The left-hand side is the change in distance between the centroids divided by the elapsed time while the right-hand side expresses the same quantity using their relative velocity and the weighting vector.
-
-The reason this approach provides an exact relationship, rather than an approximation, lies in an algebraic identity known as the _difference of two squares_:
-
-$$
-(a+b)(a-b)=a^2-b^2
-$$
-
-An equivalent relationship exists for vectors. Taking the dot product of the sum and difference of the two successive relative position vectors gives the difference between their squared lengths:
-
-$$
-(\mathbf{r}_{i+1}+\mathbf{r}_i)\cdot(\mathbf{r}_{i+1}-\mathbf{r}_i)=D_{i+1}^2-D_i^2
-$$
-
-However, the analysis requires the change in separation itself, rather than the change in its square, so using the difference-of-two-squares identity, dividing by the sum of the two inter-centroid distances gives:
-
-$$
-\frac{D_{i+1}^2-D_i^2}{D_{i+1}+D_i}=D_{i+1}-D_i
-$$
-
-This explains the scaling used when constructing the directional weighting vector, $\mathbf{w}_i$. By dividing the sum of the relative position vectors by the sum of their lengths, we obtain a vector which, when combined with the relative displacement using the dot product, yields exactly the observed change in inter-centroid separation.
-
-Dividing by the elapsed time converts this change in distance into a rate of change of separation.
-
-The weighting vector therefore serves two purposes: It provides a common reference direction against which the movements of both cohorts can be assessed, and it ensures that their calculated contributions sum exactly to the observed rate of change in separation.
-
-By separating the two velocity terms, we can calculate the individual contributions of G3 and G37 to the change in separation:
-
-$$
-C_{3,i}=-\mathbf{w}_i\cdot\mathbf{v}_{3,i}, \qquad C_{37,i}=\mathbf{w}_i\cdot\mathbf{v}_{37,i}
-$$
-
-The negative sign in the expression for G3 reflects the fact that the relative position vector points from G3 towards G37. Movement by G3 in this direction contributes to convergence, whereas movement by G37 in the same direction contributes to divergence.
-
-The resulting contributions, expressed in body lengths per second (BL/s), can be interpreted as follows:
-
-- A positive value indicates that the movement of the cohort contributes to increasing separation (divergence).
-- A negative value indicates that its movement contributes to decreasing separation (convergence).
-- A value close to zero indicates that its movement contributes little to the change in separation, although the cohort itself may still be moving.
-
-#### Interpreting the Results
+The signed contribution of each cohort to the rate of change in inter-centroid distance is calculated using the method described in [Cohort Analysis]({% link modelling/collective-behaviour/cohort-analysis.md %}).
 
 Applying this method to the recorded centroid positions produces the following results:
 
@@ -470,36 +334,15 @@ Small discrepancies between the displayed contributions and their sums arise fro
 
 Initially, the movements of both cohorts contribute to increasing separation. However, a transition occurs during the interval from 7.5 to 8 seconds. G37 is already contributing to convergence, but this contribution is offset by the continued movement of G3 away from it, resulting in a small net increase in separation. From 8 seconds onwards, the movements of both cohorts contribute to convergence, although the contribution of G37 is consistently much greater than that of G3.
 
-The movement of G37 accounts for approximately 85% of the reduction in inter-centroid distance between the maximum sampled separation at 8 seconds and the reintegration observed at 9.5 seconds. To calculate this, the signed contributions to each half-second interval are multiplied by the interval duration to obtain changes in distance attributable to each cohort:
+The movement of G37 accounts for approximately 85% of the reduction in inter-centroid distance between the maximum sampled separation at 8 seconds and the reintegration observed at 9.5 seconds.
 
-{% include fullwidth-image.html assets=page.assets img=page.rate_to_distance %}
+This percentage is obtained by accumulating the signed distance contributions over that period and comparing G37's contribution with the overall reduction.
 
-The contributions are then accumulated and G37's total contribution to the reduction in distance is expressed as a percentage of the overall reduction. Although the larger cohort also contributes to convergence, reintegration is predominantly associated with the return of the two fish towards G3 rather than the migration of the larger group towards the pair.
-
-It is important to distinguish these contributions to the observed change in separation from the underlying behavioural mechanisms responsible for the movement. The analysis quantifies the contribution of each cohort's movement but does not establish which behavioural responses produced that movement.
+Although the larger cohort also contributes to convergence, reintegration is predominantly associated with the return of the two fish towards G3 rather than the migration of the larger group towards the pair.
 
 ### Orientation of Movement Relative to G3
 
-The preceding calculation establishes when the movement of G37 contributes to decreasing separation, and the extent of its contribution but it doesn't quantify how closely its direction of movement is aligned with the direction towards the larger cohort. For example, a fish following a path at an oblique angle towards a target may still be approaching it without heading directly towards it.
-
-To investigate whether G37 progressively reorients towards G3, we compare two vectors over each sampling interval:
-
-- Its average centroid velocity, $\mathbf{v}_{37,i}$, which represents the direction in which the pair is moving
-- The negative of the directional weighting vector, $-\mathbf{w}_i$, which points towards G3 in the average relative-position geometry for the interval. The sign is reversed because $\mathbf{w}_i$ itself points from G3 towards G37
-
-For two non-zero vectors, the dot product divided by the product of their lengths gives the cosine of the angle between them. Dividing by their lengths removes the influence of speed and of the scaling of the reference vector, so the result depends only on their directions. Taking the inverse cosine gives the angle itself:
-
-$$
-\alpha_i = \cos^{-1}\left(\frac{\mathbf{v}_{37,i}\cdot(-\mathbf{w}_i)}{\lVert\mathbf{v}_{37,i}\rVert\,\lVert\mathbf{w}_i\rVert}\right)
-$$
-
-The resulting angle, expressed in degrees, can be interpreted as follows:
-
-- 0° corresponds to movement directly towards G3 in the average relative-position geometry for the interval.
-- 90° corresponds to movement at right angles to that direction.
-- 180° corresponds to movement directly away from G3.
-
-This measure describes the direction of the sampled centroid displacement, not the instantaneous heading or field of view of either individual fish. It also isn't itself a measure of the change in separation, because G3 may be moving at the same time.
+To establish how directly G37 is moving towards G3, the angle between its centroid velocity and the average direction towards the centroid of G3 is calculated for each sampling interval, as described in [Cohort Analysis]({% link modelling/collective-behaviour/cohort-analysis.md %}).
 
 {% include fullwidth-image.html assets=page.assets img=page.g3_g37_relative_heading %}
 
@@ -509,42 +352,9 @@ This provides further context for the earlier observation that G37 turns at appr
 
 ### Potential for Behavioural Interaction
 
-The analysis so far indicates that the pair turns back towards G3, and that its movement accounts for most of the convergence but it has not determined whether members of the larger cohort are sufficiently close to the pair to have the potential to influence their movement during the period of separation. This can be approached by calculating an upper bound on the root mean square distance from either G37 fish to the members of G3. If this limit is below 15 BL, the configured attraction radius, it establishes the presence of at least one potential neighbour within radial attraction range without having to identify exactly which neighbour it is.
+The analysis so far indicates that the pair turns back towards G3, and that its movement accounts for most of the convergence but it has not determined whether members of the larger cohort are sufficiently close to the pair to have the potential to influence their movement during the period of separation.
 
-#### Root Mean Square Distance
-
-The distance measure used in this calculation is the _root mean square_ (RMS) distance. For a single fish and a set of neighbouring fish, it is calculated by squaring the distance to each neighbour, taking the mean of these squared distances, and finally taking the square root of the result, to restores the original distance units (BL).
-
-From the perspective of this analysis, the key property the calculation is that the distance to the nearest member of a set can never exceed the RMS distance to the set. If the RMS distance is below 15 BL, then at least one member must lie within 15 BL, even if other members are considerably further away.
-
-For a fish at position $\mathbf{p}$, the RMS distance to the members of G3 can be expressed using two quantities that describe the cohort, its centroid position $$\mathbf{c}_3$$ and its radius of gyration $$R_{g,3}$$:
-
-$$
-d_{\mathrm{RMS}}^2 = \left\lVert\mathbf{c}_3-\mathbf{p}\right\rVert^2 + R_{g,3}^{\,2}
-$$
-
-The first term is the squared distance from the fish to G3's centroid and the second describes spread of the members of G3 around their own centroid.
-
-#### Accounting for the Position of Either G37 Fish
-
-The exact position of either member of G37 relative to G3 can be bounded using the known geometry of a two-fish cohort. Each member of G37 is at a distance $R_{g,37}$ from its own centroid (half the separation between the two fish).
-
-If the distance between the two centroids is $D$, the furthest either fish could be from the centroid of G3 would occur if it were on the far side of G37's own centroid, directly along the line connecting the two centres. Its distance from G3's centre would then be $D+R_{g,37}$. Any other position on the same radius around the G37 centroid would be closer.
-
-Substituting this maximum possible distance into the RMS relationship and taking the square root gives:
-
-$$
-d_{\mathrm{RMS}} \leq \sqrt{(D+R_{g,37})^2+R_{g,3}^{\,2}}
-$$
-
-This is an _upper bound_, not an estimate of the actual distance to a particular fish. It uses the most conservative position for a member of the pair and also accounts for the spatial spread of G3.
-
-The argument therefore involves two successive bounds:
-
-- The nearest member of G3 cannot be further away than the RMS distance
-- RMS distance cannot be greater than the upper bound calculated above
-
-If the upper bound lies below 15 BL, at least one member of G3 must lie within 15 BL of each G37 fish. This doesn't imply that every member of G3 is within range, or that the same neighbour is necessarily within range of both fish.
+An upper bound on the root mean square (RMS) distance from either G37 fish to the members of G3 is calculated at each recorded sample using the method described in [Cohort Analysis]({% link modelling/collective-behaviour/cohort-analysis.md %}).
 
 {% include fullwidth-image.html assets=page.assets img=page.g3_g37_attraction_bound %}
 

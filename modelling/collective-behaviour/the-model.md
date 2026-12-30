@@ -5,7 +5,7 @@ breadcrumb: The ShoalSim Model
 description: How repulsion, orientation and attraction determine the preferred direction of an individual fish
 series: collective_behaviour_foundations
 chapter: 3
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 behavioural_zones:
   name: "behavioural-zones.svg"
   alt: "The zones of repulsion, orientation and attraction surrounding an individual fish"

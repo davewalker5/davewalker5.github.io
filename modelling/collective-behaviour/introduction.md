@@ -5,7 +5,7 @@ breadcrumb: Introduction to Collective Behaviour
 description: Introducing the forms of collective organisation and the principles of investigating emergent behaviour through computational modelling
 series: collective_behaviour_foundations
 chapter: 1
-assets: "/images/modelling/shoaling/"
+assets: "/images/modelling/collective-behaviour/"
 behavioural_patterns:
   - name: "shoaling.png"
     alt: "Shoaling — individuals form cohesive social groups without necessarily adopting a common direction of movement"
