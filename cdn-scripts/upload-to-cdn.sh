@@ -4,7 +4,8 @@ set -euo pipefail
 usage() {
     scriptname=$(basename -- "$0")
     echo "Usage:"
-    echo "  $scriptname --source SOURCE_FOLDER --bucket BUCKET --target TARGET_FOLDER [--force] [--dry-run] [--rclone-remote REMOTE]"
+    echo "  $scriptname --source SOURCE_FOLDER --bucket BUCKET --target TARGET_FOLDER [--force] [--dry-run] [--rclone-remote REMOTE] [--prune]"
+    echo "  --prune    Remove missing source files from the local manifest only"
     exit 1
 }
 
@@ -13,6 +14,7 @@ BUCKET=""
 TARGET_FOLDER=""
 FORCE_UPLOAD=false
 DRY_RUN=false
+PRUNE=false
 RCLONE_REMOTE="${RCLONE_REMOTE:-r2}"
 
 # Conservative cutoff: Files up to 300 Mb are uploaded using wrangler. Above that
@@ -45,6 +47,10 @@ while [[ $# -gt 0 ]]; do
             DRY_RUN=true
             shift
             ;;
+        --prune)
+            PRUNE=true
+            shift
+            ;;
         -h|--help)
             usage
             ;;
@@ -61,11 +67,61 @@ fi
 
 RCLONE_REMOTE="${RCLONE_REMOTE%:}"
 SOURCE_FOLDER="${SOURCE_FOLDER%/}"
+SOURCE_FOLDER="${SOURCE_FOLDER:-/}"
 TARGET_FOLDER="${TARGET_FOLDER%/}"
 TARGET_FOLDER="${TARGET_FOLDER#/}"
 TARGET_FOLDER="${TARGET_FOLDER%/}"
 
-MANIFEST="$SOURCE_FOLDER/.cdn-upload-manifest.tsv"
+MANIFEST="${SOURCE_FOLDER%/}/.cdn-upload-manifest.tsv"
+
+prune_manifest() (
+    local entry relative_path updated_manifest
+    local removed=false
+
+    if [[ ! -d "$SOURCE_FOLDER" ]]; then
+        printf 'Source folder does not exist: %s\n' "$SOURCE_FOLDER" >&2
+        exit 1
+    fi
+
+    if [[ ! -f "$MANIFEST" ]]; then
+        printf 'No manifest to prune: %s\n' "$MANIFEST"
+        return
+    fi
+
+    if [[ "$DRY_RUN" == false ]]; then
+        updated_manifest="$(mktemp "${MANIFEST}.updated.XXXXXX")"
+        trap 'rm -f -- "$updated_manifest"' EXIT
+    fi
+
+    while IFS= read -r entry || [[ -n "$entry" ]]; do
+        relative_path="${entry%%$'\t'*}"
+        if [[ -f "${SOURCE_FOLDER%/}/$relative_path" ]]; then
+            if [[ "$DRY_RUN" == false ]]; then
+                printf '%s\n' "$entry" >> "$updated_manifest"
+            fi
+        elif [[ "$DRY_RUN" == true ]]; then
+            printf 'Would remove from manifest: %s\n' "$relative_path"
+        else
+            printf 'Removing from manifest: %s\n' "$relative_path"
+            removed=true
+        fi
+    done < "$MANIFEST"
+
+    if [[ "$DRY_RUN" == true ]]; then
+        printf 'Dry run complete; manifest unchanged: %s\n' "$MANIFEST"
+    elif [[ "$removed" == true ]]; then
+        mv -- "$updated_manifest" "$MANIFEST"
+        printf 'Manifest updated: %s\n' "$MANIFEST"
+    else
+        printf 'No missing source files in manifest: %s\n' "$MANIFEST"
+    fi
+)
+
+if [[ "$PRUNE" == true ]]; then
+    prune_manifest
+    exit 0
+fi
+
 CURRENT_MANIFEST="$(mktemp)"
 FILE_LIST="$(mktemp)"
 UPLOAD_ERROR_LOG="$(mktemp)"
@@ -253,7 +309,7 @@ find "$SOURCE_FOLDER" -type f \
 
 while IFS= read -r -d '' FILE; do
 
-    RELATIVE_PATH="${FILE#$SOURCE_FOLDER/}"
+    RELATIVE_PATH="${FILE#${SOURCE_FOLDER%/}/}"
     FILENAME="$(basename "$FILE")"
 
     if is_excluded "$FILENAME"; then
