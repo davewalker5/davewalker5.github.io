@@ -52,4 +52,5 @@ lychee --accept 200,429 \
     --exclude '^https://pubmed\.ncbi\.nlm\.nih\.gov/' \
     --exclude '^https://www\.researchgate\.net/' \
     --exclude '^https://pixabay\.com/' \
+    --exclude '^https://airport-data\.com/' \
     '_site/**/*.html'
