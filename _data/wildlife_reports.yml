@@ -152,8 +152,8 @@
   category_title: Fish
   base: composition
   title: Composition
-  xlsx_path: /wildlife/reports/Maldives/composition/Constance Moofushi/Fish/composition.xlsx
   png_path: /wildlife/reports/Maldives/composition/Constance Moofushi/Fish/composition.png
+  xlsx_path: /wildlife/reports/Maldives/composition/Constance Moofushi/Fish/composition.xlsx
 - report_type: composition
   report_type_title: Composition
   country: Maldives
@@ -1284,8 +1284,8 @@
   category_title: Flora
   base: composition
   title: Composition
-  png_path: /wildlife/reports/United-Kingdom/composition/Thrupp Lake/Flora/composition.png
   xlsx_path: /wildlife/reports/United-Kingdom/composition/Thrupp Lake/Flora/composition.xlsx
+  png_path: /wildlife/reports/United-Kingdom/composition/Thrupp Lake/Flora/composition.png
 - report_type: heatmap
   report_type_title: Heatmap
   country: United-Kingdom
@@ -2038,8 +2038,8 @@
   category_title: Flora
   base: heatmap
   title: Heatmap
-  png_path: /wildlife/reports/United-Kingdom/heatmap/2026/Thrupp-Lake/Flora/heatmap.png
   xlsx_path: /wildlife/reports/United-Kingdom/heatmap/2026/Thrupp-Lake/Flora/heatmap.xlsx
+  png_path: /wildlife/reports/United-Kingdom/heatmap/2026/Thrupp-Lake/Flora/heatmap.png
 - report_type: richness
   report_type_title: Richness
   country: Maldives
@@ -2119,8 +2119,8 @@
   year: '2025'
   base: richness
   title: Richness
-  html_path: /wildlife/reports/United-Kingdom/richness/2025/richness.html
   xlsx_path: /wildlife/reports/United-Kingdom/richness/2025/richness.xlsx
+  html_path: /wildlife/reports/United-Kingdom/richness/2025/richness.html
 - report_type: richness
   report_type_title: Richness
   country: United-Kingdom
@@ -2156,8 +2156,8 @@
   species_title: Blackbird
   base: Blackbird
   title: Blackbird
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blackbird.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blackbird.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blackbird.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2198,8 +2198,8 @@
   species_title: Blue Tit
   base: Blue-Tit
   title: Blue Tit
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blue-Tit.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blue-Tit.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Blue-Tit.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2240,8 +2240,8 @@
   species_title: Canada Goose
   base: Canada-Goose
   title: Canada Goose
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Canada-Goose.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Canada-Goose.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Canada-Goose.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2254,8 +2254,8 @@
   species_title: Chaffinch
   base: Chaffinch
   title: Chaffinch
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Chaffinch.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Chaffinch.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Chaffinch.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2422,8 +2422,8 @@
   species_title: Dunnock
   base: Dunnock
   title: Dunnock
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Dunnock.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Dunnock.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Dunnock.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2520,8 +2520,8 @@
   species_title: Goldfinch
   base: Goldfinch
   title: Goldfinch
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Goldfinch.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Goldfinch.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Goldfinch.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2646,8 +2646,8 @@
   species_title: Grey Heron
   base: Grey-Heron
   title: Grey Heron
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Grey-Heron.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Grey-Heron.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Grey-Heron.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2744,8 +2744,8 @@
   species_title: Jackdaw
   base: Jackdaw
   title: Jackdaw
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jackdaw.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jackdaw.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jackdaw.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2758,8 +2758,8 @@
   species_title: Jay
   base: Jay
   title: Jay
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jay.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jay.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Jay.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2856,8 +2856,8 @@
   species_title: Longtailed Tit
   base: LongTailed-Tit
   title: Longtailed Tit
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/LongTailed-Tit.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/LongTailed-Tit.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/LongTailed-Tit.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2926,8 +2926,8 @@
   species_title: Mute Swan
   base: Mute-Swan
   title: Mute Swan
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Mute-Swan.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Mute-Swan.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Mute-Swan.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2982,8 +2982,8 @@
   species_title: Pied Wagtail
   base: Pied-Wagtail
   title: Pied Wagtail
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pied-Wagtail.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pied-Wagtail.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pied-Wagtail.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -2996,8 +2996,8 @@
   species_title: Pochard
   base: Pochard
   title: Pochard
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pochard.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pochard.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Pochard.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -3052,8 +3052,8 @@
   species_title: Redwing
   base: Redwing
   title: Redwing
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Redwing.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Redwing.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Redwing.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -3066,8 +3066,8 @@
   species_title: Reed Bunting
   base: Reed-Bunting
   title: Reed Bunting
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Reed-Bunting.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Reed-Bunting.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Birds/Reed-Bunting.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -3710,8 +3710,8 @@
   species_title: Bulrush
   base: Bulrush
   title: Bulrush
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Bulrush.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Bulrush.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Bulrush.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -4746,8 +4746,8 @@
   species_title: Red Deadnettle
   base: Red-DeadNettle
   title: Red Deadnettle
-  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Red-DeadNettle.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Red-DeadNettle.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Abingdon/Flora/Red-DeadNettle.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6510,8 +6510,8 @@
   species_title: Blackbird
   base: Blackbird
   title: Blackbird
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blackbird.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blackbird.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blackbird.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6538,8 +6538,8 @@
   species_title: Blackheaded Gull
   base: BlackHeaded-Gull
   title: Blackheaded Gull
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/BlackHeaded-Gull.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/BlackHeaded-Gull.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/BlackHeaded-Gull.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6552,8 +6552,8 @@
   species_title: Blue Tit
   base: Blue-Tit
   title: Blue Tit
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blue-Tit.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blue-Tit.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Blue-Tit.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6580,8 +6580,8 @@
   species_title: Canada Goose
   base: Canada-Goose
   title: Canada Goose
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Canada-Goose.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Canada-Goose.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Canada-Goose.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6734,8 +6734,8 @@
   species_title: Dunnock
   base: Dunnock
   title: Dunnock
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Dunnock.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Dunnock.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Dunnock.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6748,8 +6748,8 @@
   species_title: Egret
   base: Egret
   title: Egret
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Egret.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Egret.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Egret.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6776,8 +6776,8 @@
   species_title: Gadwall
   base: Gadwall
   title: Gadwall
-  xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Gadwall.xlsx
   png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Gadwall.png
+  xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Gadwall.xlsx
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -6902,8 +6902,8 @@
   species_title: Grey Heron
   base: Grey-Heron
   title: Grey Heron
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Grey-Heron.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Grey-Heron.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Grey-Heron.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7014,8 +7014,8 @@
   species_title: Jay
   base: Jay
   title: Jay
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Jay.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Jay.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Jay.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7042,8 +7042,8 @@
   species_title: Lesser Blackbacked Gull
   base: Lesser-BlackBacked-Gull
   title: Lesser Blackbacked Gull
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Lesser-BlackBacked-Gull.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Lesser-BlackBacked-Gull.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Lesser-BlackBacked-Gull.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7070,8 +7070,8 @@
   species_title: Longtailed Tit
   base: LongTailed-Tit
   title: Longtailed Tit
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/LongTailed-Tit.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/LongTailed-Tit.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/LongTailed-Tit.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7084,8 +7084,8 @@
   species_title: Magpie
   base: Magpie
   title: Magpie
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Magpie.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Magpie.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Magpie.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7098,8 +7098,8 @@
   species_title: Mallard
   base: Mallard
   title: Mallard
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mallard.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mallard.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mallard.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7112,8 +7112,8 @@
   species_title: Moorhen
   base: Moorhen
   title: Moorhen
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Moorhen.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Moorhen.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Moorhen.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7126,8 +7126,8 @@
   species_title: Mute Swan
   base: Mute-Swan
   title: Mute Swan
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mute-Swan.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mute-Swan.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Mute-Swan.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7182,8 +7182,8 @@
   species_title: Pochard
   base: Pochard
   title: Pochard
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Pochard.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Pochard.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Pochard.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7196,8 +7196,8 @@
   species_title: Red Kite
   base: Red-Kite
   title: Red Kite
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Red-Kite.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Red-Kite.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Red-Kite.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7294,8 +7294,8 @@
   species_title: Shoveler
   base: Shoveler
   title: Shoveler
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Shoveler.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Shoveler.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Shoveler.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7392,8 +7392,8 @@
   species_title: Tufted Duck
   base: Tufted-Duck
   title: Tufted Duck
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Tufted-Duck.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Tufted-Duck.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Tufted-Duck.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7434,8 +7434,8 @@
   species_title: Woodpigeon
   base: Woodpigeon
   title: Woodpigeon
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Woodpigeon.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Woodpigeon.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Birds/Woodpigeon.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7490,8 +7490,8 @@
   species_title: Bulrush
   base: Bulrush
   title: Bulrush
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Bulrush.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Bulrush.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Bulrush.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
@@ -7672,8 +7672,8 @@
   species_title: Common Yarrow
   base: Common-Yarrow
   title: Common Yarrow
-  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Common-Yarrow.png
   xlsx_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Common-Yarrow.xlsx
+  png_path: /wildlife/reports/United-Kingdom/trend/Thrupp-Lake/Flora/Common-Yarrow.png
 - report_type: trend
   report_type_title: Trend
   country: United-Kingdom
