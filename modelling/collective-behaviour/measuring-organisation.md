@@ -289,7 +289,7 @@ $$
 \omega_i = \frac{\tilde{\phi}_{i+1}-\tilde{\phi}_i}{\tau_{i+1}-\tau_i}
 $$
 
-Here, $\tilde{\phi}_i$ and $\tilde{\phi}_{i+1}$ are the unwrapped course angles. The estimated rate can be assigned to the midpoint between $\tau_i$ and $\tau_{i+1}$. For regularly spaced samples, the denominator is simply the original sampling interval.
+Here, $$\tilde{\phi}_i$$ and $$\tilde{\phi}_{i+1}$$ are the unwrapped course angles. The estimated rate can be assigned to the midpoint between $\tau_i$ and $\tau_{i+1}$. For regularly spaced samples, the denominator is simply the original sampling interval.
 
 Negative rates denote clockwise turns and positive rates denote anticlockwise turns in the convention used here. Where the course angles are expressed in degrees and elapsed time in seconds, the rate is expressed in degrees per second.
 

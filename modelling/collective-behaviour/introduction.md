@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Introduction to Collective Behaviour
-breadcrumb: Introduction to Collective Behaviour
+title: Introduction
+breadcrumb: Introduction
 description: Introducing the forms of collective organisation and the principles of investigating emergent behaviour through computational modelling
 series: collective_behaviour_foundations
 chapter: 1
@@ -40,7 +40,7 @@ observed_and_measured:
     license_link: "https://creativecommons.org/licenses/by/4.0"
 ---
 
-# Introduction to Collective Behaviour
+# Introduction
 
 Watch a school of fish moving through the water and it is difficult not to be struck by the apparent coordination of its members. Individuals change direction, adjust their speed and respond to their neighbours, sometimes producing the impression that the entire group is moving as a single organism.
 
