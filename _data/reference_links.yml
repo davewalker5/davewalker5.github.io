@@ -86,6 +86,11 @@
   url: /downloads/booklets/encounter-to-evidence.pdf
   category: Booklets
 
+- area: Computational Modelling
+  title: Exploring Collective Behaviour
+  url: /downloads/booklets/collective-behaviour.pdf
+  category: Booklets
+
 # --------------------------------------------------------------------------------
 # eBooks
 # --------------------------------------------------------------------------------
@@ -142,6 +147,11 @@
 - area: Wildlife
   title: From Encounter to Evidence - Turning recreational wildlife footage into structured natural history observations
   url: /downloads/ebooks/encounter-to-evidence.epub
+  category: eBooks
+
+- area: Computational Modelling
+  title: Exploring Collective Behaviour
+  url: /downloads/booklets/collective-behaviour.epub
   category: eBooks
 
 # --------------------------------------------------------------------------------
